@@ -66,7 +66,7 @@ internal object ExportHtml {
         sb.append("<div class=\"sub\">")
             .append(count).append(" messages · ")
             .append(esc(LocaleController.getString(R.string.InuChatExportExported)) ?: "exported")
-            .append(" ").append(esc(exported)).append(" · entinyGram</div>")
+            .append(" ").append(esc(exported)).append(" · MonoGram</div>")
         return sb.toString()
     }
 

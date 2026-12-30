@@ -87,6 +87,14 @@ object AppIcons {
 
     fun available(account: Int): List<LauncherIcon> {
         val icons = ArrayList(LauncherIcon.values().asList())
+        icons.removeAll {
+            it.name in setOf(
+                "OLD", "INU_TRIBUTE", "RADAR", "CONSTELLATION", "ORBIT", "AVATAR",
+                "NOTHING", "MONO", "SUNSET", "AMETHYST", "AURORA", "GOOGLE26",
+                "LUNAR", "MATHBOOK", "JUNGLE", "GOLD", "DISH", "BLUSH",
+                "NOX_SKY", "INVERSE", "OSU", "AMONG_US", "CRIMSON",
+            )
+        }
         ParanoiaHelper.filterLauncherIcons(icons)
         if (LauncherIcon.DISGUISE !in icons) {
             icons.add(icons.indexOf(LauncherIcon.STOCK) + 1, LauncherIcon.DISGUISE)

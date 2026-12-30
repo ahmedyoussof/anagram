@@ -1093,7 +1093,7 @@ Tocca per personalizzare…</string>
     <string name="InuHideDevBadges">Disattiva i badge di MonoGram</string>
     <string name="InuHideDevBadgesInfo">Non significano nulla e non danno alcun vantaggio: sono solo un ringraziamento dallo sviluppatore</string>
     <string name="InuSettingsWebLinks">Copia comoda dei link</string>
-    <string name="InuSettingsWebLinksInfo">Copia i link alle impostazioni come https://t.me/entinySettings/…</string>
+    <string name="InuSettingsWebLinksInfo">Copia i link alle impostazioni come https://t.me/monogramSettings/…</string>
     <string name="InuHideDialogPreview">Nascondi l\'anteprima dell\'ultimo messaggio</string>
     <string name="InuHideDialogPreviewInfo">Mostra l\'ultimo messaggio nell\'elenco chat sotto uno spoiler</string>
     <string name="InuHideDividers">Disattiva separatori</string>

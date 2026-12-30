@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <aapt:attr name="android:drawable">
+        <vector
+            android:name="splash"
+            android:width="320dp"
+            android:height="320dp"
+            android:viewportWidth="320"
+            android:viewportHeight="320">
+            <group
+                android:name="icon"
+                android:pivotX="160"
+                android:pivotY="160"
+                android:scaleX="0.5"
+                android:scaleY="0.5">
+                <path android:pathData="M0,0h320v320h-320z">
+                    <aapt:attr name="android:fillColor">
+                        <gradient android:type="linear" android:startX="160" android:startY="0" android:endX="160" android:endY="320">
+                            <item android:offset="0" android:color="#313131" />
+                            <item android:offset="1" android:color="#1C1C1C" />
+                        </gradient>
+                    </aapt:attr>
+                </path>
+                <group android:translateX="46" android:translateY="46" android:scaleX="9.5" android:scaleY="9.5">
+                    <path android:fillColor="#0678CF" android:pathData="M1.4 12L22.6 2.8L17.7 21.4L9.8 16L7.8 20.6L5.4 14.4Z" />
+                    <path android:fillColor="#0DB0EC" android:pathData="M1.4 12L22.6 2.8L9.8 16L5.4 14.4Z" />
+                    <path android:fillColor="#065FC0" android:pathData="M5.4 14.4L16.4 8L9.8 16Z" />
+                    <path android:fillColor="#043A8F" android:pathData="M9.8 16L12.4 17.6L7.8 20.6Z" />
+                </group>
+            </group>
+        </vector>
+    </aapt:attr>
+    <target android:name="icon" android:animation="@animator/inu_splash_scale" />
+</animated-vector>

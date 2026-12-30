@@ -1088,7 +1088,7 @@
     <string name="InuHideDevBadges">Отключить бейджи MonoGram</string>
     <string name="InuHideDevBadgesInfo">Они ничего не означают, не дают преимуществ — просто благодарность от разработчика</string>
     <string name="InuSettingsWebLinks">Удобное копирование ссылок</string>
-    <string name="InuSettingsWebLinksInfo">Копировать ссылки на настройки в виде https://t.me/entinySettings/…</string>
+    <string name="InuSettingsWebLinksInfo">Копировать ссылки на настройки в виде https://t.me/monogramSettings/…</string>
     <string name="InuHideDialogPreview">Скрыть превью последнего сообщения</string>
     <string name="InuHideDialogPreviewInfo">Показывать последнее сообщение в списке чатов под спойлером</string>
     <string name="InuHideDividers">Отключить разделители</string>

@@ -1080,7 +1080,7 @@
     <string name="InuHideDevBadges">غیرفعال کردن نشان‌های MonoGram</string>
     <string name="InuHideDevBadgesInfo">معنایی ندارند و هیچ برتری‌ای نمی‌دهند — فقط یک تشکر از طرف توسعه‌دهنده</string>
     <string name="InuSettingsWebLinks">کپی آسان پیوندها</string>
-    <string name="InuSettingsWebLinksInfo">پیوند تنظیمات به شکل \u2066https://t.me/entinySettings/…\u2069 کپی شود</string>
+    <string name="InuSettingsWebLinksInfo">پیوند تنظیمات به شکل \u2066https://t.me/monogramSettings/…\u2069 کپی شود</string>
     <string name="InuHideDialogPreview">پنهان‌کردن پیش‌نمایش آخرین پیام</string>
     <string name="InuHideDialogPreviewInfo">نمایش آخرین پیام در فهرست گفتگو زیر اسپویلر</string>
     <string name="InuHideDividers">غیرفعال کردن جداکننده‌ها</string>

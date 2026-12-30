@@ -540,7 +540,7 @@ index 4dd8e0496a..c59b4df8f9 100644
              loadTexture(v -> {
                  Paint paint = new Paint(Paint.ANTI_ALIAS_FLAG);
 -                paint.setColor(ThemeColors.TELEGRAM_COLOR); // It's logo color, it should not be colored by the theme
-+                paint.setColor(0xFFF20C3C); // entinyGram brand color, it should not be colored by the theme
++                paint.setColor(0xFF0DB0EC); // MonoGram brand color, it should not be colored by the theme
                  int size = dp(ICON_HEIGHT_DP);
                  Bitmap bm = Bitmap.createBitmap(size, size, Bitmap.Config.ARGB_8888);
                  Canvas c = new Canvas(bm);
@@ -902,7 +902,7 @@ index bd7cad0fed..0a4e052480 100644
      <string name="SetProfilePhoto">Set Profile Photo</string>
 -    <string name="AppUpdate">Update Telegram</string>
 -    <string name="AppUpdateBeta">Update Telegram Beta</string>
-+    <string name="AppUpdate">Update entinyGram</string>
++    <string name="AppUpdate">Update MonoGram</string>
 +    <string name="AppUpdateBeta">Update MonoGram Beta</string>
      <string name="AppUpdateVersionAndSize">Version %1$s • %2$s</string>
      <string name="AppBetaUpdateVersion">Version %1$s (%2$s)</string>

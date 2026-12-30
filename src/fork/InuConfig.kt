@@ -390,7 +390,7 @@ object InuConfig {
     @JvmField val VIEWER_FORCE_ROTATION = flag("viewer_force_rotation")
     @JvmField val ATTACH_CAMERA_RESOLUTION = intFlag("attach_camera_resolution", 0)
     @JvmField val ATTACH_HIDDEN = strSetFlag("attach_hidden", emptySet())
-    @JvmField val DOWNLOAD_DIRECTORY = strFlag("download_directory", "entinyGram", allowed = setOf("entinyGram", "Telegram"))
+    @JvmField val DOWNLOAD_DIRECTORY = strFlag("download_directory", "MonoGram", allowed = setOf("MonoGram", "entinyGram", "Telegram"))
     @JvmField val SAVE_FILENAME_DATE = flag("save_filename_date")
     @JvmField val SHOW_ALL_RECENT_STICKERS = flag("show_all_recent_stickers")
     @JvmField val UNLIMITED_FAVORITE_STICKERS = flag("unlimited_favorite_stickers")
