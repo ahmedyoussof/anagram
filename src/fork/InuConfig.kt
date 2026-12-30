@@ -22,6 +22,7 @@ import desu.inugram.helpers.pillstack.PillStackMenuConfig
 import desu.inugram.helpers.plugins.ui.PluginActionSettingsConfig
 // #endif
 import desu.inugram.ui.FormattingPopupConfig
+import org.telegram.messenger.BuildConfig
 
 object InuConfig {
     private const val PREFS_NAME = "inugram"
@@ -1101,7 +1102,7 @@ object InuConfig {
     @JvmField val MAP_PREVIEW_PROVIDER = MapPreviewProviderItem()
     @JvmField val UPDATES_ENABLED = flag("updates_enabled", exportable = false)
     @JvmField val EXTRA_DEBUG_LOGS = flag("extra_debug_logs", exportable = false)
-    @JvmField val UPDATES_INCLUDE_BETA = flag("updates_include_beta")
+    @JvmField val UPDATES_INCLUDE_BETA = BoolItem("updates_include_beta", BuildConfig.INU_BUILD_TYPE == "beta")
 
     // entiny: push through a UnifiedPush distributor (ntfy etc.) instead of Firebase
     @JvmField val UNIFIED_PUSH = flag("unified_push")

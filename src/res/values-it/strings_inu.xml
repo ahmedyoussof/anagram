@@ -2750,14 +2750,7 @@ Anche concedendoli, un plugin può comunque:</string>
     <string name="InuUpdateLastChecked">Ultimo controllo: %1$s</string>
     <string name="InuUpdateCurrent">Nessun aggiornamento disponibile</string>
     <string name="InuUpdateCheckFailed">Impossibile controllare gli aggiornamenti</string>
-    <string name="InuBuildPluginless">Versione senza plugin attiva. **Passa alla versione completa >**</string>
-    <string name="InuBuildFull">Versione completa attiva. **Passa alla versione senza plugin >**</string>
-    <string name="InuSwitchToFull">Passa alla versione con plugin</string>
-    <string name="InuSwitchToPluginless">Passa alla versione senza plugin</string>
-    <string name="InuSwitchPreparing">Ricerca della versione alternativa…</string>
-    <string name="InuSwitchDownloading">Download della versione alternativa…</string>
-    <string name="InuSwitchUnavailable">Nessuna versione compatibile disponibile</string>
-    <string name="InuSwitchDownloadFailed">Impossibile scaricare la versione</string>
+    <string name="InuUpdateDownloadFailed">Impossibile scaricare la versione</string>
     <string name="InuDrawerFloating">Menu laterale flottante</string>
     <string name="InuDrawerItemsAtBottom">Allinea in basso</string>
     <string name="InuLongCaptions">Didascalie lunghe intelligenti</string>

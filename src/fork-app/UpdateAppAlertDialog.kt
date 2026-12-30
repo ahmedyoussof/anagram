@@ -219,7 +219,7 @@ class UpdateAppAlertDialog(
             setTextColor(Theme.getColor(Theme.key_dialogTextBlack))
             isSingleLine = true
             ellipsize = TextUtils.TruncateAt.END
-            text = "entinyGram"
+            text = "MonoGram"
         }
         val titleRow = LinearLayout(context).apply {
             orientation = LinearLayout.HORIZONTAL
@@ -255,7 +255,7 @@ class UpdateAppAlertDialog(
         val newName = UpdateHelper.pendingBetaUpdate?.version?.takeIf { it.isNotBlank() }
         val versionInfo = SpannableStringBuilder().apply {
             if (newName != null) {
-                if (newName != UpdateHelper.stockVersionName) append("v${UpdateHelper.stockVersionName} → ")
+                if (newName != UpdateHelper.appVersionName) append("v${UpdateHelper.appVersionName} → ")
                 append("v$newName")
             }
             if (sizeStr.isNotEmpty()) {
@@ -388,7 +388,7 @@ class UpdateAppAlertDialog(
             textColor = Theme.getColor(Theme.key_featuredStickers_buttonText),
             bold = true,
         ) {
-            UpdateHelper.startDownload(accountNum)
+            UpdateHelper.startDownload()
             dismiss()
         }
         val buttonRow = LinearLayout(context).apply {

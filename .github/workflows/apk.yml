@@ -200,6 +200,7 @@ jobs:
           INU_BUILD: ${{ steps.info.outputs.ver-code }}
           INU_BUILD_TYPE: ${{ (inputs.prerelease == true || inputs.prerelease == 'true' || contains(github.ref_name, 'beta')) && 'beta' || 'release' }}
           ABI_FILTERS: ${{ matrix.abi }}
+          MONOGRAM_VERSION: ${{ inputs.version || github.ref_name }}
           CCACHE_COMPILERCHECK: content
           CCACHE_SLOPPINESS: time_macros,file_macro,include_file_mtime,include_file_ctime,locale,system_headers
           CCACHE_BASEDIR: ${{ github.workspace }}/worktree
@@ -435,15 +436,19 @@ jobs:
         run: |
           tag='${{ needs.meta.outputs.tag }}'
 
-          # Pre-releases skip this step (see `if:` above).
-          prev_tag=$(gh release list --exclude-pre-releases --limit 1 --json tagName -q '.[0].tagName' 2>/dev/null || echo "")
-
-          # Same compare link goes into the CI channel post (next step).
-          echo "RELEASE_TAG=$tag"        >> "$GITHUB_ENV"
-          echo "PREV_RELEASE_TAG=$prev_tag" >> "$GITHUB_ENV"
-
-          RELEASE_TAG="$tag" PREV_RELEASE_TAG="$prev_tag" \
-            cargo entiny release-github out > release_body.md
+          # The in-app updater reads the bullets as the changelog and skips a release without the versionCode marker.
+          {
+            echo "### What's new"
+            echo
+            if [ -f "changelogs/$tag.md" ]; then
+              cat "changelogs/$tag.md"
+            else
+              jq -r --arg tag "$tag" '(.en.new + .en.fixed + .en.removed) as $n | (if ($n | length) > 0 then $n else .commits end)
+                | (if length > 0 then . else ["MonoGram \($tag)"] end)[] | "- \(.)"' out/release-notes.json
+            fi
+            echo
+            jq -r '"<!-- versionCode: \(.verCode) -->"' out/build-info.json
+          } > release_body.md
 
           title=$(jq -r 'if (.base // "") != "" and (.label // "") != "" then "MonoGram \(.base) · \(.label)" else empty end' out/build-info.json)
           title="${title:-$tag}"

@@ -2713,14 +2713,7 @@
     <string name="InuUpdateLastChecked">上次检查：%1$s</string>
     <string name="InuUpdateCurrent">没有可用更新</string>
     <string name="InuUpdateCheckFailed">无法检查更新</string>
-    <string name="InuBuildPluginless">当前为无插件版。**切换到完整版 >**</string>
-    <string name="InuBuildFull">当前为完整版。**切换到无插件版 >**</string>
-    <string name="InuSwitchToFull">切换到支持插件的版本</string>
-    <string name="InuSwitchToPluginless">切换到不支持插件的版本</string>
-    <string name="InuSwitchPreparing">正在查找另一版本…</string>
-    <string name="InuSwitchDownloading">正在下载另一版本…</string>
-    <string name="InuSwitchUnavailable">没有兼容的版本</string>
-    <string name="InuSwitchDownloadFailed">无法下载该版本</string>
+    <string name="InuUpdateDownloadFailed">无法下载该版本</string>
     <string name="InuDrawerFloating">浮动抽屉</string>
     <string name="InuDrawerItemsAtBottom">底部对齐</string>
     <string name="InuLongCaptions">智能长说明</string>

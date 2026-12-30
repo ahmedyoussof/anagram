@@ -8,12 +8,10 @@ import desu.inugram.helpers.update.UpdateHelper
 import org.telegram.messenger.ApplicationLoader
 import org.telegram.messenger.ApplicationLoaderImpl as BaseApplicationLoaderImpl
 import org.telegram.messenger.BetaUpdate
-import org.telegram.messenger.FileLoader
 import org.telegram.messenger.FileLog
 import org.telegram.messenger.GoogleMapsProvider
 import org.telegram.messenger.IMapsProvider
 import org.telegram.messenger.SharedConfig
-import org.telegram.messenger.UserConfig
 import org.telegram.tgnet.TLRPC
 import org.telegram.ui.Components.AlertsCreator
 import org.telegram.ui.IUpdateLayout
@@ -49,9 +47,8 @@ class ApplicationLoaderImpl : BaseApplicationLoaderImpl() {
     }
 
     override fun openApkInstall(activity: Activity, document: TLRPC.Document): Boolean {
-        val file = FileLoader.getInstance(UserConfig.selectedAccount).getPathToAttach(document, true)
-        if (file == null || !file.exists()) return false
-        ApkInstaller.installUpdate(activity, document)
+        val file = UpdateHelper.getCompletedApkFile() ?: return false
+        ApkInstaller.installUpdate(activity, file)
         return true
     }
 

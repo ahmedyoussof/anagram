@@ -89,7 +89,7 @@ class UpdateRowView(context: Context) : FrameLayout(context) {
         if (!SharedConfig.isAppUpdateAvailable()) return
         when (iconProgress.icon) {
             MediaActionDrawable.ICON_DOWNLOAD -> {
-                UpdateHelper.startDownload(UserConfig.selectedAccount)
+                UpdateHelper.startDownload()
                 refresh(true)
             }
             MediaActionDrawable.ICON_CANCEL -> {
@@ -141,7 +141,7 @@ class UpdateRowView(context: Context) : FrameLayout(context) {
             animated,
         )
     }
-    fun applyProgress(args: Array<out Any?>?) {
+    fun applyProgress() {
         if (!SharedConfig.isAppUpdateAvailable()) return
         val p = UpdateHelper.getDownloadProgress() ?: return
         iconProgress.setProgress(p, true)

@@ -2713,14 +2713,7 @@
     <string name="InuUpdateLastChecked">最終確認：%1$s</string>
     <string name="InuUpdateCurrent">利用可能な更新はありません</string>
     <string name="InuUpdateCheckFailed">更新を確認できませんでした</string>
-    <string name="InuBuildPluginless">プラグイン非対応版を使用中。**完全版に切り替える >**</string>
-    <string name="InuBuildFull">完全版を使用中。**プラグイン非対応版に切り替える >**</string>
-    <string name="InuSwitchToFull">プラグイン対応版に切り替える</string>
-    <string name="InuSwitchToPluginless">プラグイン非対応版に切り替える</string>
-    <string name="InuSwitchPreparing">別のビルドを検索中…</string>
-    <string name="InuSwitchDownloading">別のビルドをダウンロード中…</string>
-    <string name="InuSwitchUnavailable">互換性のあるビルドはありません</string>
-    <string name="InuSwitchDownloadFailed">ビルドをダウンロードできませんでした</string>
+    <string name="InuUpdateDownloadFailed">ビルドをダウンロードできませんでした</string>
     <string name="InuDrawerFloating">フローティングドロワー</string>
     <string name="InuDrawerItemsAtBottom">下に揃える</string>
     <string name="InuLongCaptions">長いキャプションを自動分割</string>

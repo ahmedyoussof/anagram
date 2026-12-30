@@ -2755,14 +2755,7 @@
     <string name="InuUpdateLastChecked">Остання перевірка: %1$s</string>
     <string name="InuUpdateCurrent">Оновлень немає</string>
     <string name="InuUpdateCheckFailed">Не вдалося перевірити оновлення</string>
-    <string name="InuBuildPluginless">Встановлено збірку без плагінів. **Перейти на повну збірку >**</string>
-    <string name="InuBuildFull">Встановлено повну збірку. **Перейти на збірку без плагінів >**</string>
-    <string name="InuSwitchToFull">Перейти на збірку з плагінами</string>
-    <string name="InuSwitchToPluginless">Перейти на збірку без плагінів</string>
-    <string name="InuSwitchPreparing">Пошук іншої збірки…</string>
-    <string name="InuSwitchDownloading">Завантаження іншої збірки…</string>
-    <string name="InuSwitchUnavailable">Сумісної збірки немає</string>
-    <string name="InuSwitchDownloadFailed">Не вдалося завантажити збірку</string>
+    <string name="InuUpdateDownloadFailed">Не вдалося завантажити збірку</string>
     <string name="InuDrawerFloating">Плаваюча панель</string>
     <string name="InuDrawerItemsAtBottom">Притиснути до низу</string>
     <string name="InuLongCaptions">Розумні довгі підписи</string>

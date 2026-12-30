@@ -3,7 +3,6 @@ package desu.inugram.ui.settings
 import android.content.Context
 import android.view.Gravity
 import android.view.View
-import android.text.TextUtils
 import android.widget.FrameLayout
 import desu.inugram.InuConfig
 import desu.inugram.SearchRegistry
@@ -16,13 +15,10 @@ import org.telegram.messenger.FileLoader
 import org.telegram.messenger.LocaleController
 import org.telegram.messenger.NotificationCenter
 import org.telegram.messenger.R
-import org.telegram.messenger.BuildConfig
-import desu.inugram.helpers.update.BuildVariantSwitch
 import desu.inugram.helpers.update.UpdateHelper
 import org.telegram.messenger.SharedConfig
 import org.telegram.messenger.UserConfig
 import org.telegram.messenger.browser.Browser
-import org.telegram.ui.ActionBar.AlertDialog
 import org.telegram.ui.Cells.TextCheckCell
 import org.telegram.ui.Components.BulletinFactory
 import org.telegram.ui.Components.LayoutHelper
@@ -108,16 +104,7 @@ class AdditionalSettingsActivity : SettingsPageActivity(), NotificationCenter.No
             checkedAt == 0L -> LocaleController.getString(R.string.MessageScheduledRepeatOptionNever)
             else -> LocaleController.formatDateTime(checkedAt / 1000, true)
         }
-        val lastChecked = LocaleController.formatString(R.string.InuUpdateLastChecked, status)
-        if (BuildConfig.INU_EXTERNAL_ENGINES || BuildConfig.INU_BUILD_TYPE == "debug") return lastChecked
-        val build = LocaleController.getString(
-            if (BuildConfig.INU_PLUGINLESS) R.string.InuBuildPluginless else R.string.InuBuildFull,
-        )
-        return TextUtils.concat(
-            AndroidUtilities.replaceArrows(AndroidUtilities.replaceSingleTag(build) { confirmBuildSwitch() }, true),
-            "\n",
-            lastChecked,
-        )
+        return LocaleController.formatString(R.string.InuUpdateLastChecked, status)
     }
 
     private fun checkUpdates() {
@@ -140,15 +127,6 @@ class AdditionalSettingsActivity : SettingsPageActivity(), NotificationCenter.No
                 }
             }
         }
-    }
-
-    private fun confirmBuildSwitch() {
-        val title = if (BuildConfig.INU_PLUGINLESS) R.string.InuSwitchToFull else R.string.InuSwitchToPluginless
-        showDialog(AlertDialog.Builder(context ?: return)
-            .setTitle(LocaleController.getString(title))
-            .setPositiveButton(LocaleController.getString(R.string.OK)) { _, _ -> BuildVariantSwitch.start(this) }
-            .setNegativeButton(LocaleController.getString(R.string.Cancel), null)
-            .create())
     }
 
     override fun onClick(item: UItem, view: View, position: Int, x: Float, y: Float) {

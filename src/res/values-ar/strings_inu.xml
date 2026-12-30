@@ -2744,14 +2744,7 @@
     <string name="InuUpdateLastChecked">آخر تحقق: %1$s</string>
     <string name="InuUpdateCurrent">لا توجد تحديثات متاحة</string>
     <string name="InuUpdateCheckFailed">تعذّر التحقق من التحديثات</string>
-    <string name="InuBuildPluginless">الإصدار بدون إضافات قيد الاستخدام. **الانتقال إلى الإصدار الكامل >**</string>
-    <string name="InuBuildFull">الإصدار الكامل قيد الاستخدام. **الانتقال إلى الإصدار بدون إضافات >**</string>
-    <string name="InuSwitchToFull">الانتقال إلى الإصدار الذي يدعم الإضافات</string>
-    <string name="InuSwitchToPluginless">الانتقال إلى الإصدار بدون إضافات</string>
-    <string name="InuSwitchPreparing">جارٍ البحث عن الإصدار الآخر…</string>
-    <string name="InuSwitchDownloading">جارٍ تنزيل الإصدار الآخر…</string>
-    <string name="InuSwitchUnavailable">لا يوجد إصدار متوافق</string>
-    <string name="InuSwitchDownloadFailed">تعذّر تنزيل الإصدار</string>
+    <string name="InuUpdateDownloadFailed">تعذّر تنزيل الإصدار</string>
     <string name="InuDrawerFloating">القائمة الجانبية العائمة</string>
     <string name="InuDrawerItemsAtBottom">المحاذاة إلى الأسفل</string>
     <string name="InuLongCaptions">الأوصاف الطويلة الذكية</string>

@@ -4071,3 +4071,8 @@ message = "Give the delete effect a nonzero bitmap when the removed row has no s
 author = "Graveyard9988 Graveyard9988@users.noreply.github.com"
 date = "2026-12-30T08:58:30Z"
 message = "Avoid full account saves when resetting push registration."
+
+[patches."build/monogram-version.patch"]
+author = "MonoGram monogram@users.noreply.github.com"
+date = "2026-12-30T21:43:51Z"
+message = "Name the app after the MonoGram release and strip native libraries with the installed NDK."

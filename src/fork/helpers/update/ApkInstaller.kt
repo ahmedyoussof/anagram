@@ -29,15 +29,12 @@ import androidx.core.content.ContextCompat
 import desu.inugram.helpers.NotificationsHelper
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.ApplicationLoader
-import org.telegram.messenger.FileLoader
 import org.telegram.messenger.FileLog
 import org.telegram.messenger.LocaleController
 import org.telegram.messenger.R
 import org.telegram.messenger.SharedConfig
-import org.telegram.messenger.UserConfig
 import org.telegram.messenger.Utilities
 import org.telegram.messenger.XiaomiUtilities
-import org.telegram.tgnet.TLRPC
 import org.telegram.ui.ActionBar.AlertDialog
 import org.telegram.ui.ActionBar.Theme
 import org.telegram.ui.Components.AlertsCreator
@@ -58,20 +55,23 @@ object ApkInstaller {
     @Volatile
     private var dialog: AlertDialog? = null
 
-    fun installUpdate(activity: Activity, document: TLRPC.Document) {
-        val apk = FileLoader.getInstance(UserConfig.selectedAccount).getPathToAttach(document, true) ?: return
-        if (!apk.isFile || apk.length() == 0L || (document.size > 0 && apk.length() != document.size)) {
-            AlertsCreator.createSimpleAlert(activity, LocaleController.getString(R.string.ErrorOccurred)).show()
-            return
+    fun installHint(context: Context): String = LocaleController.getString(
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.Q || Build.VERSION.SDK_INT >= 37 || Settings.canDrawOverlays(context)) {
+            R.string.InuUpdateInstallingHint
+        } else {
+            R.string.InuUpdateInstallingNotificationHint
         }
+    )
+
+    fun installUpdate(activity: Activity, apk: File) {
         if (hasBrokenPackageInstaller()) {
-            AndroidUtilities.openForView(document, false, activity)
+            AndroidUtilities.openForView(apk, apk.name, "application/vnd.android.package-archive", activity, null, false)
             return
         }
         installFromFile(activity, apk)
     }
 
-    fun installFromFile(activity: Activity, apk: File) {
+    private fun installFromFile(activity: Activity, apk: File) {
         if (!apk.exists()) return
         if (dialog?.isShowing == true) return
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O && !activity.packageManager.canRequestPackageInstalls()) {
@@ -194,13 +194,7 @@ object ApkInstaller {
         val subtitle = TextView(context).apply {
             setTextSize(TypedValue.COMPLEX_UNIT_DIP, 12f)
             setTextColor(Theme.getColor(Theme.key_dialogTextGray))
-            text = LocaleController.getString(
-                if (Build.VERSION.SDK_INT < Build.VERSION_CODES.Q || Build.VERSION.SDK_INT >= 37 || Settings.canDrawOverlays(context)) {
-                    R.string.InuUpdateInstallingHint
-                } else {
-                    R.string.InuUpdateInstallingNotificationHint
-                }
-            )
+            text = installHint(context)
         }
         container.addView(
             subtitle,

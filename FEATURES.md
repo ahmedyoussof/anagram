@@ -281,7 +281,7 @@ everything MonoGram has or had: features, then every patch. most things are togg
 | FE132 | **Restricted Features** includes on-device speech… | active | **Restricted Features** includes on-device speech recognition without Premium. |
 | FE133 | **message appearance** lets you hide the standard online… | active | **message appearance** lets you hide the standard online dot and preview the change on the forwarded message. |
 | FE134 | **Slop Features** groups proxy settings and retired… | active | **Slop Features** groups proxy settings and retired features such as colored online dots, with links to replacements when available. |
-| FE135 | **updates** can be checked manually in About | active | Check for updates in About. Switching APKs for plugins was retired on 2026-12-12 in favor of downloadable engines. |
+| FE135 | **updates** come from MonoGram GitHub releases | active | About checks for a newer release, shows its notes, verifies the download and installs it. Beta builds also catch beta updates. Switching APKs for plugins was retired on 2026-12-12 in favor of downloadable engines. |
 | FE136 | chat list sections | active | rounded material 3 cards with adjustable side margins, separate pinned chats - *inspired by Modular Sections (@RnPlugins)* |
 | FE137 | **local folders** once the server limit is reached | active | **local folders** once the server limit is reached, folder icon picker, the list opens on the folder you used last |
 | FE138 | add to folder from any folder | active | the chat selection menu offers "add to folder" inside folders too, so a chat moves between folders without the All chats tab; off by default |
@@ -1241,6 +1241,7 @@ every patch that ever existed on `main`, built from git history. `E` lived in th
 | E614 | sheet-switcher | active | pick the translator and copy the result from the translation window | |
 | E615 | thanos-empty-view | active | keep the delete animation from crashing on a row with no size | |
 | E616 | push-registration-writes | active | avoid full account saves during push registration | |
+| E617 | monogram-version | active | name the app after the MonoGram release and strip native libraries with the installed NDK | |
 
 ### patches: inugram (572)
 

@@ -1,0 +1,14 @@
+diff --git a/TMessagesProj_App/build.gradle b/TMessagesProj_App/build.gradle
+index 643f110..b1a06b8 100644
+--- a/TMessagesProj_App/build.gradle
++++ b/TMessagesProj_App/build.gradle
+@@ -143,8 +143,7 @@ android {
+         buildConfigField "boolean", "INU_EXTERNAL_ENGINES", externalEngines.toString()
+         minSdk 23
+         targetSdk 37
+-        versionName rootProject.ext.verName
+-        ndkVersion "29.0.14206865"
++        versionName System.getenv('MONOGRAM_VERSION')?.replaceFirst('^v', '') ?: rootProject.ext.verName
+ 
+         ndk {
+             def filters = System.getenv('ABI_FILTERS')

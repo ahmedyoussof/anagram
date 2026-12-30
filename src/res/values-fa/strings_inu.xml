@@ -2729,14 +2729,7 @@
     <string name="InuUpdateLastChecked">آخرین بررسی: %1$s</string>
     <string name="InuUpdateCurrent">به‌روزرسانی در دسترس نیست</string>
     <string name="InuUpdateCheckFailed">بررسی به‌روزرسانی‌ها ممکن نبود</string>
-    <string name="InuBuildPluginless">نسخه بدون افزونه فعال است. **رفتن به نسخه کامل >**</string>
-    <string name="InuBuildFull">نسخه کامل فعال است. **رفتن به نسخه بدون افزونه >**</string>
-    <string name="InuSwitchToFull">رفتن به نسخهٔ دارای افزونه</string>
-    <string name="InuSwitchToPluginless">رفتن به نسخهٔ بدون افزونه</string>
-    <string name="InuSwitchPreparing">در حال یافتن نسخهٔ دیگر…</string>
-    <string name="InuSwitchDownloading">در حال دانلود نسخهٔ دیگر…</string>
-    <string name="InuSwitchUnavailable">نسخهٔ سازگار در دسترس نیست</string>
-    <string name="InuSwitchDownloadFailed">دانلود نسخه ممکن نبود</string>
+    <string name="InuUpdateDownloadFailed">دانلود نسخه ممکن نبود</string>
     <string name="InuDrawerFloating">منوی کناری شناور</string>
     <string name="InuDrawerItemsAtBottom">تراز در پایین</string>
     <string name="InuLongCaptions">کپشن بلند هوشمند</string>

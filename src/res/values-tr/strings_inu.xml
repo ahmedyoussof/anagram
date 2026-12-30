@@ -2722,14 +2722,7 @@
     <string name="InuUpdateLastChecked">Son denetim: %1$s</string>
     <string name="InuUpdateCurrent">Güncelleme yok</string>
     <string name="InuUpdateCheckFailed">Güncellemeler denetlenemedi</string>
-    <string name="InuBuildPluginless">Eklentisiz sürüm etkin. **Tam sürüme geç >**</string>
-    <string name="InuBuildFull">Tam sürüm etkin. **Eklentisiz sürüme geç >**</string>
-    <string name="InuSwitchToFull">Eklenti destekli sürüme geç</string>
-    <string name="InuSwitchToPluginless">Eklentisiz sürüme geç</string>
-    <string name="InuSwitchPreparing">Diğer sürüm aranıyor…</string>
-    <string name="InuSwitchDownloading">Diğer sürüm indiriliyor…</string>
-    <string name="InuSwitchUnavailable">Uyumlu sürüm bulunamadı</string>
-    <string name="InuSwitchDownloadFailed">Sürüm indirilemedi</string>
+    <string name="InuUpdateDownloadFailed">Sürüm indirilemedi</string>
     <string name="InuDrawerFloating">Yüzen menü</string>
     <string name="InuDrawerItemsAtBottom">Alta hizala</string>
     <string name="InuLongCaptions">Akıllı uzun açıklamalar</string>

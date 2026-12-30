@@ -184,7 +184,11 @@ pub fn version(root: &Path) -> Result<bool> {
         if semver.is_empty() {
             format!("monogram{infix}-{abi}-{base}-{code}.apk")
         } else {
-            format!("monogram-{abi}-{semver}-{code}.apk")
+            // entiny: the in-app updater looks up exactly these names
+            match abi {
+                "arm64" => format!("monogram-{semver}.apk"),
+                _ => format!("monogram-{semver}-{abi}.apk"),
+            }
         }
     };
     let fields = [

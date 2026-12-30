@@ -9,7 +9,6 @@ import android.widget.TextView
 import desu.inugram.helpers.theme.MonetHelper
 import desu.inugram.helpers.update.UpdateHelper
 import org.telegram.messenger.AndroidUtilities
-import org.telegram.messenger.BuildConfig
 import org.telegram.messenger.BuildVars
 import org.telegram.messenger.LocaleController
 import org.telegram.messenger.R
@@ -36,9 +35,9 @@ class InuSettingsHeader(context: Context) : LinearLayout(context) {
 
     private val title = TextView(context).apply {
         text = if (BuildVars.isBetaApp()) {
-            "entinyGram ${LocaleController.getString(R.string.InuVersionBetaSuffix)}"
+            "MonoGram ${LocaleController.getString(R.string.InuVersionBetaSuffix)}"
         } else {
-            "entinyGram"
+            "MonoGram"
         }
         setTextSize(android.util.TypedValue.COMPLEX_UNIT_DIP, 18f)
         setTypeface(AndroidUtilities.bold())
@@ -48,7 +47,7 @@ class InuSettingsHeader(context: Context) : LinearLayout(context) {
     }
 
     private val subtitle = TextView(context).apply {
-        text = "${UpdateHelper.stockVersionName} (${BuildConfig.STOCK_VERSION_CODE})"
+        text = "${UpdateHelper.appVersionName} · Telegram ${UpdateHelper.stockVersionName}"
         setTextSize(android.util.TypedValue.COMPLEX_UNIT_DIP, 13f)
         setTextColor(Theme.getColor(Theme.key_windowBackgroundWhiteGrayText2))
         isSingleLine = true

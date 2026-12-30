@@ -1,6 +1,5 @@
 package desu.inugram.ui.settings
 
-import desu.inugram.helpers.update.BuildVariantSwitch
 // #if PLUGINS
 import desu.inugram.helpers.plugins.PluginManager
 import desu.inugram.helpers.plugins.ui.PluginUi
@@ -31,7 +30,6 @@ internal object SlopFeatures {
             .setNegativeButton(getString(R.string.Cancel), null)
         if (BuildConfig.INU_PLUGINLESS) {
             dialog.setMessage(getString(R.string.InuSlopPluginless))
-                .setPositiveButton(getString(R.string.InuSwitchToFull)) { _, _ -> BuildVariantSwitch.start(page) }
         } else {
             dialog.setMessage(getString(R.string.InuSlopMovedToPlugin))
                 .setPositiveButton(getString(R.string.InuSlopOpenPlugin)) { _, _ ->

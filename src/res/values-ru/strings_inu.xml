@@ -2756,14 +2756,7 @@
     <string name="InuUpdateLastChecked">Последняя проверка: %1$s</string>
     <string name="InuUpdateCurrent">Обновлений нет</string>
     <string name="InuUpdateCheckFailed">Не удалось проверить обновления</string>
-    <string name="InuBuildPluginless">Установлена сборка без плагинов. **Перейти на полную сборку >**</string>
-    <string name="InuBuildFull">Установлена полная сборка. **Перейти на сборку без плагинов >**</string>
-    <string name="InuSwitchToFull">Перейти на сборку с плагинами</string>
-    <string name="InuSwitchToPluginless">Перейти на сборку без плагинов</string>
-    <string name="InuSwitchPreparing">Поиск другой сборки…</string>
-    <string name="InuSwitchDownloading">Скачивание другой сборки…</string>
-    <string name="InuSwitchUnavailable">Совместимой сборки нет</string>
-    <string name="InuSwitchDownloadFailed">Не удалось скачать сборку</string>
+    <string name="InuUpdateDownloadFailed">Не удалось скачать сборку</string>
     <string name="InuDrawerFloating">Плавающее меню</string>
     <string name="InuDrawerItemsAtBottom">Прижать к низу</string>
     <string name="InuLongCaptions">Умные длинные подписи</string>

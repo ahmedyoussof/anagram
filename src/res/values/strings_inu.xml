@@ -2725,14 +2725,7 @@
     <string name="InuUpdateLastChecked">Last checked: %1$s</string>
     <string name="InuUpdateCurrent">No updates available</string>
     <string name="InuUpdateCheckFailed">Could not check for updates</string>
-    <string name="InuBuildPluginless">You are using the build without plugins. **Switch to the full build >**</string>
-    <string name="InuBuildFull">You are using the full build. **Switch to the build without plugins >**</string>
-    <string name="InuSwitchToFull">Switch to the build with plugins</string>
-    <string name="InuSwitchToPluginless">Switch to the build without plugins</string>
-    <string name="InuSwitchPreparing">Looking for the other build…</string>
-    <string name="InuSwitchDownloading">Downloading the other build…</string>
-    <string name="InuSwitchUnavailable">No compatible build is available</string>
-    <string name="InuSwitchDownloadFailed">Could not download the build</string>
+    <string name="InuUpdateDownloadFailed">Could not download the build</string>
     <string name="InuDrawerFloating">Floating drawer</string>
     <string name="InuDrawerItemsAtBottom">Align to the bottom</string>
     <string name="InuLongCaptions">Smart long captions</string>

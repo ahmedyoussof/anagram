@@ -36,7 +36,6 @@ import org.telegram.messenger.BuildConfig
 import org.telegram.messenger.FileLog
 import org.telegram.messenger.FlagSecureReason
 import org.telegram.messenger.LocaleController.getString
-import org.telegram.messenger.MessageObject
 import org.telegram.messenger.MessagesController
 import org.telegram.messenger.MessagesStorage
 import org.telegram.messenger.NotificationCenter
@@ -308,13 +307,6 @@ object InuHooks {
         org.telegram.messenger.LocaleController.getInstance().recreateFormatters()
     }
 
-    private val newMessagesObserver = NotificationCenter.NotificationCenterDelegate { id, account, args ->
-        if (id != NotificationCenter.didReceiveNewMessages) return@NotificationCenterDelegate
-        @Suppress("UNCHECKED_CAST")
-        val messages = args[1] as? ArrayList<MessageObject> ?: return@NotificationCenterDelegate
-        for (msg in messages) msg.messageOwner?.let { UpdateHelper.onNewMessage(it, account) }
-    }
-
     // entiny: re-assert presence on reconnect because stock resets connection-level online state
     private val connectionStateObserver = NotificationCenter.NotificationCenterDelegate { id, acc, _ ->
         if (id != NotificationCenter.didUpdateConnectionState) return@NotificationCenterDelegate
@@ -346,8 +338,6 @@ object InuHooks {
         AndroidUtilities.runOnUIThread {
             val nc = NotificationCenter.getInstance(account)
             // entiny: drop stale observers before adding because MessagesController can recreate without clearing them
-            nc.removeObserver(newMessagesObserver, NotificationCenter.didReceiveNewMessages)
-            nc.addObserver(newMessagesObserver, NotificationCenter.didReceiveNewMessages)
             nc.removeObserver(connectionStateObserver, NotificationCenter.didUpdateConnectionState)
             nc.addObserver(connectionStateObserver, NotificationCenter.didUpdateConnectionState)
             nc.addObserver(slotObserver, NotificationCenter.appDidLogout)
