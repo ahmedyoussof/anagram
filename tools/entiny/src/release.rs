@@ -179,11 +179,25 @@ pub fn version(root: &Path) -> Result<bool> {
     // entiny: the updater reads the version code from the file name, it never derives it again
     let code = date.parse::<u64>()? * 100 + counter * 10;
     let infix = if track == "beta" { "-beta" } else { "" };
-    let apk = |abi: &str| format!("entinygram{infix}-{abi}-{base}-{code}.apk");
+    let semver = variable("MONOGRAM_VERSION");
+    let apk = |abi: &str| {
+        if semver.is_empty() {
+            format!("monogram{infix}-{abi}-{base}-{code}.apk")
+        } else {
+            format!("monogram-{abi}-{semver}-{code}.apk")
+        }
+    };
     let fields = [
         ("app-ver-name", base.clone()),
         ("app-ver-code", app_code),
-        ("ver-name", format!("{base}-{short}")),
+        (
+            "ver-name",
+            if semver.is_empty() {
+                format!("{base}-{short}")
+            } else {
+                semver.trim_start_matches('v').to_owned()
+            },
+        ),
         ("ver-code", code.to_string()),
         ("day-counter", counter.to_string()),
         ("date", date.clone()),
@@ -196,7 +210,14 @@ pub fn version(root: &Path) -> Result<bool> {
         ),
         ("apk-arm64", apk("arm64")),
         ("apk-arm7", apk("armeabi-v7a")),
-        ("tag", format!("v{base}-{track}.{number}")),
+        (
+            "tag",
+            if semver.is_empty() {
+                format!("v{base}-{track}.{number}")
+            } else {
+                semver.clone()
+            },
+        ),
     ];
     let out = fields
         .iter()
