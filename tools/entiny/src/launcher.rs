@@ -8,7 +8,10 @@ use std::{f64::consts::SQRT_2, fs, path::Path};
 
 const ADAPTIVE: f64 = 108.0;
 const FOREGROUND_SAFE: f64 = 46.0;
-const BG_COLOR: &str = "#FFF20C3C";
+const BG_COLOR: &str = "#FFFFFFFF";
+const NIGHT_BG_TOP: &str = "#FF313131";
+const NIGHT_BG_BOTTOM: &str = "#FF1C1C1C";
+const OLD_BG_TOP: &str = "#FFF20C3C";
 const OLD_BG_BOTTOM: &str = "#FFA00320";
 const BADGE_COLOR: &str = "#FFFFFFFF";
 // entiny: beta glyph from Material Design Icons (Apache-2.0), viewBox 0 0 24 24
@@ -22,6 +25,7 @@ const BADGE_PADDING: f64 = 5.0;
 const BADGE_OUTLINE: f64 = 4.0;
 
 const DRAWABLE: &str = "src/res/launcher/generated/drawable";
+const DRAWABLE_NIGHT: &str = "src/res/launcher/generated/drawable-night";
 const MIPMAP: &str = "src/res/launcher/generated/mipmap";
 const DEBUG_MIPMAP: &str = "src/res/launcher/generated/mipmap-debug";
 
@@ -107,7 +111,7 @@ fn debug_badge() -> Result<String> {
     <path
         android:pathData="{badge}"
         android:fillColor="{BADGE_COLOR}"
-        android:strokeColor="{BG_COLOR}"
+        android:strokeColor="{NIGHT_BG_BOTTOM}"
         android:strokeWidth="{}" />
     <group
         android:translateX="{}"
@@ -116,7 +120,7 @@ fn debug_badge() -> Result<String> {
         android:scaleY="{}">
         <path
             android:pathData="{BETA_PATH}"
-            android:fillColor="{BG_COLOR}" />
+            android:fillColor="{NIGHT_BG_BOTTOM}" />
     </group>"#,
         fmt(BADGE_OUTLINE)?,
         fmt(x)?,
@@ -194,13 +198,26 @@ fn background() -> String {
     )
 }
 
+fn night_background() -> String {
+    format!(
+        r#"<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <gradient
+        android:angle="270"
+        android:startColor="{NIGHT_BG_TOP}"
+        android:endColor="{NIGHT_BG_BOTTOM}" />
+</shape>
+"#
+    )
+}
+
 fn old_background() -> String {
     format!(
         r#"<?xml version="1.0" encoding="utf-8"?>
 <shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
     <gradient
         android:angle="270"
-        android:startColor="{BG_COLOR}"
+        android:startColor="{OLD_BG_TOP}"
         android:endColor="{OLD_BG_BOTTOM}" />
 </shape>
 "#
@@ -252,6 +269,7 @@ pub fn generate(root: &Path) -> Result<bool> {
 
     let targets = [
         (DRAWABLE, "icon_background_inu", &background()),
+        (DRAWABLE_NIGHT, "icon_background_inu", &night_background()),
         (DRAWABLE, "icon_plane_inu", &foreground(&mono, true, "")?),
         (DRAWABLE, "icon_foreground_inu", &regular),
         (DRAWABLE, "icon_foreground_inu_round", &regular),

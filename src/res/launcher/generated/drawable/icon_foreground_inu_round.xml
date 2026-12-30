@@ -10,28 +10,16 @@
         android:scaleX="1.9167"
         android:scaleY="1.9167">
         <path
-            android:pathData="M4 10a7.31 7.31 0 0 0 10 10Z"
-            android:strokeColor="#FFFFFFFF"
-            android:strokeWidth="1.8"
-            android:strokeLineCap="round"
-            android:strokeLineJoin="round" />
+            android:pathData="M1.4 12L22.6 2.8L17.7 21.4L9.8 16L7.8 20.6L5.4 14.4Z"
+            android:fillColor="#FF0678CF" />
         <path
-            android:pathData="m9 15 3-3"
-            android:strokeColor="#FFFFFFFF"
-            android:strokeWidth="1.8"
-            android:strokeLineCap="round"
-            android:strokeLineJoin="round" />
+            android:pathData="M1.4 12L22.6 2.8L9.8 16L5.4 14.4Z"
+            android:fillColor="#FF0DB0EC" />
         <path
-            android:pathData="M17 13a6 6 0 0 0-6-6"
-            android:strokeColor="#FFFFFFFF"
-            android:strokeWidth="1.8"
-            android:strokeLineCap="round"
-            android:strokeLineJoin="round" />
+            android:pathData="M5.4 14.4L16.4 8L9.8 16Z"
+            android:fillColor="#FF065FC0" />
         <path
-            android:pathData="M21 13A10 10 0 0 0 11 3"
-            android:strokeColor="#FFFFFFFF"
-            android:strokeWidth="1.8"
-            android:strokeLineCap="round"
-            android:strokeLineJoin="round" />
+            android:pathData="M9.8 16L12.4 17.6L7.8 20.6Z"
+            android:fillColor="#FF043A8F" />
     </group>
 </vector>

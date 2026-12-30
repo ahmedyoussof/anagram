@@ -143,6 +143,7 @@ pub fn fork_links() -> Vec<Link> {
         link("src/res/assets/*", "TMessagesProj/src/main/assets"),
         res("raw/*", "raw"),
         res("launcher/generated/drawable/*", "drawable"),
+        res("launcher/generated/drawable-night/*", "drawable-night"),
         res("launcher/generated/mipmap/*", "mipmap-anydpi-v26"),
         res("launcher/concepts/webp/*", "drawable-nodpi"),
         res("launcher/concepts/generated/mipmap/*", "mipmap-anydpi-v26"),

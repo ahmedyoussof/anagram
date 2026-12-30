@@ -39,42 +39,9 @@
                         android:scaleY="5.5">
                         <path
                             android:name="glyph1"
-                            android:pathData="M4 10a7.31 7.31 0 0 0 10 10Z"
-                            android:fillColor="#00000000"
-                            android:strokeColor="@color/inu_splash_glyph"
-                            android:strokeAlpha="0"
-                            android:strokeWidth="1.8"
-                            android:strokeLineCap="round"
-                            android:strokeLineJoin="round" />
-                        <path
-                            android:name="glyph2"
-                            android:pathData="m9 15 3-3"
-                            android:fillColor="#00000000"
-                            android:strokeColor="@color/inu_splash_glyph"
-                            android:strokeAlpha="0"
-                            android:strokeWidth="1.8"
-                            android:strokeLineCap="round"
-                            android:strokeLineJoin="round" />
-                        <path
-                            android:name="glyph3"
-                            android:pathData="M17 13a6 6 0 0 0-6-6"
-                            android:fillColor="#00000000"
-                            android:strokeColor="@color/inu_splash_glyph"
-                            android:strokeAlpha="1"
-                            android:trimPathEnd="0"
-                            android:strokeWidth="1.8"
-                            android:strokeLineCap="round"
-                            android:strokeLineJoin="round" />
-                        <path
-                            android:name="glyph4"
-                            android:pathData="M21 13A10 10 0 0 0 11 3"
-                            android:fillColor="#00000000"
-                            android:strokeColor="@color/inu_splash_glyph"
-                            android:strokeAlpha="1"
-                            android:trimPathEnd="0"
-                            android:strokeWidth="1.8"
-                            android:strokeLineCap="round"
-                            android:strokeLineJoin="round" />
+                            android:pathData="M1.4 12L22.6 2.8L17.7 21.4L9.8 16L7.8 20.6L5.4 14.4Z"
+                            android:fillColor="@color/inu_splash_glyph"
+                            android:fillAlpha="0" />
                     </group>
                 </group>
             </group>
@@ -106,51 +73,9 @@
         <aapt:attr name="android:animation">
             <set>
                 <objectAnimator
-                    android:propertyName="strokeAlpha"
+                    android:propertyName="fillAlpha"
                     android:startOffset="200"
                     android:duration="100"
-                    android:valueFrom="0"
-                    android:valueTo="1"
-                    android:valueType="floatType"
-                    android:interpolator="@android:interpolator/fast_out_slow_in"/>
-            </set>
-        </aapt:attr>
-    </target>
-    <target android:name="glyph2">
-        <aapt:attr name="android:animation">
-            <set>
-                <objectAnimator
-                    android:propertyName="strokeAlpha"
-                    android:startOffset="200"
-                    android:duration="100"
-                    android:valueFrom="0"
-                    android:valueTo="1"
-                    android:valueType="floatType"
-                    android:interpolator="@android:interpolator/fast_out_slow_in"/>
-            </set>
-        </aapt:attr>
-    </target>
-    <target android:name="glyph3">
-        <aapt:attr name="android:animation">
-            <set>
-                <objectAnimator
-                    android:propertyName="trimPathEnd"
-                    android:startOffset="250"
-                    android:duration="200"
-                    android:valueFrom="0"
-                    android:valueTo="1"
-                    android:valueType="floatType"
-                    android:interpolator="@android:interpolator/fast_out_slow_in"/>
-            </set>
-        </aapt:attr>
-    </target>
-    <target android:name="glyph4">
-        <aapt:attr name="android:animation">
-            <set>
-                <objectAnimator
-                    android:propertyName="trimPathEnd"
-                    android:startOffset="300"
-                    android:duration="200"
                     android:valueFrom="0"
                     android:valueTo="1"
                     android:valueType="floatType"
