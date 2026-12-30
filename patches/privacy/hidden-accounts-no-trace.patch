@@ -31,7 +31,7 @@ index d4ad0f175b..4c2089b11a 100644
 -                if (systemAccount == null) {
 +                if (systemAccount == null && !desu.inugram.helpers.security.SystemAccountHelper.isHidden(currentAccount)) {
                      try {
-                         systemAccount = new Account("" + getUserConfig().getClientUserId(), "ua.entaytion.entinygram");
+                         systemAccount = new Account("" + getUserConfig().getClientUserId(), "com.ahmedyoussof.monogram");
                          am.addAccountExplicitly(systemAccount, "", null);
 @@ -447,7 +447,7 @@ public class ContactsController extends BaseController {
                  boolean found = false;
@@ -45,7 +45,7 @@ index d4ad0f175b..4c2089b11a 100644
 @@ -536,7 +536,7 @@ public class ContactsController extends BaseController {
                      }
                      try {
-                         systemAccount = new Account("" + getUserConfig().getClientUserId(), "ua.entaytion.entinygram");
+                         systemAccount = new Account("" + getUserConfig().getClientUserId(), "com.ahmedyoussof.monogram");
 -                        if (desu.inugram.helpers.security.SystemAccountHelper.isHidden()) systemAccount = null; else am.addAccountExplicitly(systemAccount, "", null);
 +                        if (desu.inugram.helpers.security.SystemAccountHelper.isHidden(currentAccount)) systemAccount = null; else am.addAccountExplicitly(systemAccount, "", null);
                      } catch (Exception ignore) {

@@ -154,7 +154,7 @@
     <string name="InuAppIconDescBlush">Мягкий розовый, переходящий в жёлтый</string>
     <string name="InuAppIconDescConstellation">Звёзды, соединённые сигналом</string>
     <string name="InuAppIconDescCrimson">Кровавая луна над сумерками сакуры</string>
-    <string name="InuAppIconDescDefault">Классическая тарелка entinyGram</string>
+    <string name="InuAppIconDescDefault">Классическая тарелка MonoGram</string>
     <string name="InuAppIconDescDish">Только тарелка, ничего лишнего</string>
     <string name="InuAppIconDescGold">Сплошное золотое покрытие</string>
     <string name="InuAppIconDescGoogle26">Глянцевый синий на мягком белом</string>
@@ -177,7 +177,7 @@
     <string name="InuAppIconInuTribute">Дань Inu</string>
     <string name="InuAppIconInverse">Инверсия</string>
     <string name="InuAppIconJungle">Джунгли</string>
-    <string name="InuAppIconLicenseConcept">Концепт иконки от **entinyGram**</string>
+    <string name="InuAppIconLicenseConcept">Концепт иконки от **MonoGram**</string>
     <string name="InuAppIconLicenseInugram">Временная иконка — приветствуются варианты получше</string>
     <string name="InuAppIconLicenseTelegram">Иконка от **Telegram**. Все права защищены.</string>
     <string name="InuAppIconLunar">Лунная</string>
@@ -185,7 +185,7 @@
     <string name="InuAppIconMono">Моно</string>
     <string name="InuAppIconNothing">Nothing</string>
     <string name="InuAppIconNoxSky">Nox Sky</string>
-    <string name="InuAppIconOldEntinygram">Старый entinyGram</string>
+    <string name="InuAppIconOldEntinygram">Старый MonoGram</string>
     <string name="InuAppIconOrbit">Орбита</string>
     <string name="InuAppIconOsu">osu!</string>
     <string name="InuAppIconRadar">Радар</string>
@@ -315,7 +315,7 @@
     <string name="InuBackupImportSheetTitle">Применить эти настройки?</string>
     <string name="InuBackupImportSuccess">Импортировано настроек: %1$d</string>
     <string name="InuBackupReset">Сбросить настройки</string>
-    <string name="InuBackupResetConfirm">Сбросит все настройки entinyGram (включая переводчик) по умолчанию. Чаты, аккаунты, API-ключи, ИИ-провайдеры, UnifiedPush, код-пароли, прокси и облачная синхронизация останутся.\n\nЭто нельзя отменить.</string>
+    <string name="InuBackupResetConfirm">Сбросит все настройки MonoGram (включая переводчик) по умолчанию. Чаты, аккаунты, API-ключи, ИИ-провайдеры, UnifiedPush, код-пароли, прокси и облачная синхронизация останутся.\n\nЭто нельзя отменить.</string>
     <string name="InuBackupResetFailed">Не удалось сбросить настройки</string>
     <string name="InuBackupResetNoChanges">Настройки уже имеют значения по умолчанию</string>
     <string name="InuBackupResetSuccess">Сброшено %1$d настроек</string>
@@ -451,7 +451,7 @@
     <string name="InuChatKeepPositionOnReply">Не прокручивать после ответа</string>
     <string name="InuChatKeepPositionOnReplyInfo">Пока ниже есть непрочитанные сообщения, отправка ответа не переносит в конец чата</string>
     <string name="InuAppNameTelegram">Называть приложение Telegram</string>
-    <string name="InuAppNameTelegramInfo">В лаунчере и приложении будет название Telegram, иконка не меняется. В заголовке уведомлений останется entinyGram</string>
+    <string name="InuAppNameTelegramInfo">В лаунчере и приложении будет название Telegram, иконка не меняется. В заголовке уведомлений останется MonoGram</string>
     <string name="InuMarkdownLinks">Ссылки вида [текст](адрес)</string>
     <string name="InuMarkdownLinksInfo">Сообщение, набранное как [текст](https://…), отправляется ссылкой</string>
     <string name="InuChatBackgroundSection">Фон чата</string>
@@ -545,7 +545,7 @@
     <string name="InuCloudSync">Синхронизация настроек</string>
     <string name="InuCloudSyncAccountInactive">Аккаунт больше не активен. Для продолжения синхронизации нужно выбрать другой.</string>
     <string name="InuCloudSyncAuto">Автозагрузка</string>
-    <string name="InuCloudSyncDesc">Сохраняет настройки entinyGram в облако Telegram через [CloudStorage API](https://core.telegram.org/bots/webapps#cloudstorage) — данные не попадают на сторонние серверы.</string>
+    <string name="InuCloudSyncDesc">Сохраняет настройки MonoGram в облако Telegram через [CloudStorage API](https://core.telegram.org/bots/webapps#cloudstorage) — данные не попадают на сторонние серверы.</string>
     <string name="InuCloudSyncedAt">последняя копия %1$s</string>
     <string name="InuCloudSyncFailed">Сбой синхронизации</string>
     <string name="InuCloudSyncing">Синхронизация…</string>
@@ -603,13 +603,13 @@
     <string name="InuCrashDescOom">Извиняемся. Логи краша не очень полезны при нехватке памяти — тут помогает хипдамп.</string>
     <string name="InuCrashDiscard">Отбросить</string>
     <string name="InuCrashNotifText">Нажать для перезапуска</string>
-    <string name="InuCrashNotifTitle">Сбой entinyGram</string>
-    <string name="InuCrashOomEnableLogs">Для создания хипдампов при OOM нужно включить режим отладки в настройках entinyGram > О приложении.</string>
+    <string name="InuCrashNotifTitle">Сбой MonoGram</string>
+    <string name="InuCrashOomEnableLogs">Для создания хипдампов при OOM нужно включить режим отладки в настройках MonoGram > О приложении.</string>
     <string name="InuCrashPluginHooks">Во время краша работали хуки плагинов, причиной может быть один из них:</string>
     <string name="InuCrashShare">Поделиться логом</string>
     <string name="InuCrashShareHeapDump">Сохранить дамп кучи</string>
-    <string name="InuCrashTitle">В прошлый раз entinyGram завершился с ошибкой</string>
-    <string name="InuCrashTitleOom">entinyGram исчерпал память</string>
+    <string name="InuCrashTitle">В прошлый раз MonoGram завершился с ошибкой</string>
+    <string name="InuCrashTitleOom">MonoGram исчерпал память</string>
     <string name="InuCreateAsSupergroup">Создать как супергруппу</string>
     <string name="InuCreatedDate">Создан: %s</string>
     <string name="InuCustomizeMessages">Скрыть в сообщениях</string>
@@ -660,8 +660,8 @@
     <string name="InuDeleteSelectedProfilePhotosConfirm">Удалить %1$d выбранных фото?</string>
     <string name="InuDeselectAll">Снять выделение</string>
     <string name="InuDesignStyle">Стиль оформления</string>
-    <string name="InuDevBadge">Команда entinyGram</string>
-    <string name="InuDevBadgeInfo">Этот аккаунт подтверждён командой entinyGram.</string>
+    <string name="InuDevBadge">Команда MonoGram</string>
+    <string name="InuDevBadgeInfo">Этот аккаунт подтверждён командой MonoGram.</string>
     <string name="InuDeviceSection">Устройство</string>
     <string name="InuDeviceSpoof">Подмена устройства</string>
     <string name="InuDeviceSpoofApp">Версия приложения</string>
@@ -800,8 +800,8 @@
     <string name="InuDonateRowInfo">Способы поддержки и мой бейдж</string>
     <string name="InuSupporterNumber">номер</string>
     <string name="InuSupporterSince">с нами с</string>
-    <string name="InuSupporterCardNote">Спасибо за поддержку! entinyGram бесплатный для всех, а бейдж — это благодарность, а не платные функции.</string>
-    <string name="InuSupporterInfo">entinyGram бесплатен для всех. Поддержка добровольна и не открывает дополнительных функций.</string>
+    <string name="InuSupporterCardNote">Спасибо за поддержку! MonoGram бесплатный для всех, а бейдж — это благодарность, а не платные функции.</string>
+    <string name="InuSupporterInfo">MonoGram бесплатен для всех. Поддержка добровольна и не открывает дополнительных функций.</string>
     <string name="InuSupporterThanks">Любой взнос открывает бейдж рядом с именем. При сумме от 1 $ его можно настроить на 50 лет.</string>
     <string name="InuSupporterMine">Мой бейдж</string>
     <string name="InuDonateSectionCards">Карты</string>
@@ -809,7 +809,7 @@
     <string name="InuDonateSectionCrypto">Крипто</string>
     <string name="InuDonateSectionOther">Другое</string>
     <string name="InuDonateSheetInfo">Нажатие копирует или открывает ссылку. Исключительно по желанию.</string>
-    <string name="InuDonateSheetTitle">Поддержать entinyGram</string>
+    <string name="InuDonateSheetTitle">Поддержать MonoGram</string>
     <string name="InuDonateThanks">Спасибо, что ты здесь ❤️</string>
     <string name="InuDonateWebsite">Все способы на сайте</string>
     <string name="InuDontAutoplayWidgets">Не запускать виджеты автоматически</string>
@@ -1085,7 +1085,7 @@
     <string name="InuHideCollectibleStatus">Статус коллекционного эмодзи</string>
     <string name="InuHideCustomTheme">Отключить кастомную тему</string>
     <string name="InuHideCustomWallpaper">Скрыть обои</string>
-    <string name="InuHideDevBadges">Отключить бейджи entinyGram</string>
+    <string name="InuHideDevBadges">Отключить бейджи MonoGram</string>
     <string name="InuHideDevBadgesInfo">Они ничего не означают, не дают преимуществ — просто благодарность от разработчика</string>
     <string name="InuSettingsWebLinks">Удобное копирование ссылок</string>
     <string name="InuSettingsWebLinksInfo">Копировать ссылки на настройки в виде https://t.me/entinySettings/…</string>
@@ -1104,7 +1104,7 @@
     <string name="InuHideGiveaways">Розыгрыши</string>
     <string name="InuHideGroupStickerPack">Скрывать подсказку эмодзи-пака группы</string>
     <string name="InuHideHashtagSuggestions">Скрывать подсказки хэштегов</string>
-    <string name="InuHideInugramSettings">Скрыть настройки entinyGram</string>
+    <string name="InuHideInugramSettings">Скрыть настройки MonoGram</string>
     <string name="InuHideIvSummary">Краткий пересказ Instant View</string>
     <string name="InuHideJoinBar">«Подписаться» в каналах</string>
     <string name="InuHideJoinBarInfo">Подписаться можно в профиле канала</string>
@@ -1113,7 +1113,7 @@
     <string name="InuHideMessageSummary">Кнопка пересказа сообщения</string>
     <string name="InuHideMyPhoneNumber">Мой номер</string>
     <string name="InuHideSystemAccount">Скрыть аккаунт в системе</string>
-    <string name="InuHideSystemAccountInfo">Убирает entinyGram из системного списка аккаунтов. Пока включено, контакты не синхронизируются с телефонной книгой.</string>
+    <string name="InuHideSystemAccountInfo">Убирает MonoGram из системного списка аккаунтов. Пока включено, контакты не синхронизируются с телефонной книгой.</string>
     <string name="InuHidePaidReactionUpsell">Продвижение платных реакций</string>
     <string name="InuHidePinnedForever">Всегда в этом чате</string>
     <string name="InuHidePinnedTitle">Скрыть закреплённые сообщения</string>
@@ -1344,10 +1344,10 @@
     <string name="InuMarketEmpty">Здесь пока пусто</string>
     <string name="InuMarketEmptySearch">Ничего не найдено</string>
     <string name="InuMarketFailed">Не удалось загрузить каталог</string>
-    <string name="InuMarketFeaturedTitle">От entinyGram</string>
+    <string name="InuMarketFeaturedTitle">От MonoGram</string>
     <string name="InuMarketFilters">Фильтры</string>
     <string name="InuMarketGroupCommunity">Сообщество</string>
-    <string name="InuMarketGroupOfficial">entinyGram</string>
+    <string name="InuMarketGroupOfficial">MonoGram</string>
     <string name="InuMarketExteraNeeded">Для установки этого плагина нужно скачать и включить движок exteraGram в разделе «Плагины».</string>
     <string name="InuMarketInstalled">Установленные</string>
     <string name="InuMarketLoading">Загружаю каталог…</string>
@@ -1361,7 +1361,7 @@
     <string name="InuMarketShow">Показать</string>
     <string name="InuMarketSortDefault">По умолчанию</string>
     <string name="InuMarketSortInstalled">Сначала установленные</string>
-    <string name="InuMarketSourceOfficial">entinyGram</string>
+    <string name="InuMarketSourceOfficial">MonoGram</string>
     <string name="InuMarketTagAi">Перевод и ИИ</string>
     <string name="InuMarketTagAiAbout">перевод и LLM-помощники</string>
     <string name="InuMarketTagCalls">Звонки</string>
@@ -1627,7 +1627,7 @@
     <string name="InuNoProfilePhotos">Фотографии профиля не найдены</string>
     <string name="InuNothingToTranslate">Нет сообщений для перевода.</string>
     <string name="InuNotificationIcon">Иконка уведомления</string>
-    <string name="InuNotificationIconEntinygram">entinyGram</string>
+    <string name="InuNotificationIconEntinygram">MonoGram</string>
     <string name="InuNotificationIconOldEntinygram">Старый</string>
     <string name="InuNotificationIconTelegram">Telegram</string>
     <string name="InuNotifyBellInMenu">Перенести колокольчик в меню чата</string>
@@ -1647,7 +1647,7 @@
     <string name="InuParanoiaCount">%1$d чатов</string>
     <string name="InuParanoiaDisableNotifications">Отключить уведомления</string>
     <string name="InuParanoiaDisguise">Маскировка под Telegram</string>
-    <string name="InuParanoiaDisguiseInfo">Меняются только иконка и имя в лаунчере; в уведомлениях по-прежнему отображается «entinyGram».</string>
+    <string name="InuParanoiaDisguiseInfo">Меняются только иконка и имя в лаунчере; в уведомлениях по-прежнему отображается «MonoGram».</string>
     <string name="InuParanoiaEnable">Войти в режим паранойи</string>
     <string name="InuParanoiaEnableConfirm">Включить режим паранойи и перезапустить? Пункт исчезнет — вернуться можно кодом выхода в поиске по чатам или переустановкой.</string>
     <string name="InuParanoiaExit">Выйти из режима паранойи</string>
@@ -1695,7 +1695,7 @@
     <string name="InuPasscodeRemove">Удалить код-пароль</string>
     <string name="InuPasscodeRemoveConfirm">Удалить код-пароль для этого аккаунта?</string>
     <string name="InuPasscodeSet">Установить код-пароль</string>
-    <string name="InuPasscodeShowInSettings">Показывать в настройках entinyGram</string>
+    <string name="InuPasscodeShowInSettings">Показывать в настройках MonoGram</string>
     <string name="InuPasscodeShowInSettingsInfo">Когда выключено, эта страница открывается **только** по ссылке ниже — её стоит сохранить сразу, потом она не меняется.</string>
     <string name="InuPasscodeStateHidden">Скрыт</string>
     <string name="InuPasscodeStateNone">Не настроен</string>
@@ -2041,7 +2041,7 @@
     <string name="InuPluginsEngineDisabled">Плагины сейчас отключены
 
 Для установки нужно включить их в настройках</string>
-    <string name="InuPluginsErrorApiVersion">Нужна более новая версия entinyGram (API плагинов %1$d, в приложении %2$d)</string>
+    <string name="InuPluginsErrorApiVersion">Нужна более новая версия MonoGram (API плагинов %1$d, в приложении %2$d)</string>
     <string name="InuPluginsErrorBadAssets">Некорректные встроенные файлы (%1$s)</string>
     <string name="InuPluginsErrorBadGrant">Запрошены некорректные разрешения (%1$s)</string>
     <string name="InuPluginsErrorNoManifest">Некорректный плагин (нет заголовка метаданных)</string>
@@ -2413,8 +2413,8 @@
     <string name="InuSendWithoutViaConfirm">Отправить этот результат как обычное сообщение (без «via»)?</string>
     <string name="InuSendWithoutViaRestrictedConfirm">Инлайн-боты в этом чате ограничены. Отправить результат как обычное сообщение?</string>
     <string name="InuSetReminder">Задать напоминание</string>
-    <string name="InuSettingNotFound">Эта настройка недоступна в этой версии entinyGram</string>
-    <string name="InuSettings">Настройки entinyGram</string>
+    <string name="InuSettingNotFound">Эта настройка недоступна в этой версии MonoGram</string>
+    <string name="InuSettings">Настройки MonoGram</string>
     <string name="InuSettingsInfo">сквозь землю и ветер я следую за тобой</string>
     <string name="InuSettingsShowAccounts">Показывать аккаунты в настройках</string>
     <string name="InuShorterSwipeGestures">Короткие свайпы</string>
@@ -2685,7 +2685,7 @@
     <string name="InuUserProfile">Профиль пользователя</string>
     <string name="InuUseSystemEmoji">Системные эмодзи</string>
     <string name="InuUseSystemEmojiInfo">Рисует эмодзи системным шрифтом вместо набора Telegram. Для применения везде нужен перезапуск.</string>
-    <string name="InuVersion">entinyGram %1$s (%2$s)</string>
+    <string name="InuVersion">MonoGram %1$s (%2$s)</string>
     <string name="InuVersionBetaSuffix">(Бета)</string>
     <string name="InuViewOnceShowNormal">Показывать как обычное фото</string>
     <string name="InuVoiceMessages">Голосовые сообщения</string>
@@ -2749,8 +2749,8 @@
     <string name="InuLocalReactions">Локальные реакции</string>
     <string name="InuLocalReactionsInfo">До 3 реакций без Premium. Дополнительные реакции хранятся локально и не видны другим.</string>
     <string name="InuSlopOnlineDots">Цветные точки онлайна</string>
-    <string name="InuSlopMovedToPlugin">Эта функция доступна в виде официального плагина entinyGram.</string>
-    <string name="InuSlopPluginless">Для установки официального плагина entinyGram нужна сборка с плагинами.</string>
+    <string name="InuSlopMovedToPlugin">Эта функция доступна в виде официального плагина MonoGram.</string>
+    <string name="InuSlopPluginless">Для установки официального плагина MonoGram нужна сборка с плагинами.</string>
     <string name="InuSlopOpenPlugin">Открыть плагин</string>
     <string name="InuUpdateCheckNow">Проверить сейчас</string>
     <string name="InuUpdateLastChecked">Последняя проверка: %1$s</string>
@@ -2889,11 +2889,11 @@
     <string name="InuExternalEngineMissing">Движок плагинов не установлен. Нужно выбрать один или оба движка для запуска плагинов.</string>
     <string name="InuExternalEngineDownload">Скачать и включить</string>
     <string name="InuExternalEngineDownloading">Загрузка… %1$d%%</string>
-    <string name="InuExternalEngineConfirm">Скачать версию %1$s (%2$s) и включить этот движок? Перед запуском entinyGram проверит подпись издателя.</string>
+    <string name="InuExternalEngineConfirm">Скачать версию %1$s (%2$s) и включить этот движок? Перед запуском MonoGram проверит подпись издателя.</string>
     <string name="InuExternalEngineCurrent">Установлена последняя версия %1$s.</string>
-    <string name="InuExternalEngineUpdateConfirm">Обновить с %1$s до %2$s (%3$s)? Перед установкой entinyGram проверит подпись.</string>
+    <string name="InuExternalEngineUpdateConfirm">Обновить с %1$s до %2$s (%3$s)? Перед установкой MonoGram проверит подпись.</string>
     <string name="InuExternalEngineUpdateFailed">Не удалось обновить движок. Установленная версия сохранена.</string>
-    <string name="InuExternalEngineRestart">Для применения изменений нужен перезапуск entinyGram</string>
+    <string name="InuExternalEngineRestart">Для применения изменений нужен перезапуск MonoGram</string>
     <string name="InuExternalEngineUnavailable">Нет совместимого движка</string>
     <string name="InuExternalEngineUnsupported">Для движков плагинов требуется 64-битное устройство ARM с Android 8 или новее.</string>
     <string name="InuPythonSettingsNotReady">Движок exteraGram не готов. Включите его или перезапустите приложение.</string>
@@ -2943,7 +2943,7 @@
     <string name="InuFeedMode">Режим ленты</string>
     <string name="InuFeedModeTelegramNews">Новости Telegram</string>
     <string name="InuFeedModeCustom">Своя лента каналов</string>
-    <string name="InuFeedModeInfo">Выбор между официальными Новостями Telegram и лентой каналов entinyGram с папками и фильтрами.</string>
+    <string name="InuFeedModeInfo">Выбор между официальными Новостями Telegram и лентой каналов MonoGram с папками и фильтрами.</string>
     <string name="InuWarnLinkMismatch">Предупреждать о подмене ссылок</string>
     <string name="InuLinkMismatch">Адрес ссылки не совпадает</string>
     <string name="InuConfirmBotCommands">Подтверждать отправку команд ботам</string>

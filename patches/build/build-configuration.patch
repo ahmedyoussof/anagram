@@ -394,7 +394,7 @@ index 517c7eb700..ac132035c3 100644
      buildToolsVersion '36.0.0'
 +    ndkVersion "27.2.12479018"
  
-     defaultConfig.applicationId = "ua.entaytion.entinygram"
+     defaultConfig.applicationId = "com.ahmedyoussof.monogram"
  
 +    sourceSets.main.jniLibs.srcDirs = ['../TMessagesProj/jni/']
  
