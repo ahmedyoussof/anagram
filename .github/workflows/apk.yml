@@ -1,6 +1,9 @@
 name: Build APK
 
 on:
+  push:
+    tags:
+      - 'v*'
   workflow_dispatch:
     inputs:
       prerelease:
@@ -169,8 +172,8 @@ jobs:
         env:
           INU_DAY_STATE: ${{ vars.INU_DAY_STATE || '' }}
           INU_TRACK_STATE: ${{ vars.INU_TRACK_STATE || '' }}
-          PRERELEASE: ${{ (inputs.prerelease == true || inputs.prerelease == 'true') && 'true' || 'false' }}
-          MONOGRAM_VERSION: ${{ inputs.version }}
+          PRERELEASE: ${{ (inputs.prerelease == true || inputs.prerelease == 'true' || contains(github.ref_name, 'beta')) && 'true' || 'false' }}
+          MONOGRAM_VERSION: ${{ inputs.version || github.ref_name }}
         run: cargo entiny release-version
 
       - uses: gradle/actions/setup-gradle@0723195856401067f7a2779048b490ace7a47d7c # v5
@@ -214,7 +217,7 @@ jobs:
         env:
           COMMIT_ID: ${{ github.sha }}
           INU_BUILD: ${{ steps.info.outputs.ver-code }}
-          INU_BUILD_TYPE: ${{ (inputs.prerelease == true || inputs.prerelease == 'true') && 'beta' || 'release' }}
+          INU_BUILD_TYPE: ${{ (inputs.prerelease == true || inputs.prerelease == 'true' || contains(github.ref_name, 'beta')) && 'beta' || 'release' }}
           ABI_FILTERS: ${{ matrix.abi }}
           CCACHE_COMPILERCHECK: content
           CCACHE_SLOPPINESS: time_macros,file_macro,include_file_mtime,include_file_ctime,locale,system_headers
@@ -361,7 +364,7 @@ jobs:
       - name: Stage artifacts
         env:
           # Boolean input quirk: `== 'true'` never matches a real boolean, so accept both shapes.
-          LAST_UPLOADED_SHA: ${{ (inputs.prerelease == true || inputs.prerelease == 'true') && vars.LAST_BUILD_SHA || vars.LAST_RELEASE_SHA }}
+          LAST_UPLOADED_SHA: ${{ (inputs.prerelease == true || inputs.prerelease == 'true' || contains(github.ref_name, 'beta')) && vars.LAST_BUILD_SHA || vars.LAST_RELEASE_SHA }}
         run: |
           mkdir -p out
           apk='${{ steps.info.outputs.apk-arm64 }}'
@@ -400,7 +403,7 @@ jobs:
       - name: Generate release notes
         env:
           # Boolean input quirk: `== 'true'` never matches a real boolean, so accept both shapes.
-          PRERELEASE: ${{ (inputs.prerelease == true || inputs.prerelease == 'true') && 'true' || 'false' }}
+          PRERELEASE: ${{ (inputs.prerelease == true || inputs.prerelease == 'true' || contains(github.ref_name, 'beta')) && 'true' || 'false' }}
         run: cargo entiny release-notes out
 
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
@@ -466,7 +469,7 @@ jobs:
 
           # out/*.apk is arm64 alone, or arm64 + arm7 when build_arm7 was on.
           prerelease_flag=""
-          if [ "${{ inputs.prerelease }}" = "true" ]; then prerelease_flag="--prerelease"; fi
+          if [ "${{ inputs.prerelease }}" = "true" ] || echo "${{ github.ref_name }}" | grep -q beta; then prerelease_flag="--prerelease"; fi
           gh release create "$tag" \
             --target "$GITHUB_SHA" \
             --title  "$title" \
@@ -484,7 +487,7 @@ jobs:
         continue-on-error: true
         env:
           GH_TOKEN: ${{ secrets.GH_VARS_TOKEN || github.token }}
-          PRE_RELEASE: ${{ inputs.prerelease }}
+          PRE_RELEASE: ${{ inputs.prerelease || contains(github.ref_name, 'beta') }}
         run: |
           next_day_counter=$((${{ needs.meta.outputs.day-counter }} + 1))
           gh variable set INU_DAY_STATE --body "${{ needs.meta.outputs.date }}:$next_day_counter"
