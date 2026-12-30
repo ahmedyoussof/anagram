@@ -159,7 +159,7 @@ jobs:
         run: |
           if [ -z "$GOOGLE_SERVICES_JSON" ]; then
             echo "::warning::GOOGLE_SERVICES_JSON secret missing, using a placeholder. Push notifications will not work in this build."
-            GOOGLE_SERVICES_JSON='{"project_info":{"project_number":"000000000000","project_id":"monogram-placeholder","storage_bucket":"monogram-placeholder.appspot.com"},"client":[{"client_info":{"mobilesdk_app_id":"1:000000000000:android:0000000000000000000000","android_client_info":{"package_name":"com.ahmedyoussof.monogram"}},"oauth_client":[],"api_key":[{"current_key":"placeholder"}],"services":{"appinvite_service":{"other_platform_oauth_client":[]}}}],"configuration_version":"1"}'
+            GOOGLE_SERVICES_JSON='{"project_info":{"project_number":"000000000000","project_id":"monogram-placeholder","storage_bucket":"monogram-placeholder.appspot.com"},"client":[{"client_info":{"mobilesdk_app_id":"1:000000000000:android:0000000000000000000000","android_client_info":{"package_name":"com.monogram"}},"oauth_client":[],"api_key":[{"current_key":"placeholder"}],"services":{"appinvite_service":{"other_platform_oauth_client":[]}}}],"configuration_version":"1"}'
           fi
           printf '%s' "$GOOGLE_SERVICES_JSON" > worktree/TMessagesProj/google-services.json
           printf '%s' "$GOOGLE_SERVICES_JSON" > worktree/TMessagesProj_App/google-services.json

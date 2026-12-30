@@ -10,7 +10,7 @@ use std::{
     time::{Duration, SystemTime},
 };
 
-const APP: &str = "com.ahmedyoussof.monogram";
+const APP: &str = "com.monogram";
 const OVERRIDE_DIR: &str = "theme-override";
 const RELOAD: &str = "desu.inugram.RELOAD_THEME";
 const THEMES: &[(&str, &str)] = &[

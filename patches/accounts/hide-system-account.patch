@@ -11,12 +11,12 @@ index 9db9514bbe..bcd56088b5 100644
 +                return;
 +            }
              try {
-                 Account[] accounts = am.getAccountsByType("com.ahmedyoussof.monogram");
+                 Account[] accounts = am.getAccountsByType("com.monogram");
                  for (int a = 0; a < accounts.length; a++) {
 @@ -532,7 +536,7 @@ public class ContactsController extends BaseController {
                      }
                      try {
-                         systemAccount = new Account("" + getUserConfig().getClientUserId(), "com.ahmedyoussof.monogram");
+                         systemAccount = new Account("" + getUserConfig().getClientUserId(), "com.monogram");
 -                        am.addAccountExplicitly(systemAccount, "", null);
 +                        if (desu.inugram.helpers.security.SystemAccountHelper.isHidden()) systemAccount = null; else am.addAccountExplicitly(systemAccount, "", null);
                      } catch (Exception ignore) {
@@ -47,7 +47,7 @@ index c27a01b454..f142a7c255 100644
 @@ -2,7 +2,7 @@
  
  <account-authenticator xmlns:android="http://schemas.android.com/apk/res/android"
-     android:accountType="com.ahmedyoussof.monogram"
+     android:accountType="com.monogram"
 -    android:icon="@drawable/ic_launcher_dr"
 -    android:smallIcon="@drawable/ic_launcher_dr"
 +    android:icon="@mipmap/ic_launcher"

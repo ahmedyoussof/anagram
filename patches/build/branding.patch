@@ -207,7 +207,7 @@ index 655e3c9c9c..ec61cdfeef 100644
              AccountManager am = AccountManager.get(ApplicationLoader.applicationContext);
              try {
 -                Account[] accounts = am.getAccountsByType("org.telegram.messenger");
-+                Account[] accounts = am.getAccountsByType("com.ahmedyoussof.monogram");
++                Account[] accounts = am.getAccountsByType("com.monogram");
                  for (int a = 0; a < accounts.length; a++) {
                      Account acc = accounts[a];
                      boolean found = false;
@@ -216,7 +216,7 @@ index 655e3c9c9c..ec61cdfeef 100644
                  if (systemAccount == null) {
                      try {
 -                        systemAccount = new Account("" + getUserConfig().getClientUserId(), "org.telegram.messenger");
-+                        systemAccount = new Account("" + getUserConfig().getClientUserId(), "com.ahmedyoussof.monogram");
++                        systemAccount = new Account("" + getUserConfig().getClientUserId(), "com.monogram");
                          am.addAccountExplicitly(systemAccount, "", null);
                      } catch (Exception ignore) {
  
@@ -225,7 +225,7 @@ index 655e3c9c9c..ec61cdfeef 100644
              systemAccount = null;
              AccountManager am = AccountManager.get(ApplicationLoader.applicationContext);
 -            Account[] accounts = am.getAccountsByType("org.telegram.messenger");
-+            Account[] accounts = am.getAccountsByType("com.ahmedyoussof.monogram");
++            Account[] accounts = am.getAccountsByType("com.monogram");
              for (int a = 0; a < accounts.length; a++) {
                  Account acc = accounts[a];
                  boolean found = false;
@@ -234,7 +234,7 @@ index 655e3c9c9c..ec61cdfeef 100644
                      AccountManager am = AccountManager.get(ApplicationLoader.applicationContext);
                      try {
 -                        Account[] accounts = am.getAccountsByType("org.telegram.messenger");
-+                        Account[] accounts = am.getAccountsByType("com.ahmedyoussof.monogram");
++                        Account[] accounts = am.getAccountsByType("com.monogram");
                          systemAccount = null;
                          for (int a = 0; a < accounts.length; a++) {
                              Account acc = accounts[a];
@@ -243,7 +243,7 @@ index 655e3c9c9c..ec61cdfeef 100644
                      }
                      try {
 -                        systemAccount = new Account("" + getUserConfig().getClientUserId(), "org.telegram.messenger");
-+                        systemAccount = new Account("" + getUserConfig().getClientUserId(), "com.ahmedyoussof.monogram");
++                        systemAccount = new Account("" + getUserConfig().getClientUserId(), "com.monogram");
                          am.addAccountExplicitly(systemAccount, "", null);
                      } catch (Exception ignore) {
  
@@ -925,7 +925,7 @@ index 4dc99f2711..c27a01b454 100644
  
  <account-authenticator xmlns:android="http://schemas.android.com/apk/res/android"
 -    android:accountType="org.telegram.messenger"
-+    android:accountType="com.ahmedyoussof.monogram"
++    android:accountType="com.monogram"
      android:icon="@drawable/ic_launcher_dr"
      android:smallIcon="@drawable/ic_launcher_dr"
      android:label="@string/AppName"
@@ -938,7 +938,7 @@ index 9e9962e687..70f05d41bf 100644
      android:contentAuthority="com.android.contacts"
 -    android:accountType="org.telegram.messenger"/>
 \ No newline at end of file
-+    android:accountType="com.ahmedyoussof.monogram"/>
++    android:accountType="com.monogram"/>
 \ No newline at end of file
 diff --git a/TMessagesProj_App/build.gradle b/TMessagesProj_App/build.gradle
 index e3a25450fc..517c7eb700 100644
@@ -949,7 +949,7 @@ index e3a25450fc..517c7eb700 100644
      buildToolsVersion '36.0.0'
  
 -    defaultConfig.applicationId = "desu.inugram"
-+    defaultConfig.applicationId = "com.ahmedyoussof.monogram"
++    defaultConfig.applicationId = "com.monogram"
  
  
      packaging {
