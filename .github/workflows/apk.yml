@@ -39,7 +39,7 @@ jobs:
   # from the dispatch inputs instead of being hard-coded into skipped steps.
   prepare:
     name: Prepare
-    runs-on: [self-hosted, linux, x64]
+    runs-on: ubuntu-24.04
     timeout-minutes: 5
     outputs:
       matrix: ${{ steps.matrix.outputs.matrix }}
@@ -62,13 +62,31 @@ jobs:
   build:
     name: Build ${{ matrix.name }}
     needs: prepare
-    runs-on: [self-hosted, linux, x64]
+    runs-on: ubuntu-24.04
     timeout-minutes: 180
     strategy:
       fail-fast: false
       matrix: ${{ fromJSON(needs.prepare.outputs.matrix) }}
 
     steps:
+      - name: Free disk space
+        uses: jlumbroso/free-disk-space@54081f138730dfa15788a46383842cd2f914a1be # main
+        with:
+          tool-cache: false
+          android: false
+          dotnet: true
+          haskell: true
+          large-packages: false
+          swap-storage: true
+
+      - name: Add swap
+        run: |
+          sudo fallocate -l 10G /inu-swapfile
+          sudo chmod 600 /inu-swapfile
+          sudo mkswap /inu-swapfile
+          sudo swapon /inu-swapfile
+          free -h
+
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           fetch-depth: 0
@@ -240,7 +258,7 @@ jobs:
   sign:
     name: Sign
     needs: build
-    runs-on: [self-hosted, linux, x64]
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     permissions:
       contents: read
@@ -308,7 +326,7 @@ jobs:
   meta:
     name: Release metadata
     needs: build
-    runs-on: [self-hosted, linux, x64]
+    runs-on: ubuntu-24.04
     timeout-minutes: 30
     outputs:
       tag:         ${{ steps.info.outputs.tag }}
@@ -399,7 +417,7 @@ jobs:
   upload:
     name: Upload
     needs: [sign, meta]
-    runs-on: [self-hosted, linux, x64]
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     permissions:
       contents: write
