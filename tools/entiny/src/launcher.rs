@@ -11,8 +11,6 @@ const FOREGROUND_SAFE: f64 = 46.0;
 const BG_COLOR: &str = "#FFFFFFFF";
 const NIGHT_BG_TOP: &str = "#FF313131";
 const NIGHT_BG_BOTTOM: &str = "#FF1C1C1C";
-const OLD_BG_TOP: &str = "#FFF20C3C";
-const OLD_BG_BOTTOM: &str = "#FFA00320";
 const BADGE_COLOR: &str = "#FFFFFFFF";
 // entiny: beta glyph from Material Design Icons (Apache-2.0), viewBox 0 0 24 24
 const BETA_PATH: &str = "M9.23 17.59v5.53H6.88V6.72c0-1.45.43-2.59 1.28-3.44C9 2.43 10.17 2 11.61 2c1.39 0 2.46.34 3.26 1c.79.68 1.18 1.62 1.18 2.81c0 .82-.26 1.59-.78 2.3s-1.19 1.2-2.02 1.47v.04c1.25.2 2.22.65 2.88 1.38c.66.71.99 1.62.99 2.74c0 1.32-.46 2.4-1.37 3.23c-.92.83-2.12 1.24-3.62 1.24c-1.06 0-2.03-.21-2.9-.62m1.49-6.84V8.83c.87-.11 1.58-.43 2.15-.97c.56-.55.84-1.16.84-1.86c0-1.38-.71-2.08-2.11-2.08c-.76 0-1.35.24-1.76.73s-.61 1.17-.61 2.06v8.79c.91.53 1.8.79 2.66.79c.84 0 1.5-.22 1.97-.65c.47-.44.7-1.06.7-1.85c0-1.79-1.28-2.79-3.84-3.04";
@@ -212,16 +210,7 @@ fn night_background() -> String {
 }
 
 fn old_background() -> String {
-    format!(
-        r#"<?xml version="1.0" encoding="utf-8"?>
-<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
-    <gradient
-        android:angle="270"
-        android:startColor="{OLD_BG_TOP}"
-        android:endColor="{OLD_BG_BOTTOM}" />
-</shape>
-"#
-    )
+    background()
 }
 
 pub fn generate(root: &Path) -> Result<bool> {
