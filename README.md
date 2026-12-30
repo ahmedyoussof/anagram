@@ -2,15 +2,15 @@
   <img src="assets/banner.svg" width="100%" alt="MonoGram" />
 </p>
 
-# entinyGram
+# MonoGram
 
-an independent patchset on top of official Telegram and Inugram.
+a personal Telegram client with power-user features: ghost mode, kept deleted messages, protected-content saving, translation and plugins.
 
-[download](https://github.com/entinyGram/android/releases) · [website](https://entaytion.is-a.dev/entinygram) · [channel](https://t.me/entinyGram) · [donate](https://entaytion.is-a.dev/donate)
+[download](https://github.com/ahmedyoussof/monogram/releases)
 
 ## highlights
 
-everything entinygram adds lives in **settings → entinygram**, grouped into pages. the full list is in [FEATURES.md](FEATURES.md).
+everything MonoGram adds lives in **settings → monogram**, grouped into pages. the full list is in [FEATURES.md](FEATURES.md).
 
 - [ghost mode](FEATURES.md#privacy--protection): hide read receipts, story views, online status and typing.
 - [kept deleted messages](FEATURES.md#privacy--protection): keep deleted messages and browse the edit history.
@@ -22,13 +22,11 @@ everything entinygram adds lives in **settings → entinygram**, grouped into pa
 
 ## docs
 
-- [contributor guide](docs/README.md): setup, workspace layout, local builds and release CI.
 - [features and patches](FEATURES.md): what ships and where it lives.
-- [JavaScript and Python SDKs](docs/README.md#plugin-development): guides for plugin authors.
 
 ## credits
 
-entinygram builds on [inugram](https://github.com/teidesu/inugram) by [@teidesu](https://github.com/teidesu) and the official [telegram for android](https://github.com/TelegramMessenger/Telegram-Android) client. thanks to the forks credited next to each feature in [FEATURES.md](FEATURES.md).
+MonoGram builds on [inugram](https://github.com/teidesu/inugram) by [@teidesu](https://github.com/teidesu) and the official [telegram for android](https://github.com/TelegramMessenger/Telegram-Android) client. thanks to the forks credited next to each feature in [FEATURES.md](FEATURES.md).
 
 ## license
 

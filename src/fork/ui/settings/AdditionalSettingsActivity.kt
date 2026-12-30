@@ -43,22 +43,12 @@ class AdditionalSettingsActivity : SettingsPageActivity(), NotificationCenter.No
         items.add(UItem.asShadow(null))
         items.add(
             UItem.asButton(
-                BUTTON_CHANNEL_LINK,
-                R.drawable.entiny_telegram,
-                LocaleController.getString(R.string.InuAboutChannel),
-                "@entinyGram"
-            )
-        )
-        items.add(
-            UItem.asButton(
                 BUTTON_GITHUB,
                 R.drawable.entiny_github,
                 LocaleController.getString(R.string.InuAboutGitHub),
-                "entinyGram/android"
+                "ahmedyoussof/monogram"
             )
         )
-        items.add(UItem.asShadow(null))
-        items.add(mkTwoLineEntry(BUTTON_DONATE, R.drawable.entiny_support, LocaleController.getString(R.string.InuDonateRow), LocaleController.getString(R.string.InuDonateRowInfo), chevron = true))
         items.add(UItem.asShadow(null))
         items.add(
             mkTwoLineCheckItem(
@@ -184,9 +174,7 @@ class AdditionalSettingsActivity : SettingsPageActivity(), NotificationCenter.No
             BUTTON_CHECK_UPDATES -> checkUpdates()
             BUTTON_DONATE -> SupporterSheet.show(this)
 
-            BUTTON_CHANNEL_LINK -> Browser.openUrl(context ?: return, "https://t.me/entinyGram")
-
-            BUTTON_GITHUB -> Browser.openUrl(context ?: return, "https://github.com/entinyGram/android")
+            BUTTON_GITHUB -> Browser.openUrl(context ?: return, "https://github.com/ahmedyoussof/monogram")
 
         }
     }
@@ -264,9 +252,7 @@ class AdditionalSettingsActivity : SettingsPageActivity(), NotificationCenter.No
             iconRes = R.drawable.entiny_about,
             factory = ::AdditionalSettingsActivity,
             entries = listOf(
-                SearchRegistry.Entry("channel", R.string.InuAboutChannel, BUTTON_CHANNEL_LINK),
                 SearchRegistry.Entry("github", R.string.InuAboutGitHub, BUTTON_GITHUB),
-                SearchRegistry.Entry("additional-donate", R.string.InuDonateRow, BUTTON_DONATE),
                 SearchRegistry.Entry("hide-dev-badges", R.string.InuHideDevBadges, TOGGLE_HIDE_DEV_BADGES),
                 SearchRegistry.Entry("check-updates", R.string.InuUpdateCheckNow, BUTTON_CHECK_UPDATES),
                 SearchRegistry.Entry("auto-update-check", R.string.InuAutoUpdateCheck, TOGGLE_AUTO_UPDATE_CHECK),

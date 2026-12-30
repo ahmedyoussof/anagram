@@ -161,7 +161,7 @@ object Md3OnlineLyrics {
         httpJson(
             url,
             headers = mapOf(
-                "User-Agent" to "entinyGram/" + BuildVars.BUILD_VERSION_STRING + " (https://github.com/entinyGram/android)",
+                "User-Agent" to "MonoGram/" + BuildVars.BUILD_VERSION_STRING + " (https://github.com/ahmedyoussof/monogram)",
                 "Accept" to "application/json",
             ),
         )

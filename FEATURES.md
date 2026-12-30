@@ -1,10 +1,10 @@
 # features
 
-everything entinyGram has or had: features, then every patch. most things are toggled in **settings → entinygram**. built on [inugram](https://github.com/teidesu/inugram).
+everything MonoGram has or had: features, then every patch. most things are toggled in **settings → monogram**. built on [inugram](https://github.com/teidesu/inugram).
 
 - one list: a removed or replaced feature stays as a row, with the status, the reason and the date
 - ids are permanent. a new row takes the next free id, nothing is renumbered
-- sections: [entinyGram additions](#entinygram-additions), [inugram base](#inugram-base), [patch list](#patch-list)
+- sections: [MonoGram additions](#monogram-additions), [inugram base](#inugram-base), [patch list](#patch-list)
 
 | status | meaning |
 | --- | --- |
@@ -33,7 +33,7 @@ everything entinyGram has or had: features, then every patch. most things are to
 | [proxy, plugins & performance](#proxy-plugins--performance) | plugin market, osmdroid map, smaller apk |
 | [debloat & premium noise](#debloat--premium-noise) | hide gifts, premium badges, upsells and banners |
 
-## entinygram additions
+## monogram additions
 
 ### privacy & protection
 
@@ -42,7 +42,7 @@ everything entinyGram has or had: features, then every patch. most things are to
 | FE001 | ghost mode | active | turning it on with nothing chosen hides everything and keeps the online status always hidden. long-press a protection to always hide, never hide or follow the master switch within the selected chat types. per-chat overrides take priority. hide read receipts, post read metrics, News feed events and read position, story views, channel post views, online status, typing, recording and upload indicators. read-on-send, local mark-as-read, an optional return to offline after sending from a notification or a background upload, per-chat overrides, quick toggle in the drawer and chats menu, anonymous live joins with per-chat overrides, and an optional title indicator |
 | FE002 | anti-deletion & edit history | active | deleted messages stay in the chat under a 🗑️ mark. deleted text, media and every edit revision go to an archive with green highlights for added words and red for removed words in text and captions. a chat's archive loads in pages in a read-only stock chat, deleted and edited switched from ⋮. archive has search, ttl, selective deletion and json export. ttl removes expired deleted messages and edit revisions in batches. attachments follow the same chats as deleted messages and are moved out of telegram's folders into the archive's own hidden folder, one file per content, capped per network; stickers, public gallery files and files in use are copied instead. one limit for all accounts (1, 2, 5 or 10 GiB, 5 by default) removes the oldest attachments and keeps the messages. an archive that is already over the limit saves nothing new until a limit is chosen, and says so once per app start and in cache management. a deleted message that could not be archived stays in the chat. the archive lives in its own database, so resetting or repairing telegram's database and signing out keep it, and it is back after the same account signs in again; the sign-out dialog has a checkbox to erase it, a panic logout always does. a secret chat wiped or deleted by the other side is archived first. media you replaced yourself and several edits within one second are kept. telegram's cleanup leaves a file alone only until it is in the archive. one attachments screen, also opened from cache management, shows the used size, reviews files by page, trims an over-limit archive, removes files that no saved message points to and deletes everything, each after confirmation, keeping the message history. deleted channel posts survive history resyncs. media of a deleted message that is not on the device is downloaded within the limit, in public groups and channels only when allowed. a message that arrived while the app was closed is kept from its notification text when deleted - *inspired by gettele/android (tangenx)* for ttl batching |
 | FE201 | burn message | active | a menu item on your own messages deletes the message for the other side and keeps your copy in the chat whatever the anti-deletion switches say; off by default (2026-12-13) |
-| FE256 | archive quick exclusions | active | per-chat and per-user/bot Delete exclusion and Edit exclusion quick toggles in the chat entinyGram menu and profile overflow menu (Default, Never save, Always save), backed by Where to save; setting Never save for a user or bot excludes them in both DMs and group chats |
+| FE256 | archive quick exclusions | active | per-chat and per-user/bot Delete exclusion and Edit exclusion quick toggles in the chat MonoGram menu and profile overflow menu (Default, Never save, Always save), backed by Where to save; setting Never save for a user or bot excludes them in both DMs and group chats |
 | FE257 | disable local reply to deleted messages | active | optional toggle under Save deleted messages that disables replying and quoting on locally kept deleted messages, clears the reply bar if a target message is deleted while composing, and strips the reply before sending; off by default |
 | FE260 | archive import | active | export the archive as a zip with formatting and media, and restore it, import an AyuGram database with its attachments folder, or exchange deleted messages and edits in an unencrypted AyuGram ZIP (database-export.sqlite and media/). Use the native ZIP to preserve full message metadata |
 | FE261 | liquid press | active | round buttons swell and stretch after the finger while pressed, off by default in the iOS design group - *inspired by iOS Experience* |
@@ -52,12 +52,12 @@ everything entinyGram has or had: features, then every patch. most things are to
 | FE003 | keep removed chats | active | when a group or channel removes or bans you, the chat and its saved messages stay on the device to read. off by default - *inspired by HushTelegram* |
 | FE004 | self-destructing media | active | keep view-once media with a 1 next to the time when shown as regular media, mark it as viewed manually when automatic receipts are off, and keep secret-chat media and timed text playable |
 | FE005 | save user info | active | phone country, registration date, change log of name, username, bio and photo |
-| FE252 | silent read notifications | active | optional private and group alerts with per-account chat selection from the entinyGram menu |
+| FE252 | silent read notifications | active | optional private and group alerts with per-account chat selection from the MonoGram menu |
 | FE006 | read time | active | tap the time of your outgoing private message to see the saved read time, including while local history loads. optionally show an in-app alert when a private chat sends a new read receipt |
 | FE007 | presence logger | active | per-contact online and offline history with notifications |
 | FE008 | force relay calls | active | route calls through telegram servers to hide your ip |
 | FE009 | sign-up privacy | active | ask telegram not to tell contacts when you register a new number |
-| FE010 | hide account in system | active | removes entinyGram from android's system accounts list and stops creating it; contacts are not synced to the phone book while it is on. off by default - *inspired by Nagram* |
+| FE010 | hide account in system | active | removes MonoGram from android's system accounts list and stops creating it; contacts are not synced to the phone book while it is on. off by default - *inspired by Nagram* |
 | FE011 | chat preview buttons | active | open chat and close buttons in the press-and-hold chat preview menu |
 | FE012 | adblock & content filtering | active | hide sponsored messages, proxy sponsor chat, stories of unjoined channels and business bot banner |
 | FE013 | regex filters | active | regex rules spoiler or hide messages, including inline buttons, or cut matched fragments out of message text and captions (text cleaner), under "hide the clutter"; named rules with pattern validation and a live test on sample text; in hide mode the chat list preview shows the last unfiltered message instead of a blank one, and hidden posts no longer keep the chat unread; the message menu adds a picked word or phrase as a new rule or appends it to an existing one |
@@ -147,7 +147,7 @@ everything entinyGram has or had: features, then every patch. most things are to
 | FE056 | themes & chrome | active | standalone amoled, Tele Material You colors for Monet themes, liquid-glass refraction, tint and blur strength, avatar corner radius, action button colors, chat input text size, optional font scaling for messages |
 | FE057 | adjustable backdrop blur behind message menus -… | active | adjustable backdrop blur behind message menus - *inspired by NagramXF* |
 | FE058 | glass glare | active | disabled, default or solid outline |
-| FE059 | notification icon picker | active | choose the telegram, entinygram, or legacy status bar icon in appearance settings; entinygram by default |
+| FE059 | notification icon picker | active | choose the telegram, monogram, or legacy status bar icon in appearance settings; monogram by default |
 | FE060 | chat headers | active | live preview, choice of centered titles, auto marquee for long names |
 | FE061 | bottom tabs | active | dedicated editor with an interactive bar preview, Telegram, Material 3, iOS and floating pill styles, draggable tabs including Plugins, Saved Messages and Archive shortcuts, optional separate search, a start tab, and controls for width, lift, badges, profile avatar, fade and scrolling. the separate tab titles switch was removed in favor of compact mode (2026-12-10) |
 | FE062 | profile swipe | active | disable swipe-up on profile to open the account menu, long press still works |
@@ -160,7 +160,7 @@ everything entinyGram has or had: features, then every patch. most things are to
 | FE069 | messages appearance | active | hide reply background, custom reply colors, show spoilers directly, forum topics as material 3 cards, snowflakes over the chat |
 | FE070 | wide channel posts | active | posts and albums stretch to chat width with adjustable side padding - *inspired by [exteraless](https://github.com/exteraless/exteraless)* |
 | FE071 | tablet mode | active | force tablet layout on or off, or follow screen size |
-| FE072 | settings screen | active | related entinyGram settings are grouped into sections, accent-colored row icons, compact rows without descriptions, reorder and hide rows, hide the accounts list, custom my profile rows, downloads button mode, expandable app icon grid with direct selection and a Telegram launcher preset, launch splash that follows the chosen icon, clock format independent of telegram language |
+| FE072 | settings screen | active | related MonoGram settings are grouped into sections, accent-colored row icons, compact rows without descriptions, reorder and hide rows, hide the accounts list, custom my profile rows, downloads button mode, expandable app icon grid with direct selection and a Telegram launcher preset, launch splash that follows the chosen icon, clock format independent of telegram language |
 | FE073 | menu shortcuts | active | clear cache and restart in the chats menu, restart and plugin settings in the side menu |
 | FE074 | **disable vibration** across the app | active | **disable vibration** across the app, calls and notifications |
 | FE075 | sticker shape | active | crop stickers in chat to default, rounded or message-bubble corners |
@@ -169,8 +169,8 @@ everything entinyGram has or had: features, then every patch. most things are to
 | FE078 | convenient link copying | active | copy links to settings as `t.me/entinySettings` links that are easy to share, off by default |
 | FE079 | custom channel feed | active | all subscribed channels in one chat-style timeline with grouped albums, a jump button for newer posts, categories, folders, Liquid Glass and a mode switch alongside Telegram News |
 | FE255 | shorten long messages | active | cut long messages, posts and captions in all chats and the channel feed after a few lines with an inline Show more link |
-| FE080 | blocked avatars | plugin | replaced avatars of blocked users; moved to a [plugin](https://github.com/entinyGram/plugins/tree/main/plugins/features/blocked-avatars) (2026-12-02) |
-| FE081 | colored online dots | plugin | colored presence dots; moved to a [plugin](https://github.com/entinyGram/plugins/tree/main/plugins/features/presence-dots) (2026-12-02) |
+| FE080 | blocked avatars | plugin | replaced avatars of blocked users; moved to a [plugin](https://github.com/MonoGram/plugins/tree/main/plugins/features/blocked-avatars) (2026-12-02) |
+| FE081 | colored online dots | plugin | colored presence dots; moved to a [plugin](https://github.com/MonoGram/plugins/tree/main/plugins/features/presence-dots) (2026-12-02) |
 | FE082 | disable profile avatar blur | removed | duplicate of the profile photo blur switch (2026-11-30) |
 | FE083 | thicken bold text | removed | did almost nothing, synthetic bold stays on (2026-11-20) |
 | FE084 | drawer material 3 sections | replaced | by the inugram drawer redesign (2026-11-17) |
@@ -209,7 +209,7 @@ everything entinyGram has or had: features, then every patch. most things are to
 | FE106 | bookmarks | active | enable from home & chat list settings, save up to 500 per chat, and tap a bookmark to jump to its message. bookmarked messages show a star next to the time, and category filters appear when they can narrow the list |
 | FE107 | silent broadcast bell | active | moved out of the input into the chat menu |
 | FE108 | reactions | active | hide them, disable setting them, hide chat-list badges, mark read instantly |
-| FE109 | chat menu | active | privacy and local-data actions grouped under entinygram, with its own order section |
+| FE109 | chat menu | active | privacy and local-data actions grouped under monogram, with its own order section |
 | FE110 | text & input fixes | active | better url parsing, separator after mention, keyboard stays up when scrolling a chat with a draft |
 | FE111 | long-press to close the pinned panel | active | until a new pin, or always in this chat |
 | FE112 | return after a pinned jump | active | the down button takes you back to where you were reading after jumping to a pinned message |
@@ -218,7 +218,7 @@ everything entinyGram has or had: features, then every patch. most things are to
 | FE182 | no-quote forward next to forward in the selection bar | active | optional top-bar No-Quote forward button beside Forward in message selection mode (off by default, hidden when Forward Pro offers the same sender control) - *inspired by Novagram (azadevs), PR #121 (Graveyard9988)* |
 | FE228 | Forward Pro bulk replace | active | find literal text across selected messages and captions, review edits before sending |
 | FE115 | forward pro | active | optional share sheet with opt-in destination tabs and confirmed bulk selection (off by default), optional per-account preferences and recent forwarding history, scheduled forwarding, synced and local folders, labeled controls in a custom order, a post share button action, a resizable text and caption editor, sender, link and sound controls, and gear controls for haptic feedback and send notices; switching accounts inside the sheet and the formatting menu in its comment field; returned 2026-12-08, inspired by fox77e's Forward Pro+ |
-| FE116 | custom edited and deleted marks | plugin | moved to a [plugin](https://github.com/entinyGram/plugins/tree/main/plugins/features/custom-marks) (2026-11-13) |
+| FE116 | custom edited and deleted marks | plugin | moved to a [plugin](https://github.com/MonoGram/plugins/tree/main/plugins/features/custom-marks) (2026-11-13) |
 | FE117 | emoji picker in name fields | removed | dropped in the 13.2.1 rebase (2026-11-08) |
 | FE118 | hijri and persian calendar | plugin | calendar systems moved to plugins (2026-10-07) |
 | FE119 | poll results before voting | experimental | restored 2026-12-13 for retractable public and anonymous polls with confirmation before a temporary vote (removed 2026-10-03) |
@@ -260,7 +260,7 @@ everything entinyGram has or had: features, then every patch. most things are to
 | FE253 | mute camera shutter | active | silence attachment and story photos where Android permits it |
 | FE128 | camera, player & gestures | active | mirrored front camera, original-quality video playback, tap-to-fullscreen gifs, music sleep timer, halved swipe distances, no pull-down-to-stories |
 | FE214 | play video files in the app | active | tapping a video sent as a file (mp4, m4v, mov, mkv, webm, 3gp) plays it in the built-in player while it downloads, instead of waiting for the full download and an external app; the download button still saves it; messages still sending and secret chat videos play from their local file once it exists; off by default (HushTelegram issue #121) |
-| FE237 | branded round videos | active | round videos you record carry the entinyGram icon and name in place of the Telegram ones |
+| FE237 | branded round videos | active | round videos you record carry the MonoGram icon and name in place of the Telegram ones |
 | FE178 | saved messages in the attach menu | active | the files tab of the attach menu lists your Saved Messages files, photos, videos and music, and sends the picked ones without the author |
 | FE179 | forced rotation in the media viewer | active | photos and videos follow the device rotation even when auto-rotate is off |
 | FE180 | 2k video sending | active | an extra 2K step in the video quality slider for videos larger than Full HD |
@@ -630,14 +630,14 @@ from inugram's `FEATURES.md` at the last common commit 65b25bd0b. presence in ou
 
 every patch that ever existed on `main`, built from git history. `E` lived in the `entiny` group, `I` lived in an inugram group. patches with neither go by the first author.
 
-### patches: entinyGram (532)
+### patches: MonoGram (532)
 
 | id | patch | status | what | why / when |
 | --- | --- | --- | --- | --- |
 | E001 | id-in-profile | active | show peer id in profile |  |
 | E002 | multi-account | active | increase account limit to 8, disable premium enforcement |  |
 | E003 | mutual-contact-icon | active | show mutual contact icon in user lists and chat member lists with auto-shifted tags |  |
-| E004 | branding | active | entinyGram branding |  |
+| E004 | branding | active | MonoGram branding |  |
 | E005 | translator | active | translation providers, language controls and banner preferences |  |
 | E006 | two-finger-select | active | swipe with two fingers to select messages |  |
 | E007 | attach-preview-caption-reorder | merged | fix attach caption handling when reordering photos in preview | squashed into a bigger patch (2026-11-10, 6f29ed0db) |
@@ -672,7 +672,7 @@ every patch that ever existed on `main`, built from git history. `E` lived in th
 | E028 | save-user-info | merged | save user info fields before server drops them | split into focused patches (2026-08-15, bc450df86) |
 | E029 | post-forwards-count | replaced | show post forwards count between time and views | upstream post forwards count (2026-08-13, 9b275830b) |
 | E030 | session-app-name | unknown | show real app name in the session list | squashed, but only 0% of its code is found today (2026-08-13, 098ff29bb) |
-| E031 | api-credentials | merged | use registered entinyGram api credentials | squashed into a bigger patch (2026-08-13, 098ff29bb) |
+| E031 | api-credentials | merged | use registered MonoGram api credentials | squashed into a bigger patch (2026-08-13, 098ff29bb) |
 | E032 | adblock | active | block sponsored messages, video ads and News feed ads |  |
 | E033 | github-updater | removed | switch in-app updater to GitHub Releases API | github updater dropped (2026-09-21, 824f6ce2f) |
 | E034 | ghost-mode | active | ghost mode with persistent local reads |  |
@@ -690,7 +690,7 @@ every patch that ever existed on `main`, built from git history. `E` lived in th
 | E046 | webrtc-audio-fix | merged | fix WebRTC audio track initialization | 100% of its code is still found (2026-10-06, e0973c903) |
 | E047 | local-premium | active | unlock local premium features and client restrictions |  |
 | E048 | allow-screenshots-and-copy | merged | allow screenshots and copying in protected chats | into protected content and screenshot patches (2026-08-19, 34e433191) |
-| E049 | build-configuration | active | entinyGram build configuration with direct CommonMark table and strikethrough extensions and ML Kit translation |  |
+| E049 | build-configuration | active | MonoGram build configuration with direct CommonMark table and strikethrough extensions and ML Kit translation |  |
 | E050 | profile-actionbar-lifecycle | active | fix profile crashes and shared media scroll |  |
 | E051 | hidden-star-gifts | removed | add hidden star gifts support in gifts catalog | the feature was broken (2026-09-16, bf8022c99) |
 | E052 | chat-activity-layout-crash | active | prevent ChatActivity layout inconsistency crash in debug builds |  |
@@ -1088,7 +1088,7 @@ every patch that ever existed on `main`, built from git history. `E` lived in th
 | E444 | cache-cleanup | active | report the log size that can be cleared and the bytes actually removed | archive attachment usage and cleanup are shown separately in fork settings |
 | E445 | all-chats-long-tap | active | long tap on the chats title opens the hidden all chats tab and hides it again after switching to… |  |
 | E446 | add-to-folder-in-chat | active | add to folder in the chat three-dot menu, behind a toggle that is off by default |  |
-| E447 | hide-system-account | active | add a switch that hides entinyGram from the system accounts list |  |
+| E447 | hide-system-account | active | add a switch that hides MonoGram from the system accounts list |  |
 | E448 | message-time-size | active | let the size of the time, views and forwards in message bubbles follow a setting instead of a… |  |
 | E449 | voice-enhance | active | add platform gain and noise suppression effects to the voice recorder behind a toggle |  |
 | E450 | hide-profile-stories-tab | merged | hide the stories tab on profiles behind a toggle that is off by default | squashed into `profile/hide-profile-similar-gifts-tabs` (2026-12-16) |
@@ -1204,7 +1204,7 @@ every patch that ever existed on `main`, built from git history. `E` lived in th
 | E579 | unread-back-badge | active | show the unread chats counter on the chat header back button | extracted from `appearance/auto-marquee`, uses `UnreadBackBadgeHelper` (2026-12-20) |
 | E580 | profile-header-transition | active | capture chat header geometry for smooth profile open and close transitions | extracted from `appearance/auto-marquee` with `ProfileHeaderTransition` (2026-12-20) |
 | E581 | chat-avatar-cutout-clip | active | clip chat avatar timer and community cutouts without saveLayer in glass headers | extracted from `appearance/auto-marquee` (2026-12-20) |
-| E582 | round-video-branding | active | brand round videos with the entinyGram icon and name |  |
+| E582 | round-video-branding | active | brand round videos with the MonoGram icon and name |  |
 | E583 | reg-date-icon | active | open the registration date from a calendar icon in the profile id row |  |
 | E584 | profile-restrictions | active | show what writing or calling a person will run into in their profile |  |
 | E585 | preview-read-guard | active | guard preview mentions, contact sign-ups and voice or round video playback |  |
