@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="entinyGram" />
+  <img src="assets/banner.svg" width="100%" alt="MonoGram" />
 </p>
 
 # entinyGram
