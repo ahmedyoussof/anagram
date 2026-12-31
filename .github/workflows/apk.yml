@@ -78,12 +78,13 @@ jobs:
           android: false
           dotnet: true
           haskell: true
-          large-packages: false
+          large-packages: true
+          docker-images: true
           swap-storage: true
 
       - name: Add swap
         run: |
-          sudo fallocate -l 10G /inu-swapfile
+          sudo fallocate -l 4G /inu-swapfile
           sudo chmod 600 /inu-swapfile
           sudo mkswap /inu-swapfile
           sudo swapon /inu-swapfile
