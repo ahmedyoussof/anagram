@@ -81,20 +81,20 @@ class InuSettingsActivity : SettingsPageActivity() {
         items.add(UItem.asShadow(null))
 
         val whatsNewTitle = LocaleController.getString(R.string.InuWhatsNew)
-        items.add(mkSubPageButton(BUTTON_WHATS_NEW, R.drawable.entiny_sparkles, SettingsBadge.title(whatsNewTitle, isNew = NewFeatureBadges.active)))
+        items.add(mkSubPageButton(BUTTON_WHATS_NEW, R.drawable.anagram_cat_sparkles, SettingsBadge.title(whatsNewTitle, isNew = NewFeatureBadges.active)))
         items.add(UItem.asShadow(null))
 
-        items.add(mkSubPageButton(CAT_INTERFACE, R.drawable.entiny_appearance, LocaleController.getString(R.string.InuRootInterface)))
-        items.add(mkSubPageButton(CAT_CHATS, R.drawable.entiny_message_menu, LocaleController.getString(R.string.InuRootChats)))
-        items.add(mkSubPageButton(CAT_MEDIA, R.drawable.entiny_media_hub, LocaleController.getString(R.string.InuMediaAndCalls)))
-        items.add(mkSubPageButton(CAT_AI_TRANSLATOR, R.drawable.entiny_ai_translation, LocaleController.getString(R.string.InuAiAndTranslator)))
-        items.add(mkSubPageButton(CAT_PRIVACY, R.drawable.entiny_privacy, LocaleController.getString(R.string.InuRootPrivacy)))
-        items.add(mkSubPageButton(CAT_RESTRICTED, R.drawable.entiny_permissions, LocaleController.getString(R.string.InuRestrictedFeatures)))
-        items.add(mkSubPageButton(CAT_SYSTEM, R.drawable.entiny_app_controls, LocaleController.getString(R.string.InuRootSystem)))
+        items.add(mkSubPageButton(CAT_INTERFACE, R.drawable.anagram_cat_appearance, LocaleController.getString(R.string.InuRootInterface)))
+        items.add(mkSubPageButton(CAT_CHATS, R.drawable.anagram_cat_message_menu, LocaleController.getString(R.string.InuRootChats)))
+        items.add(mkSubPageButton(CAT_MEDIA, R.drawable.anagram_cat_media_hub, LocaleController.getString(R.string.InuMediaAndCalls)))
+        items.add(mkSubPageButton(CAT_AI_TRANSLATOR, R.drawable.anagram_cat_ai_translation, LocaleController.getString(R.string.InuAiAndTranslator)))
+        items.add(mkSubPageButton(CAT_PRIVACY, R.drawable.anagram_cat_privacy, LocaleController.getString(R.string.InuRootPrivacy)))
+        items.add(mkSubPageButton(CAT_RESTRICTED, R.drawable.anagram_cat_permissions, LocaleController.getString(R.string.InuRestrictedFeatures)))
+        items.add(mkSubPageButton(CAT_SYSTEM, R.drawable.anagram_cat_app_controls, LocaleController.getString(R.string.InuRootSystem)))
         // #if PLUGINS
-        items.add(mkSubPageButton(BUTTON_PLUGINS, R.drawable.entiny_plugins, SettingsBadge.title(LocaleController.getString(R.string.InuPlugins), experimental = true)))
+        items.add(mkSubPageButton(BUTTON_PLUGINS, R.drawable.anagram_cat_plugins, SettingsBadge.title(LocaleController.getString(R.string.InuPlugins), experimental = true)))
         // #endif
-        items.add(mkSubPageButton(CAT_ABOUT, R.drawable.entiny_about, LocaleController.getString(R.string.InuAbout)))
+        items.add(mkSubPageButton(CAT_ABOUT, R.drawable.anagram_cat_about, LocaleController.getString(R.string.InuAbout)))
         items.add(UItem.asShadow(null))
     }
 
