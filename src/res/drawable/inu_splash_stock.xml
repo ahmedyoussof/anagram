@@ -16,7 +16,7 @@
                 android:scaleY="0.5">
                 <clip-path android:pathData="M72,0h176a72,72 0,0 1,72 72v176a72,72 0,0 1,-72 72h-176a72,72 0,0 1,-72 -72v-176a72,72 0,0 1,72 -72z" />
                 <path android:pathData="M0,0h320v320h-320z" android:fillColor="#FFFFFF" />
-                <group android:translateX="28" android:translateY="28" android:scaleX="11" android:scaleY="11">
+                <group android:translateX="64" android:translateY="64" android:scaleX="8" android:scaleY="8">
                     <path android:pathData="M1.4 12L22.6 2.8L17.7 21.4L9.8 16L7.8 20.6L5.4 14.4Z">
             <aapt:attr name="android:fillColor">
                 <gradient android:type="linear" android:startX="12" android:startY="2" android:endX="12" android:endY="22">
