@@ -540,7 +540,7 @@ index 4dd8e0496a..c59b4df8f9 100644
              loadTexture(v -> {
                  Paint paint = new Paint(Paint.ANTI_ALIAS_FLAG);
 -                paint.setColor(ThemeColors.TELEGRAM_COLOR); // It's logo color, it should not be colored by the theme
-+                paint.setColor(0xFF0DB0EC); // Anagram brand color, it should not be colored by the theme
++                paint.setColor(0xFFFFFFFF); // white disc behind the faceted plane, like the main icon, it should not be colored by the theme
                  int size = dp(ICON_HEIGHT_DP);
                  Bitmap bm = Bitmap.createBitmap(size, size, Bitmap.Config.ARGB_8888);
                  Canvas c = new Canvas(bm);
