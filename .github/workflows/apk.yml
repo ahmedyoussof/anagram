@@ -67,6 +67,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix: ${{ fromJSON(needs.prepare.outputs.matrix) }}
+    permissions:
+      contents: write
 
     steps:
       - name: Free disk space
@@ -241,6 +243,8 @@ jobs:
           CCACHE_BASEDIR: ${{ github.workspace }}/worktree
         run: |
           # Pre-release and stable builds both compile the release buildType.
+          set -o pipefail
+          {
           ENGINE_PUBLIC_KEY=$(cat ../src/engine/public-key.spki)
           ./gradlew --no-daemon :TMessagesProj_App:assembleRelease \
             -Pinu.external.engines=true -Pinu.engine.hostBuild="$COMMIT_ID" \
@@ -248,6 +252,19 @@ jobs:
           cargo run --locked --manifest-path ../engine/Cargo.toml -- bridge check-host-apk TMessagesProj_App/build/outputs/apk/release/app.apk
           mkdir -p "$GITHUB_WORKSPACE/out"
           cp TMessagesProj_App/build/outputs/apk/release/app.apk "$GITHUB_WORKSPACE/out/${{ steps.info.outputs[matrix.apk] }}"
+          } 2>&1 | tee /tmp/build.log
+
+      - name: Push failure log
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p /tmp/ci-log && cd /tmp/ci-log
+          git init -q -b ci-log
+          tail -n 400 /tmp/build.log > build-log.txt 2>/dev/null || echo "no build log; failure was before the build step" > build-log.txt
+          git add build-log.txt
+          git -c user.name=ci -c user.email=ci@localhost commit -qm "build failure log $GITHUB_SHA"
+          git push -q --force "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git" ci-log
 
       - name: Show ccache stats
         if: always()
