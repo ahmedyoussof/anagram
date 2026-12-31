@@ -178,7 +178,7 @@ jobs:
           # highest versionCode already published in GitHub releases, since
           # the repo variable bump at the end is best-effort and can fail.
           max_code=$(curl -s "https://api.github.com/repos/$GITHUB_REPOSITORY/releases?per_page=20" \
-            | jq -r '[.[].body | capture("versionCode: (?<c>[0-9]+)")?.c // empty | tonumber] | max // 0')
+            | jq -r '[.[].body | (capture("versionCode: (?<c>[0-9]+)")? | .c) // empty | tonumber] | max // 0')
           today=$(date -u +%Y%m%d)
           base=$((today * 100))
           if [ "$max_code" -ge "$base" ]; then
