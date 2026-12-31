@@ -25,17 +25,22 @@ requires the items below.
       infrastructure. For a clean public release, either host your own
       copies or drop the plugin system.
 
-## Telegram platform rules
-- [ ] Use our own api_id/api_hash from my.telegram.org instead of the
-      upstream ones baked into the branding patch.
-- [ ] Own Firebase project for push (done, package com.anagram).
-- [ ] Own Google Maps key if maps are used, replacing the upstream key.
+## 3. Telegram platform rules
+- [ ] Your own api_id/api_hash from my.telegram.org, replacing the
+      upstream ones baked into the patch. This is required for a
+      distributed third-party client.
+- [x] Your own Firebase project: already done.
+- [ ] Your own Maps key if maps are used, replacing the upstream key
+      in the code.
 
-## Distribution (only if going beyond GitHub releases)
-- [ ] Google Play: privacy policy URL, data-safety declarations,
-      target API compliance; Ghost Mode style features are the main
-      review risk.
-- [ ] Or F-Droid, the natural home for a GPL Telegram fork.
+## 4. If you ever go to Google Play
+- [ ] Privacy policy URL, data-safety declarations, target API level
+      compliance, and no deceptive-behavior flags. Ghost Mode style
+      features are the main review risk there; many Telegram forks
+      stay off Play for exactly this reason and distribute via
+      GitHub/F-Droid instead.
+- [ ] F-Droid is actually the natural home for a GPL Telegram fork,
+      if you want distribution without Play's rules.
 
 ## Name
 - [ ] "Anagram" is used by other companies and is close to Nagram.
