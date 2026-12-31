@@ -115,7 +115,7 @@ index 68658ce2ad..6686fd3239 100644
      PURPLE(0xFFC46EF4, 0xFF9F55DF),
 -    GRAY(0xFF8699AA, 0xFF6E8397);
 +    GRAY(0xFF8699AA, 0xFF6E8397),
-+    ENTINY(0xFFFF4A66, 0xFFE80A38);
++    ENTINY(0xFF0DB0EC, 0xFF065FC0);
  
      public final int top;
      public final int bottom;

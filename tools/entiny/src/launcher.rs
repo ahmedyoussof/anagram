@@ -231,7 +231,7 @@ pub fn generate(root: &Path) -> Result<bool> {
         )
     };
     // entiny: settings icons are 24dp in a 72 viewport and notification icons fill 24, like stock
-    let settings = scaled(&mono, true, 24.0, 72.0, 80.0, "")?;
+    let settings = scaled(&mono, true, 24.0, 72.0, 62.4, "")?;
     let notification = |art: &Art| scaled(art, true, 24.0, 24.0, 24.0, "");
     let badge = debug_badge()?;
     let regular = foreground(&fg, false, "")?;
