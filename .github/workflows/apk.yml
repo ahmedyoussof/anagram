@@ -295,7 +295,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     permissions:
-      contents: read
+      contents: write
 
     steps:
       - uses: actions/setup-java@de7274f081f381c8f8158605e0321c36c376e2e6 # v6
@@ -330,6 +330,8 @@ jobs:
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
           KEY_PASSWORD:      ${{ secrets.KEY_PASSWORD }}
         run: |
+          set -o pipefail
+          {
           apksigner=$ANDROID_HOME/build-tools/35.0.0/apksigner
           for apk in out/*.apk; do
             "$apksigner" sign \
@@ -344,10 +346,23 @@ jobs:
             "$apksigner" verify --min-sdk-version 23 --print-certs "$apk.signed"
             mv "$apk.signed" "$apk"
           done
+          } 2>&1 | tee /tmp/sign.log
 
       - name: Wipe keystore
         if: always()
         run: rm -f "$RUNNER_TEMP/release.keystore"
+
+      - name: Push failure log
+        if: failure()
+        env:
+          GH_TOKEN: ${ github.token }
+        run: |
+          mkdir -p /tmp/ci-log && cd /tmp/ci-log
+          git init -q -b ci-log-sign
+          tail -n 400 /tmp/sign.log > sign-log.txt 2>/dev/null || echo "no sign log; failure was before the sign step" > sign-log.txt
+          git add sign-log.txt
+          git -c user.name=ci -c user.email=ci@localhost commit -qm "sign failure log $GITHUB_SHA"
+          git push -q --force "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git" ci-log-sign
 
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         with:
@@ -362,6 +377,8 @@ jobs:
     needs: build
     runs-on: ubuntu-24.04
     timeout-minutes: 30
+    permissions:
+      contents: write
     outputs:
       tag:         ${{ steps.info.outputs.tag }}
       day-counter: ${{ steps.info.outputs.day-counter }}
@@ -417,7 +434,7 @@ jobs:
           if [ -z "$base" ]; then
             base=$(gh release list --limit 1 --json tagName -q '.[0].tagName' 2>/dev/null || echo "")
           fi
-          commits_json=$(cargo entiny release-commits "$base" "$GITHUB_SHA")
+          commits_json=$(cargo entiny release-commits "$base" "$GITHUB_SHA" 2>>/tmp/meta.log)
 
           jq -n \
             --arg     verName      '${{ steps.info.outputs.ver-name }}'      \
@@ -438,7 +455,7 @@ jobs:
         env:
           # Boolean input quirk: `== 'true'` never matches a real boolean, so accept both shapes.
           PRERELEASE: ${{ (inputs.prerelease == true || inputs.prerelease == 'true' || contains(github.ref_name, 'beta')) && 'true' || 'false' }}
-        run: cargo entiny release-notes out
+        run: cargo entiny release-notes out 2>&1 | tee -a /tmp/meta.log; test ${PIPESTATUS[0]} -eq 0
 
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         with:
@@ -446,6 +463,18 @@ jobs:
           path: out/*
           if-no-files-found: error
           retention-days: 1
+
+      - name: Push failure log
+        if: failure()
+        env:
+          GH_TOKEN: ${ github.token }
+        run: |
+          mkdir -p /tmp/ci-log && cd /tmp/ci-log
+          git init -q -b ci-log-meta
+          tail -n 400 /tmp/meta.log > meta-log.txt 2>/dev/null || echo "no meta log; failure was before the meta step" > meta-log.txt
+          git add meta-log.txt
+          git -c user.name=ci -c user.email=ci@localhost commit -qm "meta failure log $GITHUB_SHA"
+          git push -q --force "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git" ci-log-meta
 
   # ── 5. UPLOAD ───────────────────────────────────────────────────────────────
   upload:
@@ -508,7 +537,8 @@ jobs:
           # out/*.apk is arm64 alone, or arm64 + arm7 when build_arm7 was on.
           prerelease_flag=""
           if [ "${{ inputs.prerelease }}" = "true" ] || echo "${{ github.ref_name }}" | grep -q beta; then prerelease_flag="--prerelease"; fi
-          gh release create "$tag" \
+          set -o pipefail
+          { gh release create "$tag" \
             --target "$GITHUB_SHA" \
             --title  "$title" \
             --notes-file release_body.md \
@@ -516,7 +546,7 @@ jobs:
             out/*.apk || \
           gh release upload "$tag" \
             --clobber \
-            out/*.apk
+            out/*.apk; } 2>&1 | tee /tmp/upload.log
 
 
       # Best effort: keeps the next build's versionCode/tag from colliding.
@@ -535,3 +565,15 @@ jobs:
           if [ "$PRE_RELEASE" != 'true' ]; then
             gh variable set LAST_RELEASE_SHA --body "$head_sha"
           fi
+
+      - name: Push failure log
+        if: failure()
+        env:
+          GH_TOKEN: ${ github.token }
+        run: |
+          mkdir -p /tmp/ci-log && cd /tmp/ci-log
+          git init -q -b ci-log-upload
+          tail -n 400 /tmp/upload.log > upload-log.txt 2>/dev/null || echo "no upload log; failure was before the upload step" > upload-log.txt
+          git add upload-log.txt
+          git -c user.name=ci -c user.email=ci@localhost commit -qm "upload failure log $GITHUB_SHA"
+          git push -q --force "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git" ci-log-upload
