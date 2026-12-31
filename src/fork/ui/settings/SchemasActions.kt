@@ -25,7 +25,7 @@ import org.telegram.ui.Components.ItemOptions
 
 internal object SchemasActions {
     private val MENTION_SEPARATORS = listOf(", ", ". ", ": ", "")
-    private val DOWNLOAD_DIRECTORIES = listOf("MonoGram", "Telegram")
+    private val DOWNLOAD_DIRECTORIES = listOf("Anagram", "Telegram")
     private val DOWNLOADS_BUTTON_LABELS = listOf(
         R.string.InuMonetThemeAuto,
         R.string.InuAlwaysShowDownloadsInfo,

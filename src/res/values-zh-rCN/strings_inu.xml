@@ -154,7 +154,7 @@
     <string name="InuAppIconDescBlush">柔和的粉色渐变为黄色</string>
     <string name="InuAppIconDescConstellation">由信号连接的星星</string>
     <string name="InuAppIconDescCrimson">樱花黄昏中的血月</string>
-    <string name="InuAppIconDescDefault">经典的 MonoGram 碟形天线</string>
+    <string name="InuAppIconDescDefault">经典的 Anagram 碟形天线</string>
     <string name="InuAppIconDescDish">只有碟形天线，别无其他</string>
     <string name="InuAppIconDescGold">纯金镀层</string>
     <string name="InuAppIconDescGoogle26">柔和白底上的亮蓝色</string>
@@ -177,7 +177,7 @@
     <string name="InuAppIconInuTribute">致敬 Inu</string>
     <string name="InuAppIconInverse">反色</string>
     <string name="InuAppIconJungle">丛林</string>
-    <string name="InuAppIconLicenseConcept">**MonoGram** 设计的概念图标</string>
+    <string name="InuAppIconLicenseConcept">**Anagram** 设计的概念图标</string>
     <string name="InuAppIconLicenseInugram">占位图标，欢迎提供更好的</string>
     <string name="InuAppIconLicenseTelegram">图标版权归 **Telegram** 所有。保留所有权利。</string>
     <string name="InuAppIconLunar">月亮</string>
@@ -185,7 +185,7 @@
     <string name="InuAppIconMono">单色</string>
     <string name="InuAppIconNothing">Nothing</string>
     <string name="InuAppIconNoxSky">Nox Sky</string>
-    <string name="InuAppIconOldEntinygram">旧版 MonoGram</string>
+    <string name="InuAppIconOldEntinygram">旧版 Anagram</string>
     <string name="InuAppIconOrbit">轨道</string>
     <string name="InuAppIconOsu">osu!</string>
     <string name="InuAppIconRadar">雷达</string>
@@ -309,7 +309,7 @@
     <string name="InuBackupImportSheetTitle">确定要应用这些设置吗？</string>
     <string name="InuBackupImportSuccess">已导入 %1$d 项设置</string>
     <string name="InuBackupReset">重置设置</string>
-    <string name="InuBackupResetConfirm">将重置全部 MonoGram 设置（含翻译器）为默认值。聊天、账号、API 密钥、AI 服务商、UnifiedPush、锁屏密码、代理和云同步保持不变。\n\n此操作无法撤销。</string>
+    <string name="InuBackupResetConfirm">将重置全部 Anagram 设置（含翻译器）为默认值。聊天、账号、API 密钥、AI 服务商、UnifiedPush、锁屏密码、代理和云同步保持不变。\n\n此操作无法撤销。</string>
     <string name="InuBackupResetFailed">重置设置失败</string>
     <string name="InuBackupResetNoChanges">设置已是默认值</string>
     <string name="InuBackupResetSuccess">已重置 %1$d 项设置</string>
@@ -445,7 +445,7 @@
     <string name="InuChatKeepPositionOnReply">回复后保持当前位置</string>
     <string name="InuChatKeepPositionOnReplyInfo">下方仍有未读消息时，发送回复不会跳到聊天底部</string>
     <string name="InuAppNameTelegram">将应用命名为 Telegram</string>
-    <string name="InuAppNameTelegramInfo">启动器和应用内显示名称 Telegram，图标保持不变。系统通知标题仍显示 MonoGram</string>
+    <string name="InuAppNameTelegramInfo">启动器和应用内显示名称 Telegram，图标保持不变。系统通知标题仍显示 Anagram</string>
     <string name="InuMarkdownLinks">[文字](地址) 格式的链接</string>
     <string name="InuMarkdownLinksInfo">按 [文字](https://…) 输入的消息将以链接形式发送</string>
     <string name="InuChatBackgroundSection">聊天背景</string>
@@ -539,7 +539,7 @@
     <string name="InuCloudSync">同步设置</string>
     <string name="InuCloudSyncAccountInactive">账号已退出登录。请选择另一个账号以继续同步。</string>
     <string name="InuCloudSyncAuto">自动上传</string>
-    <string name="InuCloudSyncDesc">通过 [CloudStorage API](https://core.telegram.org/bots/webapps#cloudstorage) 将 MonoGram 设置备份到 Telegram 云端——数据不会发送到我们的服务器。</string>
+    <string name="InuCloudSyncDesc">通过 [CloudStorage API](https://core.telegram.org/bots/webapps#cloudstorage) 将 Anagram 设置备份到 Telegram 云端——数据不会发送到我们的服务器。</string>
     <string name="InuCloudSyncedAt">上次备份于 %1$s</string>
     <string name="InuCloudSyncFailed">同步失败</string>
     <string name="InuCloudSyncing">同步中…</string>
@@ -597,13 +597,13 @@
     <string name="InuCrashDescOom">抱歉。崩溃日志对内存不足问题帮助不大 —— 堆转储才有用。</string>
     <string name="InuCrashDiscard">丢弃</string>
     <string name="InuCrashNotifText">点击重启</string>
-    <string name="InuCrashNotifTitle">MonoGram 崩溃了</string>
-    <string name="InuCrashOomEnableLogs">在 MonoGram 设置 > 关于 中启用调试模式，以便在今后每次内存不足时生成堆转储。</string>
+    <string name="InuCrashNotifTitle">Anagram 崩溃了</string>
+    <string name="InuCrashOomEnableLogs">在 Anagram 设置 > 关于 中启用调试模式，以便在今后每次内存不足时生成堆转储。</string>
     <string name="InuCrashPluginHooks">崩溃前后有插件钩子在运行，可能是以下插件之一导致的：</string>
     <string name="InuCrashShare">分享崩溃日志</string>
     <string name="InuCrashShareHeapDump">保存堆转储</string>
-    <string name="InuCrashTitle">MonoGram 上次崩溃了</string>
-    <string name="InuCrashTitleOom">MonoGram 内存不足</string>
+    <string name="InuCrashTitle">Anagram 上次崩溃了</string>
+    <string name="InuCrashTitleOom">Anagram 内存不足</string>
     <string name="InuCreateAsSupergroup">创建为超级群</string>
     <string name="InuCreatedDate">创建于: %s</string>
     <string name="InuCustomizeMessages">消息</string>
@@ -652,8 +652,8 @@
     <string name="InuDeleteSelectedProfilePhotosConfirm">确定要删除选中的 %1$d 张头像吗？</string>
     <string name="InuDeselectAll">取消全选</string>
     <string name="InuDesignStyle">设计风格</string>
-    <string name="InuDevBadge">MonoGram 团队</string>
-    <string name="InuDevBadgeInfo">此账户已获 MonoGram 团队认证。</string>
+    <string name="InuDevBadge">Anagram 团队</string>
+    <string name="InuDevBadgeInfo">此账户已获 Anagram 团队认证。</string>
     <string name="InuDeviceSection">设备</string>
     <string name="InuDeviceSpoof">设备伪装</string>
     <string name="InuDeviceSpoofApp">应用版本</string>
@@ -792,8 +792,8 @@
     <string name="InuDonateRowInfo">支持方式和我的徽章</string>
     <string name="InuSupporterNumber">编号</string>
     <string name="InuSupporterSince">加入时间</string>
-    <string name="InuSupporterCardNote">感谢支持！MonoGram 对所有人免费，徽章是一份谢意，而不是付费功能。</string>
-    <string name="InuSupporterInfo">MonoGram 对所有人免费。支持完全自愿，不会解锁额外功能。</string>
+    <string name="InuSupporterCardNote">感谢支持！Anagram 对所有人免费，徽章是一份谢意，而不是付费功能。</string>
+    <string name="InuSupporterInfo">Anagram 对所有人免费。支持完全自愿，不会解锁额外功能。</string>
     <string name="InuSupporterThanks">任意捐赠即可解锁名字旁的徽章。累计满 1 美元可享 50 年自定义权限。</string>
     <string name="InuSupporterMine">我的徽章</string>
     <string name="InuDonateSectionCards">银行卡</string>
@@ -801,7 +801,7 @@
     <string name="InuDonateSectionCrypto">加密货币</string>
     <string name="InuDonateSectionOther">其他</string>
     <string name="InuDonateSheetInfo">点击复制或打开。完全自愿。</string>
-    <string name="InuDonateSheetTitle">支持 MonoGram</string>
+    <string name="InuDonateSheetTitle">支持 Anagram</string>
     <string name="InuDonateThanks">感谢你在这里 ❤️</string>
     <string name="InuDonateWebsite">更多方式见网站</string>
     <string name="InuDontAutoplayWidgets">不自动播放小组件</string>
@@ -1073,10 +1073,10 @@
     <string name="InuHideCollectibleStatus">隐藏收藏品表情状态</string>
     <string name="InuHideCustomTheme">隐藏自定义主题</string>
     <string name="InuHideCustomWallpaper">隐藏自定义壁纸</string>
-    <string name="InuHideDevBadges">禁用 MonoGram 徽章</string>
+    <string name="InuHideDevBadges">禁用 Anagram 徽章</string>
     <string name="InuHideDevBadgesInfo">它们没有任何含义，也不提供任何优势——只是开发者的一份感谢</string>
     <string name="InuSettingsWebLinks">便捷复制链接</string>
-    <string name="InuSettingsWebLinksInfo">以 https://t.me/monogramSettings/… 的形式复制设置链接</string>
+    <string name="InuSettingsWebLinksInfo">以 https://t.me/anagramSettings/… 的形式复制设置链接</string>
     <string name="InuHideDialogPreview">隐藏最后一条消息预览</string>
     <string name="InuHideDialogPreviewInfo">在聊天列表中将最后一条消息显示在剧透下</string>
     <string name="InuHideDividers">禁用分隔线</string>
@@ -1092,7 +1092,7 @@
     <string name="InuHideGiveaways">隐藏抽奖活动</string>
     <string name="InuHideGroupStickerPack">隐藏群组表情包提示</string>
     <string name="InuHideHashtagSuggestions">隐藏话题标签建议</string>
-    <string name="InuHideInugramSettings">隐藏 MonoGram 设置</string>
+    <string name="InuHideInugramSettings">隐藏 Anagram 设置</string>
     <string name="InuHideIvSummary">Instant View 摘要</string>
     <string name="InuHideJoinBar">隐藏频道中的“加入”栏</string>
     <string name="InuHideJoinBarInfo">仍可在频道资料页中加入</string>
@@ -1101,7 +1101,7 @@
     <string name="InuHideMessageSummary">消息摘要按钮</string>
     <string name="InuHideMyPhoneNumber">我的号码</string>
     <string name="InuHideSystemAccount">在系统中隐藏账户</string>
-    <string name="InuHideSystemAccountInfo">从系统账户列表中移除 MonoGram。开启期间，联系人不会同步到手机通讯录。</string>
+    <string name="InuHideSystemAccountInfo">从系统账户列表中移除 Anagram。开启期间，联系人不会同步到手机通讯录。</string>
     <string name="InuHidePaidReactionUpsell">隐藏付费回应推销</string>
     <string name="InuHidePinnedForever">在此聊天中始终隐藏</string>
     <string name="InuHidePinnedTitle">隐藏置顶消息</string>
@@ -1325,10 +1325,10 @@
     <string name="InuMarketEmpty">暂无内容</string>
     <string name="InuMarketEmptySearch">没有匹配的插件</string>
     <string name="InuMarketFailed">无法加载目录</string>
-    <string name="InuMarketFeaturedTitle">来自 MonoGram</string>
+    <string name="InuMarketFeaturedTitle">来自 Anagram</string>
     <string name="InuMarketFilters">筛选</string>
     <string name="InuMarketGroupCommunity">社区</string>
-    <string name="InuMarketGroupOfficial">MonoGram</string>
+    <string name="InuMarketGroupOfficial">Anagram</string>
     <string name="InuMarketExteraNeeded">要安装此插件，请在“插件”中下载并启用 exteraGram 引擎。</string>
     <string name="InuMarketInstalled">已安装</string>
     <string name="InuMarketLoading">正在加载目录…</string>
@@ -1342,7 +1342,7 @@
     <string name="InuMarketShow">显示</string>
     <string name="InuMarketSortDefault">默认</string>
     <string name="InuMarketSortInstalled">已安装的排在前面</string>
-    <string name="InuMarketSourceOfficial">MonoGram</string>
+    <string name="InuMarketSourceOfficial">Anagram</string>
     <string name="InuMarketTagAi">语言与人工智能</string>
     <string name="InuMarketTagAiAbout">翻译与大语言模型助手</string>
     <string name="InuMarketTagCalls">通话</string>
@@ -1608,7 +1608,7 @@
     <string name="InuNoProfilePhotos">未找到个人头像</string>
     <string name="InuNothingToTranslate">没有可翻译的消息。</string>
     <string name="InuNotificationIcon">通知图标</string>
-    <string name="InuNotificationIconEntinygram">MonoGram</string>
+    <string name="InuNotificationIconEntinygram">Anagram</string>
     <string name="InuNotificationIconOldEntinygram">旧版</string>
     <string name="InuNotificationIconTelegram">Telegram</string>
     <string name="InuNotifyBellInMenu">将铃铛移到聊天菜单</string>
@@ -1628,7 +1628,7 @@
     <string name="InuParanoiaCount">%1$d 个聊天</string>
     <string name="InuParanoiaDisableNotifications">禁用通知</string>
     <string name="InuParanoiaDisguise">伪装成 Telegram</string>
-    <string name="InuParanoiaDisguiseInfo">仅更改启动器图标和名称；通知中仍会显示「MonoGram」。</string>
+    <string name="InuParanoiaDisguiseInfo">仅更改启动器图标和名称；通知中仍会显示「Anagram」。</string>
     <string name="InuParanoiaEnable">进入偏执模式</string>
     <string name="InuParanoiaEnableConfirm">开启偏执模式并重启？此入口将消失——仅可在聊天搜索中输入退出码或重装应用恢复。</string>
     <string name="InuParanoiaExit">退出偏执模式</string>
@@ -1676,7 +1676,7 @@
     <string name="InuPasscodeRemove">移除密码</string>
     <string name="InuPasscodeRemoveConfirm">移除此账号的密码？</string>
     <string name="InuPasscodeSet">设置密码</string>
-    <string name="InuPasscodeShowInSettings">在 MonoGram 设置中显示</string>
+    <string name="InuPasscodeShowInSettings">在 Anagram 设置中显示</string>
     <string name="InuPasscodeShowInSettingsInfo">关闭时，本页**只能**通过下方链接打开。请立即保存 —— 一旦生成将不再更改。</string>
     <string name="InuPasscodeStateHidden">已隐藏</string>
     <string name="InuPasscodeStateNone">未设置</string>
@@ -2011,7 +2011,7 @@
     <string name="InuPluginsEnableEngine">启用插件</string>
     <string name="InuPluginsEnableEngineInfo">启动时运行已安装的插件</string>
     <string name="InuPluginsEngineDisabled">插件目前已禁用\n\n请在设置中启用插件以安装此插件</string>
-    <string name="InuPluginsErrorApiVersion">需要更新版本的 MonoGram（插件 API %1$d，此应用为 %2$d）</string>
+    <string name="InuPluginsErrorApiVersion">需要更新版本的 Anagram（插件 API %1$d，此应用为 %2$d）</string>
     <string name="InuPluginsErrorBadAssets">无效的附带文件（%1$s）</string>
     <string name="InuPluginsErrorBadGrant">请求了无效权限（%1$s）</string>
     <string name="InuPluginsErrorNoManifest">不是有效插件（缺少元数据头）</string>
@@ -2370,8 +2370,8 @@
     <string name="InuSendWithoutViaConfirm">将此结果作为普通消息发送（不带「via」）？</string>
     <string name="InuSendWithoutViaRestrictedConfirm">此聊天中内联机器人受到限制。改为作为普通消息发送此结果？</string>
     <string name="InuSetReminder">设置提醒</string>
-    <string name="InuSettingNotFound">此版本的 MonoGram 不支持该设置</string>
-    <string name="InuSettings">MonoGram 设置</string>
+    <string name="InuSettingNotFound">此版本的 Anagram 不支持该设置</string>
+    <string name="InuSettings">Anagram 设置</string>
     <string name="InuSettingsInfo">汪汪在干啥？</string>
     <string name="InuSettingsShowAccounts">在设置中显示账号</string>
     <string name="InuShorterSwipeGestures">缩短滑动手势距离</string>
@@ -2642,7 +2642,7 @@
     <string name="InuUserProfile">用户资料</string>
     <string name="InuUseSystemEmoji">使用系统表情</string>
     <string name="InuUseSystemEmojiInfo">用系统字体而非 Telegram 表情集绘制表情。重启应用后全局生效。</string>
-    <string name="InuVersion">MonoGram v%1$s (构建 %2$s)</string>
+    <string name="InuVersion">Anagram v%1$s (构建 %2$s)</string>
     <string name="InuVersionBetaSuffix">(测试版)</string>
     <string name="InuViewOnceShowNormal">显示为普通照片，而非限制在一览即焚之后</string>
     <string name="InuVoiceMessages">语音消息</string>
@@ -2706,8 +2706,8 @@
     <string name="InuLocalReactions">本地回应</string>
     <string name="InuLocalReactionsInfo">无需 Premium 即可添加最多 3 个回应。额外回应仅本地保存，他人不可见。</string>
     <string name="InuSlopOnlineDots">彩色在线圆点</string>
-    <string name="InuSlopMovedToPlugin">此功能可以通过 MonoGram 官方插件使用。</string>
-    <string name="InuSlopPluginless">切换到支持插件的版本，即可安装 MonoGram 官方插件。</string>
+    <string name="InuSlopMovedToPlugin">此功能可以通过 Anagram 官方插件使用。</string>
+    <string name="InuSlopPluginless">切换到支持插件的版本，即可安装 Anagram 官方插件。</string>
     <string name="InuSlopOpenPlugin">打开插件</string>
     <string name="InuUpdateCheckNow">立即检查</string>
     <string name="InuUpdateLastChecked">上次检查：%1$s</string>
@@ -2839,11 +2839,11 @@
     <string name="InuExternalEngineMissing">尚未安装插件引擎。请选择一个或同时选择两个引擎来运行插件。</string>
     <string name="InuExternalEngineDownload">下载并启用</string>
     <string name="InuExternalEngineDownloading">正在下载… %1$d%%</string>
-    <string name="InuExternalEngineConfirm">要下载 %1$s 版本（%2$s）并启用此引擎吗？MonoGram 将在运行前验证发布者的签名。</string>
+    <string name="InuExternalEngineConfirm">要下载 %1$s 版本（%2$s）并启用此引擎吗？Anagram 将在运行前验证发布者的签名。</string>
     <string name="InuExternalEngineCurrent">当前已是最新版本 %1$s。</string>
-    <string name="InuExternalEngineUpdateConfirm">从 %1$s 更新到 %2$s（%3$s）？MonoGram 将在安装前验证签名。</string>
+    <string name="InuExternalEngineUpdateConfirm">从 %1$s 更新到 %2$s（%3$s）？Anagram 将在安装前验证签名。</string>
     <string name="InuExternalEngineUpdateFailed">引擎更新失败。已安装的版本保持不变。</string>
-    <string name="InuExternalEngineRestart">重启 MonoGram 以应用更改</string>
+    <string name="InuExternalEngineRestart">重启 Anagram 以应用更改</string>
     <string name="InuExternalEngineUnavailable">没有可用的兼容引擎</string>
     <string name="InuExternalEngineUnsupported">插件引擎需要运行 Android 8 或更高版本的 64 位 ARM 设备。</string>
     <string name="InuPythonSettingsNotReady">exteraGram 引擎尚未就绪。请启用引擎或重启应用。</string>
@@ -2893,7 +2893,7 @@
     <string name="InuFeedMode">动态流模式</string>
     <string name="InuFeedModeTelegramNews">Telegram 新闻</string>
     <string name="InuFeedModeCustom">自定义频道动态流</string>
-    <string name="InuFeedModeInfo">在官方 Telegram 新闻与带文件夹和筛选器的 MonoGram 频道信息流之间切换。</string>
+    <string name="InuFeedModeInfo">在官方 Telegram 新闻与带文件夹和筛选器的 Anagram 频道信息流之间切换。</string>
     <string name="InuWarnLinkMismatch">警告误导性链接</string>
     <string name="InuLinkMismatch">请核对链接的实际地址</string>
     <string name="InuConfirmBotCommands">发送机器人命令前确认</string>

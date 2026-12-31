@@ -11,7 +11,7 @@ import java.net.URL
 import java.security.MessageDigest
 
 internal object GithubReleases {
-    private const val REPO = "ahmedyoussof/monogram"
+    private const val REPO = "ahmedyoussof/anagram"
     private const val API = "https://api.github.com/repos/$REPO/releases?per_page=20"
     private const val DOWNLOADS = "https://github.com/$REPO/releases/download/"
     private const val TIMEOUT_MS = 10_000
@@ -35,7 +35,7 @@ internal object GithubReleases {
     fun fetch(): List<Release> {
         val response = Http.request(
             API,
-            headers = mapOf("Accept" to "application/vnd.github+json", "User-Agent" to "MonoGram"),
+            headers = mapOf("Accept" to "application/vnd.github+json", "User-Agent" to "Anagram"),
             connectTimeout = TIMEOUT_MS,
             readTimeout = TIMEOUT_MS,
         )
@@ -58,7 +58,7 @@ internal object GithubReleases {
     }
 
     private fun findApk(assets: JSONArray, tag: String): Apk? {
-        val expected = if ("arm64-v8a" in Build.SUPPORTED_64_BIT_ABIS) "monogram-$tag.apk" else "monogram-$tag-armeabi-v7a.apk"
+        val expected = if ("arm64-v8a" in Build.SUPPORTED_64_BIT_ABIS) "anagram-$tag.apk" else "anagram-$tag-armeabi-v7a.apk"
         val asset = (0 until assets.length()).map(assets::getJSONObject).firstOrNull { it.optString("name") == expected } ?: return null
         val url = asset.optString("browser_download_url")
         val sha256 = SHA256_RE.matchEntire(asset.optString("digest"))?.groupValues?.get(1) ?: return null
@@ -72,7 +72,7 @@ internal object GithubReleases {
         try {
             conn.connectTimeout = DOWNLOAD_TIMEOUT_MS
             conn.readTimeout = DOWNLOAD_TIMEOUT_MS
-            conn.setRequestProperty("User-Agent", "MonoGram")
+            conn.setRequestProperty("User-Agent", "Anagram")
             cancellation.attach(conn)
             if (conn.responseCode != 200) throw IOException("APK download: HTTP ${conn.responseCode}")
             val digest = MessageDigest.getInstance("SHA-256")

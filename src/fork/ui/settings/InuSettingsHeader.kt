@@ -23,16 +23,16 @@ class InuSettingsHeader(context: Context) : LinearLayout(context) {
     }
 
     private val icon = ImageView(context).apply {
-        setImageResource(R.drawable.monogram_icon)
+        setImageResource(R.drawable.anagram_icon)
         background = iconBg
         clipToOutline = true
     }
 
     private val title = TextView(context).apply {
         text = if (BuildVars.isBetaApp()) {
-            "MonoGram ${LocaleController.getString(R.string.InuVersionBetaSuffix)}"
+            "Anagram ${LocaleController.getString(R.string.InuVersionBetaSuffix)}"
         } else {
-            "MonoGram"
+            "Anagram"
         }
         setTextSize(android.util.TypedValue.COMPLEX_UNIT_DIP, 18f)
         setTypeface(AndroidUtilities.bold())

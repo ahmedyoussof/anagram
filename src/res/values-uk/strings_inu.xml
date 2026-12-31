@@ -154,7 +154,7 @@
     <string name="InuAppIconDescBlush">М’який рожевий, що переходить у жовтий</string>
     <string name="InuAppIconDescConstellation">Зірки, з’єднані сигналом</string>
     <string name="InuAppIconDescCrimson">Криваво-червоний місяць над сутінками сакури</string>
-    <string name="InuAppIconDescDefault">Класична тарілка MonoGram</string>
+    <string name="InuAppIconDescDefault">Класична тарілка Anagram</string>
     <string name="InuAppIconDescDish">Лише тарілка, нічого зайвого</string>
     <string name="InuAppIconDescGold">Суцільне золоте покриття</string>
     <string name="InuAppIconDescGoogle26">Глянцевий синій на м’якому білому</string>
@@ -177,7 +177,7 @@
     <string name="InuAppIconInuTribute">Шана Inu</string>
     <string name="InuAppIconInverse">Інверсія</string>
     <string name="InuAppIconJungle">Джунглі</string>
-    <string name="InuAppIconLicenseConcept">Концепт іконки від **MonoGram**</string>
+    <string name="InuAppIconLicenseConcept">Концепт іконки від **Anagram**</string>
     <string name="InuAppIconLicenseInugram">Тимчасова іконка — вітаються кращі варіанти</string>
     <string name="InuAppIconLicenseTelegram">Іконка від **Telegram**. Усі права захищено.</string>
     <string name="InuAppIconLunar">Місячна</string>
@@ -185,7 +185,7 @@
     <string name="InuAppIconMono">Моно</string>
     <string name="InuAppIconNothing">Nothing</string>
     <string name="InuAppIconNoxSky">Nox Sky</string>
-    <string name="InuAppIconOldEntinygram">Старий MonoGram</string>
+    <string name="InuAppIconOldEntinygram">Старий Anagram</string>
     <string name="InuAppIconOrbit">Орбіта</string>
     <string name="InuAppIconOsu">osu!</string>
     <string name="InuAppIconRadar">Радар</string>
@@ -315,7 +315,7 @@
     <string name="InuBackupImportSheetTitle">Застосувати ці налаштування?</string>
     <string name="InuBackupImportSuccess">Імпортовано %1$d налаштувань</string>
     <string name="InuBackupReset">Скинути налаштування</string>
-    <string name="InuBackupResetConfirm">Скине всі налаштування MonoGram (разом із перекладачем) до типових. Чати, акаунти, API-ключі, ШІ-провайдери, UnifiedPush, код-паролі, проксі й хмарна синхронізація лишаться.\n\nЦе не можна скасувати.</string>
+    <string name="InuBackupResetConfirm">Скине всі налаштування Anagram (разом із перекладачем) до типових. Чати, акаунти, API-ключі, ШІ-провайдери, UnifiedPush, код-паролі, проксі й хмарна синхронізація лишаться.\n\nЦе не можна скасувати.</string>
     <string name="InuBackupResetFailed">Не вдалося скинути налаштування</string>
     <string name="InuBackupResetNoChanges">Налаштування вже мають значення за замовчуванням</string>
     <string name="InuBackupResetSuccess">Скинуто %1$d налаштувань</string>
@@ -451,7 +451,7 @@
     <string name="InuChatKeepPositionOnReply">Не прокручувати після відповіді</string>
     <string name="InuChatKeepPositionOnReplyInfo">Поки нижче є непрочитані повідомлення, надсилання відповіді не переносить у кінець чату</string>
     <string name="InuAppNameTelegram">Називати застосунок Telegram</string>
-    <string name="InuAppNameTelegramInfo">У лаунчері та застосунку буде назва Telegram, іконка не змінюється. У заголовку сповіщень лишиться MonoGram</string>
+    <string name="InuAppNameTelegramInfo">У лаунчері та застосунку буде назва Telegram, іконка не змінюється. У заголовку сповіщень лишиться Anagram</string>
     <string name="InuMarkdownLinks">Посилання виду [текст](адреса)</string>
     <string name="InuMarkdownLinksInfo">Повідомлення, набране як [текст](https://…), надсилається посиланням</string>
     <string name="InuChatBackgroundSection">Фон чату</string>
@@ -545,7 +545,7 @@
     <string name="InuCloudSync">Синхронізація налаштувань</string>
     <string name="InuCloudSyncAccountInactive">Акаунт більше не активний. Для продовження синхронізації потрібно обрати інший.</string>
     <string name="InuCloudSyncAuto">Автозавантаження</string>
-    <string name="InuCloudSyncDesc">Зберігає налаштування MonoGram у хмарі Telegram через [CloudStorage API](https://core.telegram.org/bots/webapps#cloudstorage) — дані не потрапляють на сторонні сервери.</string>
+    <string name="InuCloudSyncDesc">Зберігає налаштування Anagram у хмарі Telegram через [CloudStorage API](https://core.telegram.org/bots/webapps#cloudstorage) — дані не потрапляють на сторонні сервери.</string>
     <string name="InuCloudSyncedAt">остання копія %1$s</string>
     <string name="InuCloudSyncFailed">Помилка синхронізації</string>
     <string name="InuCloudSyncing">Синхронізація…</string>
@@ -603,13 +603,13 @@
     <string name="InuCrashDescOom">Краш-логи мало корисні при OOM — допомагає хіпдамп.</string>
     <string name="InuCrashDiscard">Скасувати</string>
     <string name="InuCrashNotifText">Натиснути для перезапуску</string>
-    <string name="InuCrashNotifTitle">MonoGram упав</string>
-    <string name="InuCrashOomEnableLogs">Для створення хіпдампів при OOM потрібно увімкнути режим відладки в Налаштуваннях MonoGram > Про додаток.</string>
+    <string name="InuCrashNotifTitle">Anagram упав</string>
+    <string name="InuCrashOomEnableLogs">Для створення хіпдампів при OOM потрібно увімкнути режим відладки в Налаштуваннях Anagram > Про додаток.</string>
     <string name="InuCrashPluginHooks">Під час збою працювали хуки плагінів, причиною може бути один із них:</string>
     <string name="InuCrashShare">Поділитися краш-логом</string>
     <string name="InuCrashShareHeapDump">Зберегти хіпдамп</string>
-    <string name="InuCrashTitle">MonoGram упав минулого разу</string>
-    <string name="InuCrashTitleOom">MonoGram вичерпав пам\'ять</string>
+    <string name="InuCrashTitle">Anagram упав минулого разу</string>
+    <string name="InuCrashTitleOom">Anagram вичерпав пам\'ять</string>
     <string name="InuCreateAsSupergroup">Створити як супергрупу</string>
     <string name="InuCreatedDate">Створено: %s</string>
     <string name="InuCustomizeMessages">Сховати у повідомленнях</string>
@@ -660,8 +660,8 @@
     <string name="InuDeleteSelectedProfilePhotosConfirm">Видалити %1$d вибраних фото?</string>
     <string name="InuDeselectAll">Зняти виділення</string>
     <string name="InuDesignStyle">Стиль оформлення</string>
-    <string name="InuDevBadge">Команда MonoGram</string>
-    <string name="InuDevBadgeInfo">Цей акаунт визнаний командою MonoGram.</string>
+    <string name="InuDevBadge">Команда Anagram</string>
+    <string name="InuDevBadgeInfo">Цей акаунт визнаний командою Anagram.</string>
     <string name="InuDeviceSection">Пристрій</string>
     <string name="InuDeviceSpoof">Підміна пристрою</string>
     <string name="InuDeviceSpoofApp">Версія застосунку</string>
@@ -800,8 +800,8 @@
     <string name="InuDonateRowInfo">Способи підтримки та мій бейдж</string>
     <string name="InuSupporterNumber">номер</string>
     <string name="InuSupporterSince">з нами з</string>
-    <string name="InuSupporterCardNote">Дякуємо за підтримку! MonoGram безкоштовний для всіх, а бейдж — це подяка, а не платні функції.</string>
-    <string name="InuSupporterInfo">MonoGram безкоштовний для всіх. Підтримка добровільна й не відкриває додаткових функцій.</string>
+    <string name="InuSupporterCardNote">Дякуємо за підтримку! Anagram безкоштовний для всіх, а бейдж — це подяка, а не платні функції.</string>
+    <string name="InuSupporterInfo">Anagram безкоштовний для всіх. Підтримка добровільна й не відкриває додаткових функцій.</string>
     <string name="InuSupporterThanks">Будь-який внесок відкриває бейдж біля імені. При сумі від 1 $ його можна налаштувати на 50 років.</string>
     <string name="InuSupporterMine">Мій бейдж</string>
     <string name="InuDonateSectionCards">Картки</string>
@@ -809,7 +809,7 @@
     <string name="InuDonateSectionCrypto">Крипто</string>
     <string name="InuDonateSectionOther">Інше</string>
     <string name="InuDonateSheetInfo">Натискання копіює або відкриває посилання. Суто за бажанням.</string>
-    <string name="InuDonateSheetTitle">Підтримати MonoGram</string>
+    <string name="InuDonateSheetTitle">Підтримати Anagram</string>
     <string name="InuDonateThanks">Дякую, що ти тут ❤️</string>
     <string name="InuDonateWebsite">Усі способи на сайті</string>
     <string name="InuDontAutoplayWidgets">Не запускати віджети автоматично</string>
@@ -1084,10 +1084,10 @@
     <string name="InuHideCollectibleStatus">Колекційний статус</string>
     <string name="InuHideCustomTheme">Приховати власні теми</string>
     <string name="InuHideCustomWallpaper">Приховати власні шпалери</string>
-    <string name="InuHideDevBadges">Вимкнути бейджі MonoGram</string>
+    <string name="InuHideDevBadges">Вимкнути бейджі Anagram</string>
     <string name="InuHideDevBadgesInfo">Вони нічого не означають і не дають жодних переваг — просто подяка від розробника</string>
     <string name="InuSettingsWebLinks">Зручне копіювання посилань</string>
-    <string name="InuSettingsWebLinksInfo">Копіювати посилання на налаштування у вигляді https://t.me/monogramSettings/…</string>
+    <string name="InuSettingsWebLinksInfo">Копіювати посилання на налаштування у вигляді https://t.me/anagramSettings/…</string>
     <string name="InuHideDialogPreview">Ховати прев’ю останнього повідомлення</string>
     <string name="InuHideDialogPreviewInfo">Показувати останнє повідомлення в списку чатів під спойлером</string>
     <string name="InuHideDividers">Вимкнути роздільники</string>
@@ -1103,7 +1103,7 @@
     <string name="InuHideGiveaways">Розіграші</string>
     <string name="InuHideGroupStickerPack">Приховати підказку про емодзі-пак групи</string>
     <string name="InuHideHashtagSuggestions">Приховати підказки хештегів</string>
-    <string name="InuHideInugramSettings">Приховати налаштування MonoGram</string>
+    <string name="InuHideInugramSettings">Приховати налаштування Anagram</string>
     <string name="InuHideIvSummary">Резюме Instant View</string>
     <string name="InuHideJoinBar">«Приєднатися» в каналах</string>
     <string name="InuHideJoinBarInfo">Підписатися можна в профілі каналу</string>
@@ -1112,7 +1112,7 @@
     <string name="InuHideMessageSummary">Кнопка AI-резюме повідомлення</string>
     <string name="InuHideMyPhoneNumber">Мій номер</string>
     <string name="InuHideSystemAccount">Приховати акаунт у системі</string>
-    <string name="InuHideSystemAccountInfo">Прибирає MonoGram із системного списку акаунтів. Поки увімкнено, контакти не синхронізуються з телефонною книгою.</string>
+    <string name="InuHideSystemAccountInfo">Прибирає Anagram із системного списку акаунтів. Поки увімкнено, контакти не синхронізуються з телефонною книгою.</string>
     <string name="InuHidePaidReactionUpsell">Пропозиція платних реакцій</string>
     <string name="InuHidePinnedForever">Завжди в цьому чаті</string>
     <string name="InuHidePinnedTitle">Приховати закріплені повідомлення</string>
@@ -1343,10 +1343,10 @@
     <string name="InuMarketEmpty">Тут поки порожньо</string>
     <string name="InuMarketEmptySearch">Нічого не знайдено</string>
     <string name="InuMarketFailed">Не вдалося завантажити каталог</string>
-    <string name="InuMarketFeaturedTitle">Від MonoGram</string>
+    <string name="InuMarketFeaturedTitle">Від Anagram</string>
     <string name="InuMarketFilters">Фільтри</string>
     <string name="InuMarketGroupCommunity">Спільнота</string>
-    <string name="InuMarketGroupOfficial">MonoGram</string>
+    <string name="InuMarketGroupOfficial">Anagram</string>
     <string name="InuMarketExteraNeeded">Для встановлення цього плагіна потрібно завантажити й увімкнути рушій exteraGram у розділі «Плагіни».</string>
     <string name="InuMarketInstalled">Встановлені</string>
     <string name="InuMarketLoading">Завантажую каталог…</string>
@@ -1360,7 +1360,7 @@
     <string name="InuMarketShow">Показати</string>
     <string name="InuMarketSortDefault">За замовчуванням</string>
     <string name="InuMarketSortInstalled">Спочатку встановлені</string>
-    <string name="InuMarketSourceOfficial">MonoGram</string>
+    <string name="InuMarketSourceOfficial">Anagram</string>
     <string name="InuMarketTagAi">Переклад і ШІ</string>
     <string name="InuMarketTagAiAbout">переклад і LLM-помічники</string>
     <string name="InuMarketTagCalls">Дзвінки</string>
@@ -1626,7 +1626,7 @@
     <string name="InuNoProfilePhotos">Фотографій профілю не знайдено</string>
     <string name="InuNothingToTranslate">Не обрано повідомлень для перекладу.</string>
     <string name="InuNotificationIcon">Іконка сповіщень</string>
-    <string name="InuNotificationIconEntinygram">MonoGram</string>
+    <string name="InuNotificationIconEntinygram">Anagram</string>
     <string name="InuNotificationIconOldEntinygram">Старий</string>
     <string name="InuNotificationIconTelegram">Telegram</string>
     <string name="InuNotifyBellInMenu">Перенести дзвіночок у меню чату</string>
@@ -1646,7 +1646,7 @@
     <string name="InuParanoiaCount">%1$d чатів</string>
     <string name="InuParanoiaDisableNotifications">Вимкнути сповіщення</string>
     <string name="InuParanoiaDisguise">Маскування під Telegram</string>
-    <string name="InuParanoiaDisguiseInfo">Змінюються лише іконка та назва в лаунчері; у сповіщеннях досі «MonoGram».</string>
+    <string name="InuParanoiaDisguiseInfo">Змінюються лише іконка та назва в лаунчері; у сповіщеннях досі «Anagram».</string>
     <string name="InuParanoiaEnable">Увімкнути режим параної</string>
     <string name="InuParanoiaEnableConfirm">Увімкнути режим параної та перезапустити? Пункт зникне — повернутися можна кодом виходу в пошуку чатів або перевстановленням.</string>
     <string name="InuParanoiaExit">Вийти з режиму параної</string>
@@ -1694,7 +1694,7 @@
     <string name="InuPasscodeRemove">Видалити код-пароль</string>
     <string name="InuPasscodeRemoveConfirm">Видалити код-пароль для цього акаунта?</string>
     <string name="InuPasscodeSet">Встановити код-пароль</string>
-    <string name="InuPasscodeShowInSettings">Показувати в налаштуваннях MonoGram</string>
+    <string name="InuPasscodeShowInSettings">Показувати в налаштуваннях Anagram</string>
     <string name="InuPasscodeShowInSettingsInfo">Якщо вимкнено, ця сторінка відкриватиметься лише за посиланням нижче — його варто зберегти одразу.</string>
     <string name="InuPasscodeStateHidden">Приховано</string>
     <string name="InuPasscodeStateNone">Не налаштовано</string>
@@ -2040,7 +2040,7 @@
     <string name="InuPluginsEngineDisabled">Плагіни зараз вимкнено
 
 Для встановлення потрібно увімкнути їх у налаштуваннях</string>
-    <string name="InuPluginsErrorApiVersion">Потрібна новіша MonoGram (API плагінів %1$d, у цьому застосунку %2$d)</string>
+    <string name="InuPluginsErrorApiVersion">Потрібна новіша Anagram (API плагінів %1$d, у цьому застосунку %2$d)</string>
     <string name="InuPluginsErrorBadAssets">Недійсні вбудовані файли (%1$s)</string>
     <string name="InuPluginsErrorBadGrant">Запитано недопустимі дозволи (%1$s)</string>
     <string name="InuPluginsErrorNoManifest">Не плагін (немає заголовка з метаданими)</string>
@@ -2412,8 +2412,8 @@
     <string name="InuSendWithoutViaConfirm">Надіслати цей результат як звичайне повідомлення (без «via»)?</string>
     <string name="InuSendWithoutViaRestrictedConfirm">Інлайн-боти в цьому чаті обмежені. Надіслати результат як звичайне повідомлення?</string>
     <string name="InuSetReminder">Створити нагадування</string>
-    <string name="InuSettingNotFound">Це налаштування недоступне в цій версії MonoGram</string>
-    <string name="InuSettings">Налаштування MonoGram</string>
+    <string name="InuSettingNotFound">Це налаштування недоступне в цій версії Anagram</string>
+    <string name="InuSettings">Налаштування Anagram</string>
     <string name="InuSettingsInfo">крізь землю та вітер я йду за тобою</string>
     <string name="InuSettingsShowAccounts">Показувати акаунти в налаштуваннях</string>
     <string name="InuShorterSwipeGestures">Короткі свайпи</string>
@@ -2684,7 +2684,7 @@
     <string name="InuUserProfile">Профіль користувача</string>
     <string name="InuUseSystemEmoji">Системні емодзі</string>
     <string name="InuUseSystemEmojiInfo">Малює емодзі системним шрифтом замість набору Telegram. Для застосування всюди потрібен перезапуск.</string>
-    <string name="InuVersion">MonoGram %1$s (%2$s)</string>
+    <string name="InuVersion">Anagram %1$s (%2$s)</string>
     <string name="InuVersionBetaSuffix">(Бета)</string>
     <string name="InuViewOnceShowNormal">Показувати як звичайне фото</string>
     <string name="InuVoiceMessages">Голосові повідомлення</string>
@@ -2748,8 +2748,8 @@
     <string name="InuLocalReactions">Локальні реакції</string>
     <string name="InuLocalReactionsInfo">До 3 реакцій без Premium. Додаткові реакції зберігаються локально й не видимі іншим.</string>
     <string name="InuSlopOnlineDots">Кольорові позначки онлайну</string>
-    <string name="InuSlopMovedToPlugin">Ця функція доступна як офіційний плагін MonoGram.</string>
-    <string name="InuSlopPluginless">Для встановлення офіційного плагіна MonoGram потрібна збірка з плагінами.</string>
+    <string name="InuSlopMovedToPlugin">Ця функція доступна як офіційний плагін Anagram.</string>
+    <string name="InuSlopPluginless">Для встановлення офіційного плагіна Anagram потрібна збірка з плагінами.</string>
     <string name="InuSlopOpenPlugin">Відкрити плагін</string>
     <string name="InuUpdateCheckNow">Перевірити зараз</string>
     <string name="InuUpdateLastChecked">Остання перевірка: %1$s</string>
@@ -2881,11 +2881,11 @@
     <string name="InuExternalEngineMissing">Рушій плагінів не встановлено. Потрібно обрати один або обидва рушії для запуску плагінів.</string>
     <string name="InuExternalEngineDownload">Завантажити й увімкнути</string>
     <string name="InuExternalEngineDownloading">Завантаження… %1$d%%</string>
-    <string name="InuExternalEngineConfirm">Завантажити версію %1$s (%2$s) і ввімкнути цей рушій? Перед запуском MonoGram перевірить підпис видавця.</string>
+    <string name="InuExternalEngineConfirm">Завантажити версію %1$s (%2$s) і ввімкнути цей рушій? Перед запуском Anagram перевірить підпис видавця.</string>
     <string name="InuExternalEngineCurrent">Встановлено останню версію %1$s.</string>
-    <string name="InuExternalEngineUpdateConfirm">Оновити з %1$s до %2$s (%3$s)? Перед встановленням MonoGram перевірить підпис.</string>
+    <string name="InuExternalEngineUpdateConfirm">Оновити з %1$s до %2$s (%3$s)? Перед встановленням Anagram перевірить підпис.</string>
     <string name="InuExternalEngineUpdateFailed">Не вдалося оновити рушій. Встановлену версію збережено.</string>
-    <string name="InuExternalEngineRestart">Для застосування змін потрібен перезапуск MonoGram</string>
+    <string name="InuExternalEngineRestart">Для застосування змін потрібен перезапуск Anagram</string>
     <string name="InuExternalEngineUnavailable">Немає сумісного рушія</string>
     <string name="InuExternalEngineUnsupported">Для рушіїв плагінів потрібен 64-бітний пристрій ARM з Android 8 або новішою версією.</string>
     <string name="InuPythonSettingsNotReady">Рушій exteraGram не готовий. Увімкніть його або перезапустіть застосунок.</string>
@@ -2935,7 +2935,7 @@
     <string name="InuFeedMode">Режим стрічки</string>
     <string name="InuFeedModeTelegramNews">Новини Telegram</string>
     <string name="InuFeedModeCustom">Власна стрічка каналів</string>
-    <string name="InuFeedModeInfo">Вибір між офіційними Новинами Telegram і стрічкою каналів MonoGram із папками та фільтрами.</string>
+    <string name="InuFeedModeInfo">Вибір між офіційними Новинами Telegram і стрічкою каналів Anagram із папками та фільтрами.</string>
     <string name="InuWarnLinkMismatch">Попереджати про оманливі посилання</string>
     <string name="InuLinkMismatch">Адреса посилання не збігається</string>
     <string name="InuConfirmBotCommands">Підтверджувати надсилання команд ботам</string>

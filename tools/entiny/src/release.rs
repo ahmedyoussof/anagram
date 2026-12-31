@@ -179,15 +179,15 @@ pub fn version(root: &Path) -> Result<bool> {
     // entiny: the updater reads the version code from the file name, it never derives it again
     let code = date.parse::<u64>()? * 100 + counter * 10;
     let infix = if track == "beta" { "-beta" } else { "" };
-    let semver = variable("MONOGRAM_VERSION");
+    let semver = variable("ANAGRAM_VERSION");
     let apk = |abi: &str| {
         if semver.is_empty() {
-            format!("monogram{infix}-{abi}-{base}-{code}.apk")
+            format!("anagram{infix}-{abi}-{base}-{code}.apk")
         } else {
             // entiny: the in-app updater looks up exactly these names
             match abi {
-                "arm64" => format!("monogram-{semver}.apk"),
-                _ => format!("monogram-{semver}-{abi}.apk"),
+                "arm64" => format!("anagram-{semver}.apk"),
+                _ => format!("anagram-{semver}-{abi}.apk"),
             }
         }
     };

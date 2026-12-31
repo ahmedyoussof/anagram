@@ -29,7 +29,7 @@ concurrency:
 permissions: {}
 
 env:
-  ARTIFACT_NAME: monogram-${{ github.sha }}
+  ARTIFACT_NAME: anagram-${{ github.sha }}
 
 # ─────────────────────────────────────────────────────────────────────────────
 jobs:
@@ -93,8 +93,8 @@ jobs:
 
       - name: Configure git identity
         run: |
-          git config user.email ci@monogram
-          git config user.name 'monogram ci'
+          git config user.email ci@anagram
+          git config user.name 'anagram ci'
 
       - uses: actions/setup-java@de7274f081f381c8f8158605e0321c36c376e2e6 # v6
         with:
@@ -161,7 +161,7 @@ jobs:
         run: |
           if [ -z "$GOOGLE_SERVICES_JSON" ]; then
             echo "::warning::GOOGLE_SERVICES_JSON secret missing, using a placeholder. Push notifications will not work in this build."
-            GOOGLE_SERVICES_JSON='{"project_info":{"project_number":"000000000000","project_id":"monogram-placeholder","storage_bucket":"monogram-placeholder.appspot.com"},"client":[{"client_info":{"mobilesdk_app_id":"1:000000000000:android:0000000000000000000000","android_client_info":{"package_name":"com.monogram"}},"oauth_client":[],"api_key":[{"current_key":"placeholder"}],"services":{"appinvite_service":{"other_platform_oauth_client":[]}}}],"configuration_version":"1"}'
+            GOOGLE_SERVICES_JSON='{"project_info":{"project_number":"000000000000","project_id":"anagram-placeholder","storage_bucket":"anagram-placeholder.appspot.com"},"client":[{"client_info":{"mobilesdk_app_id":"1:000000000000:android:0000000000000000000000","android_client_info":{"package_name":"com.anagram"}},"oauth_client":[],"api_key":[{"current_key":"placeholder"}],"services":{"appinvite_service":{"other_platform_oauth_client":[]}}}],"configuration_version":"1"}'
           fi
           printf '%s' "$GOOGLE_SERVICES_JSON" > worktree/TMessagesProj/google-services.json
           printf '%s' "$GOOGLE_SERVICES_JSON" > worktree/TMessagesProj_App/google-services.json
@@ -172,7 +172,7 @@ jobs:
           INU_DAY_STATE: ${{ vars.INU_DAY_STATE || '' }}
           INU_TRACK_STATE: ${{ vars.INU_TRACK_STATE || '' }}
           PRERELEASE: ${{ (inputs.prerelease == true || inputs.prerelease == 'true' || contains(github.ref_name, 'beta')) && 'true' || 'false' }}
-          MONOGRAM_VERSION: ${{ inputs.version || github.ref_name }}
+          ANAGRAM_VERSION: ${{ inputs.version || github.ref_name }}
         run: |
           # versionCode must always increase: derive the day counter from the
           # highest versionCode already published in GitHub releases, since
@@ -233,7 +233,7 @@ jobs:
           INU_BUILD: ${{ steps.info.outputs.ver-code }}
           INU_BUILD_TYPE: ${{ (inputs.prerelease == true || inputs.prerelease == 'true' || contains(github.ref_name, 'beta')) && 'beta' || 'release' }}
           ABI_FILTERS: ${{ matrix.abi }}
-          MONOGRAM_VERSION: ${{ inputs.version || github.ref_name }}
+          ANAGRAM_VERSION: ${{ inputs.version || github.ref_name }}
           CCACHE_COMPILERCHECK: content
           CCACHE_SLOPPINESS: time_macros,file_macro,include_file_mtime,include_file_ctime,locale,system_headers
           CCACHE_BASEDIR: ${{ github.workspace }}/worktree
@@ -477,13 +477,13 @@ jobs:
               cat "changelogs/$tag.md"
             else
               jq -r --arg tag "$tag" '(.en.new + .en.fixed + .en.removed) as $n | (if ($n | length) > 0 then $n else .commits end)
-                | (if length > 0 then . else ["MonoGram \($tag)"] end)[] | "- \(.)"' out/release-notes.json
+                | (if length > 0 then . else ["Anagram \($tag)"] end)[] | "- \(.)"' out/release-notes.json
             fi
             echo
             jq -r '"<!-- versionCode: \(.verCode) -->"' out/build-info.json
           } > release_body.md
 
-          title=$(jq -r 'if (.base // "") != "" and (.label // "") != "" then "MonoGram \(.base) · \(.label)" else empty end' out/build-info.json)
+          title=$(jq -r 'if (.base // "") != "" and (.label // "") != "" then "Anagram \(.base) · \(.label)" else empty end' out/build-info.json)
           title="${title:-$tag}"
 
           # out/*.apk is arm64 alone, or arm64 + arm7 when build_arm7 was on.

@@ -42,7 +42,7 @@ class AdditionalSettingsActivity : SettingsPageActivity(), NotificationCenter.No
                 BUTTON_GITHUB,
                 R.drawable.entiny_github,
                 LocaleController.getString(R.string.InuAboutGitHub),
-                "ahmedyoussof/monogram"
+                "ahmedyoussof/anagram"
             )
         )
         items.add(UItem.asShadow(null))
@@ -152,7 +152,7 @@ class AdditionalSettingsActivity : SettingsPageActivity(), NotificationCenter.No
             BUTTON_CHECK_UPDATES -> checkUpdates()
             BUTTON_DONATE -> SupporterSheet.show(this)
 
-            BUTTON_GITHUB -> Browser.openUrl(context ?: return, "https://github.com/ahmedyoussof/monogram")
+            BUTTON_GITHUB -> Browser.openUrl(context ?: return, "https://github.com/ahmedyoussof/anagram")
 
         }
     }

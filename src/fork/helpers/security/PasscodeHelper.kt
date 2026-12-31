@@ -198,7 +198,7 @@ object PasscodeHelper {
 
             else -> return false
         }
-        if (!host.equals("monogramSettings", ignoreCase = true) && !host.equals("inusettings", ignoreCase = true)) return false
+        if (!host.equals("anagramSettings", ignoreCase = true) && !host.equals("inusettings", ignoreCase = true)) return false
         if (key.isNullOrEmpty() || key != getSettingsKey()) return false
         activity.actionBarLayout.presentFragment(PasscodeSettingsActivity())
         return true

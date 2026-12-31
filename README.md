@@ -1,16 +1,16 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="MonoGram" />
+  <img src="assets/banner.svg" width="100%" alt="Anagram" />
 </p>
 
-# MonoGram
+# Anagram
 
 a personal Telegram client with power-user features: ghost mode, kept deleted messages, protected-content saving, translation and plugins.
 
-[download](https://github.com/ahmedyoussof/monogram/releases)
+[download](https://github.com/ahmedyoussof/anagram/releases)
 
 ## highlights
 
-everything MonoGram adds lives in **settings → monogram**, grouped into pages. the full list is in [FEATURES.md](FEATURES.md).
+everything Anagram adds lives in **settings → anagram**, grouped into pages. the full list is in [FEATURES.md](FEATURES.md).
 
 - [ghost mode](FEATURES.md#privacy--protection): hide read receipts, story views, online status and typing.
 - [kept deleted messages](FEATURES.md#privacy--protection): keep deleted messages and browse the edit history.
@@ -26,7 +26,7 @@ everything MonoGram adds lives in **settings → monogram**, grouped into pages.
 
 ## credits
 
-MonoGram builds on [inugram](https://github.com/teidesu/inugram) by [@teidesu](https://github.com/teidesu) and the official [telegram for android](https://github.com/TelegramMessenger/Telegram-Android) client. thanks to the forks credited next to each feature in [FEATURES.md](FEATURES.md).
+Anagram builds on [inugram](https://github.com/teidesu/inugram) by [@teidesu](https://github.com/teidesu) and the official [telegram for android](https://github.com/TelegramMessenger/Telegram-Android) client. thanks to the forks credited next to each feature in [FEATURES.md](FEATURES.md).
 
 ## license
 

@@ -8,7 +8,7 @@ import desu.inugram.ui.settings.schemas.PrivacySchemas
 import desu.inugram.ui.settings.schemas.SystemNetworkSchemas
 
 object Schemas {
-    // entiny: pre-schema deeplink slugs (tg://monogramSettings/<slug>) that must keep resolving
+    // entiny: pre-schema deeplink slugs (tg://anagramSettings/<slug>) that must keep resolving
     val LEGACY_ENTRY_SLUGS: Map<String, List<String>> = mapOf(
         "always-show-downloads" to listOf("hide-downloads-button"),
         "allow-screenshots" to listOf("disable-flag-secure"),

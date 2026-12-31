@@ -154,7 +154,7 @@
     <string name="InuAppIconDescBlush">صورتی ملایم که به زرد می‌رسد</string>
     <string name="InuAppIconDescConstellation">ستاره‌هایی که با سیگنال به هم وصل شده‌اند</string>
     <string name="InuAppIconDescCrimson">ماه خونین بر فراز غروب شکوفه‌های ساکورا</string>
-    <string name="InuAppIconDescDefault">بشقاب کلاسیک MonoGram</string>
+    <string name="InuAppIconDescDefault">بشقاب کلاسیک Anagram</string>
     <string name="InuAppIconDescDish">فقط بشقاب، بدون چیز دیگر</string>
     <string name="InuAppIconDescGold">روکش طلای خالص</string>
     <string name="InuAppIconDescGoogle26">آبی براق روی سفید ملایم</string>
@@ -177,7 +177,7 @@
     <string name="InuAppIconInuTribute">ادای احترام به Inu</string>
     <string name="InuAppIconInverse">معکوس</string>
     <string name="InuAppIconJungle">جنگل</string>
-    <string name="InuAppIconLicenseConcept">نماد مفهومی از **MonoGram**</string>
+    <string name="InuAppIconLicenseConcept">نماد مفهومی از **Anagram**</string>
     <string name="InuAppIconLicenseInugram">نماد موقت؛ برای ساخت نمادی بهتر آزادانه مشارکت کنید</string>
     <string name="InuAppIconLicenseTelegram">نماد از **تلگرام**. همهٔ حقوق محفوظ است.</string>
     <string name="InuAppIconLunar">ماه</string>
@@ -185,7 +185,7 @@
     <string name="InuAppIconMono">تک‌رنگ</string>
     <string name="InuAppIconNothing">Nothing</string>
     <string name="InuAppIconNoxSky">Nox Sky</string>
-    <string name="InuAppIconOldEntinygram">MonoGram قدیمی</string>
+    <string name="InuAppIconOldEntinygram">Anagram قدیمی</string>
     <string name="InuAppIconOrbit">مدار</string>
     <string name="InuAppIconOsu">osu!</string>
     <string name="InuAppIconRadar">رادار</string>
@@ -315,7 +315,7 @@
     <string name="InuBackupImportSheetTitle">این تنظیمات اعمال شوند؟</string>
     <string name="InuBackupImportSuccess">%1$d تنظیم وارد شد</string>
     <string name="InuBackupReset">بازنشانی تنظیمات</string>
-    <string name="InuBackupResetConfirm">همه تنظیمات MonoGram (از جمله مترجم) به پیش‌فرض برمی‌گردد. چت‌ها، حساب‌ها، کلیدهای API، ارائه‌دهندگان هوش مصنوعی، UnifiedPush، رمزها، پروکسی‌ها و همگام‌سازی ابری می‌مانند.\n\nقابل بازگشت نیست.</string>
+    <string name="InuBackupResetConfirm">همه تنظیمات Anagram (از جمله مترجم) به پیش‌فرض برمی‌گردد. چت‌ها، حساب‌ها، کلیدهای API، ارائه‌دهندگان هوش مصنوعی، UnifiedPush، رمزها، پروکسی‌ها و همگام‌سازی ابری می‌مانند.\n\nقابل بازگشت نیست.</string>
     <string name="InuBackupResetFailed">بازنشانی تنظیمات ناموفق بود</string>
     <string name="InuBackupResetNoChanges">تنظیمات از قبل روی پیش‌فرض هستند</string>
     <string name="InuBackupResetSuccess">%1$d تنظیم بازنشانی شد</string>
@@ -451,7 +451,7 @@
     <string name="InuChatKeepPositionOnReply">ماندن در همان جا پس از پاسخ</string>
     <string name="InuChatKeepPositionOnReplyInfo">تا وقتی پیام‌های خوانده‌نشده پایین‌تر هستند، ارسال پاسخ به انتهای گفتگو نمی‌پرد</string>
     <string name="InuAppNameTelegram">نام برنامه Telegram باشد</string>
-    <string name="InuAppNameTelegramInfo">در لانچر و برنامه نام Telegram نمایش داده می‌شود و آیکون تغییر نمی‌کند. سربرگ اعلان سیستم همچنان MonoGram است</string>
+    <string name="InuAppNameTelegramInfo">در لانچر و برنامه نام Telegram نمایش داده می‌شود و آیکون تغییر نمی‌کند. سربرگ اعلان سیستم همچنان Anagram است</string>
     <string name="InuMarkdownLinks">پیوندهای به شکل [متن](نشانی)</string>
     <string name="InuMarkdownLinksInfo">پیامی که به شکل [متن](https://…) نوشته شود به صورت پیوند ارسال می‌شود</string>
     <string name="InuChatBackgroundSection">پس‌زمینه گفتگو</string>
@@ -545,7 +545,7 @@
     <string name="InuCloudSync">همگام‌سازی تنظیمات</string>
     <string name="InuCloudSyncAccountInactive">حساب دیگر وارد نیست. برای ادامه همگام‌سازی حساب دیگری انتخاب کنید.</string>
     <string name="InuCloudSyncAuto">بارگذاری خودکار</string>
-    <string name="InuCloudSyncDesc">پشتیبان‌گیری تنظیمات MonoGram در ابر تلگرام از طریق [CloudStorage API](https://core.telegram.org/bots/webapps#cloudstorage) — داده‌ها از سرورهای خارجی عبور نمی‌کنند.</string>
+    <string name="InuCloudSyncDesc">پشتیبان‌گیری تنظیمات Anagram در ابر تلگرام از طریق [CloudStorage API](https://core.telegram.org/bots/webapps#cloudstorage) — داده‌ها از سرورهای خارجی عبور نمی‌کنند.</string>
     <string name="InuCloudSyncedAt">آخرین پشتیبان %1$s</string>
     <string name="InuCloudSyncFailed">همگام‌سازی ناموفق بود</string>
     <string name="InuCloudSyncing">در حال همگام‌سازی…</string>
@@ -603,13 +603,13 @@
     <string name="InuCrashDescOom">متأسفیم. برای بررسی کمبود حافظه، گزارش خرابی چندان مفید نیست. در این مورد، ثبت محتوای حافظهٔ برنامه کمک بیشتری می‌کند.</string>
     <string name="InuCrashDiscard">رد کردن</string>
     <string name="InuCrashNotifText">برای راه‌اندازی مجدد ضربه بزنید</string>
-    <string name="InuCrashNotifTitle">MonoGram از کار افتاد</string>
-    <string name="InuCrashOomEnableLogs">حالت اشکال‌زدایی را در تنظیمات MonoGram > درباره فعال کنید تا در هر تمام شدن حافظه در آینده تخلیه حافظه ساخته شود.</string>
+    <string name="InuCrashNotifTitle">Anagram از کار افتاد</string>
+    <string name="InuCrashOomEnableLogs">حالت اشکال‌زدایی را در تنظیمات Anagram > درباره فعال کنید تا در هر تمام شدن حافظه در آینده تخلیه حافظه ساخته شود.</string>
     <string name="InuCrashPluginHooks">هوک‌های افزونه‌ها در اطراف خرابی اجرا شدند، یکی از این افزونه‌ها ممکن است علت باشد:</string>
     <string name="InuCrashShare">اشتراک‌گذاری گزارش خرابی</string>
     <string name="InuCrashShareHeapDump">ذخیره تخلیه حافظه</string>
-    <string name="InuCrashTitle">MonoGram دفعه قبل از کار افتاد</string>
-    <string name="InuCrashTitleOom">حافظه MonoGram تمام شد</string>
+    <string name="InuCrashTitle">Anagram دفعه قبل از کار افتاد</string>
+    <string name="InuCrashTitleOom">حافظه Anagram تمام شد</string>
     <string name="InuCreateAsSupergroup">ساخت به‌عنوان ابرگروه</string>
     <string name="InuCreatedDate">ایجاد: %s</string>
     <string name="InuCustomizeMessages">پیام‌ها</string>
@@ -657,8 +657,8 @@
     <string name="InuDeleteSelectedProfilePhotosConfirm">%1$d عکس نمایه انتخاب‌شده حذف شوند؟</string>
     <string name="InuDeselectAll">لغو انتخاب همه</string>
     <string name="InuDesignStyle">سبک طراحی</string>
-    <string name="InuDevBadge">تیم MonoGram</string>
-    <string name="InuDevBadgeInfo">این حساب برای تیم MonoGram شناخته‌شده است.</string>
+    <string name="InuDevBadge">تیم Anagram</string>
+    <string name="InuDevBadgeInfo">این حساب برای تیم Anagram شناخته‌شده است.</string>
     <string name="InuDeviceSection">دستگاه</string>
     <string name="InuDeviceSpoof">جعل دستگاه</string>
     <string name="InuDeviceSpoofApp">نسخه برنامه</string>
@@ -797,8 +797,8 @@
     <string name="InuDonateRowInfo">روش‌های حمایت و نشان من</string>
     <string name="InuSupporterNumber">شماره</string>
     <string name="InuSupporterSince">همراه ما از</string>
-    <string name="InuSupporterCardNote">از حمایت شما سپاسگزاریم! MonoGram برای همه رایگان است و این نشان قدردانی است، نه امکانات پولی.</string>
-    <string name="InuSupporterInfo">استفاده از MonoGram برای همه رایگان است. حمایت اختیاری است و امکانات بیشتری فعال نمی‌کند.</string>
+    <string name="InuSupporterCardNote">از حمایت شما سپاسگزاریم! Anagram برای همه رایگان است و این نشان قدردانی است، نه امکانات پولی.</string>
+    <string name="InuSupporterInfo">استفاده از Anagram برای همه رایگان است. حمایت اختیاری است و امکانات بیشتری فعال نمی‌کند.</string>
     <string name="InuSupporterThanks">هر حمایتی یک نشان کنار نام باز می‌کند. با رسیدن به 1 دلار امکان شخصی‌سازی ۵۰ ساله فعال می‌شود.</string>
     <string name="InuSupporterMine">نشان من</string>
     <string name="InuDonateSectionCards">کارت‌ها</string>
@@ -806,7 +806,7 @@
     <string name="InuDonateSectionCrypto">رمزارز</string>
     <string name="InuDonateSectionOther">سایر</string>
     <string name="InuDonateSheetInfo">برای کپی یا باز کردن ضربه بزنید. کاملاً اختیاری.</string>
-    <string name="InuDonateSheetTitle">حمایت از MonoGram</string>
+    <string name="InuDonateSheetTitle">حمایت از Anagram</string>
     <string name="InuDonateThanks">ممنون که اینجایید ❤️</string>
     <string name="InuDonateWebsite">همه روش‌ها در وب‌سایت</string>
     <string name="InuDontAutoplayWidgets">پخش خودکار ابزارک‌ها غیرفعال شود</string>
@@ -1077,10 +1077,10 @@
     <string name="InuHideCollectibleStatus">پنهان کردن وضعیت کلکسیونی</string>
     <string name="InuHideCustomTheme">پنهان کردن تم سفارشی</string>
     <string name="InuHideCustomWallpaper">پنهان کردن تصویر زمینه سفارشی</string>
-    <string name="InuHideDevBadges">غیرفعال کردن نشان‌های MonoGram</string>
+    <string name="InuHideDevBadges">غیرفعال کردن نشان‌های Anagram</string>
     <string name="InuHideDevBadgesInfo">معنایی ندارند و هیچ برتری‌ای نمی‌دهند — فقط یک تشکر از طرف توسعه‌دهنده</string>
     <string name="InuSettingsWebLinks">کپی آسان پیوندها</string>
-    <string name="InuSettingsWebLinksInfo">پیوند تنظیمات به شکل \u2066https://t.me/monogramSettings/…\u2069 کپی شود</string>
+    <string name="InuSettingsWebLinksInfo">پیوند تنظیمات به شکل \u2066https://t.me/anagramSettings/…\u2069 کپی شود</string>
     <string name="InuHideDialogPreview">پنهان‌کردن پیش‌نمایش آخرین پیام</string>
     <string name="InuHideDialogPreviewInfo">نمایش آخرین پیام در فهرست گفتگو زیر اسپویلر</string>
     <string name="InuHideDividers">غیرفعال کردن جداکننده‌ها</string>
@@ -1096,7 +1096,7 @@
     <string name="InuHideGiveaways">پنهان کردن قرعه‌کشی‌ها</string>
     <string name="InuHideGroupStickerPack">پنهان کردن راهنمای بسته ایموجی گروه</string>
     <string name="InuHideHashtagSuggestions">پنهان کردن پیشنهاد هشتگ</string>
-    <string name="InuHideInugramSettings">پنهان کردن تنظیمات MonoGram</string>
+    <string name="InuHideInugramSettings">پنهان کردن تنظیمات Anagram</string>
     <string name="InuHideIvSummary">خلاصهٔ نمایش فوری</string>
     <string name="InuHideJoinBar">پنهان کردن نوار عضویت در کانال‌ها</string>
     <string name="InuHideJoinBarInfo">عضویت همچنان از پروفایل کانال ممکن است</string>
@@ -1105,7 +1105,7 @@
     <string name="InuHideMessageSummary">دکمه خلاصه پیام</string>
     <string name="InuHideMyPhoneNumber">شماره من</string>
     <string name="InuHideSystemAccount">پنهان کردن حساب در سیستم</string>
-    <string name="InuHideSystemAccountInfo">MonoGram را از فهرست حساب‌های سیستم حذف می‌کند. تا زمانی که روشن است، مخاطبین با دفترچه تلفن همگام‌سازی نمی‌شوند.</string>
+    <string name="InuHideSystemAccountInfo">Anagram را از فهرست حساب‌های سیستم حذف می‌کند. تا زمانی که روشن است، مخاطبین با دفترچه تلفن همگام‌سازی نمی‌شوند.</string>
     <string name="InuHidePaidReactionUpsell">پنهان کردن تبلیغ واکنش پولی</string>
     <string name="InuHidePinnedForever">همیشه در این گفتگو</string>
     <string name="InuHidePinnedTitle">پنهان کردن پیام‌های سنجاق‌شده</string>
@@ -1330,10 +1330,10 @@
     <string name="InuMarketEmpty">هنوز چیزی اینجا نیست</string>
     <string name="InuMarketEmptySearch">افزونه‌ای پیدا نشد</string>
     <string name="InuMarketFailed">بارگیری فهرست ممکن نشد</string>
-    <string name="InuMarketFeaturedTitle">از MonoGram</string>
+    <string name="InuMarketFeaturedTitle">از Anagram</string>
     <string name="InuMarketFilters">فیلترها</string>
     <string name="InuMarketGroupCommunity">انجمن</string>
-    <string name="InuMarketGroupOfficial">MonoGram</string>
+    <string name="InuMarketGroupOfficial">Anagram</string>
     <string name="InuMarketExteraNeeded">برای نصب این افزونه، موتور exteraGram را در بخش افزونه‌ها دانلود و روشن کنید.</string>
     <string name="InuMarketInstalled">نصب‌شده</string>
     <string name="InuMarketLoading">در حال بارگیری فهرست…</string>
@@ -1347,7 +1347,7 @@
     <string name="InuMarketShow">نمایش</string>
     <string name="InuMarketSortDefault">پیش‌فرض</string>
     <string name="InuMarketSortInstalled">نصب‌شده‌ها در ابتدا</string>
-    <string name="InuMarketSourceOfficial">MonoGram</string>
+    <string name="InuMarketSourceOfficial">Anagram</string>
     <string name="InuMarketTagAi">زبان و هوش مصنوعی</string>
     <string name="InuMarketTagAiAbout">ترجمه و دستیارهای مدل زبانی</string>
     <string name="InuMarketTagCalls">تماس‌ها</string>
@@ -1618,7 +1618,7 @@
     <string name="InuNoProfilePhotos">عکس نمایه‌ای پیدا نشد</string>
     <string name="InuNothingToTranslate">پیام قابل‌ترجمه‌ای انتخاب نشده است.</string>
     <string name="InuNotificationIcon">نماد اعلان</string>
-    <string name="InuNotificationIconEntinygram">MonoGram</string>
+    <string name="InuNotificationIconEntinygram">Anagram</string>
     <string name="InuNotificationIconOldEntinygram">قدیمی</string>
     <string name="InuNotificationIconTelegram">Telegram</string>
     <string name="InuNotifyBellInMenu">انتقال زنگ به منوی گفتگو</string>
@@ -1638,7 +1638,7 @@
     <string name="InuParanoiaCount">%1$d گفتگو</string>
     <string name="InuParanoiaDisableNotifications">غیرفعال کردن اعلان‌ها</string>
     <string name="InuParanoiaDisguise">نمایش برنامه با نام و نماد تلگرام</string>
-    <string name="InuParanoiaDisguiseInfo">فقط نماد و نام برنامه در لانچر تغییر می‌کند؛ اعلان‌ها همچنان «MonoGram» می‌گویند.</string>
+    <string name="InuParanoiaDisguiseInfo">فقط نماد و نام برنامه در لانچر تغییر می‌کند؛ اعلان‌ها همچنان «Anagram» می‌گویند.</string>
     <string name="InuParanoiaEnable">ورود به حالت پارانویا</string>
     <string name="InuParanoiaEnableConfirm">حالت پارانویا فعال و ری‌استارت شود؟ این گزینه ناپدید می‌شود — بازگشت فقط با تایپ کد خروج در جستجوی چت یا نصب مجدد ممکن است.</string>
     <string name="InuParanoiaExit">خروج از حالت پارانویا</string>
@@ -1686,7 +1686,7 @@
     <string name="InuPasscodeRemove">حذف رمز قفل</string>
     <string name="InuPasscodeRemoveConfirm">رمز قفل این حساب حذف شود؟</string>
     <string name="InuPasscodeSet">تنظیم رمز قفل</string>
-    <string name="InuPasscodeShowInSettings">نمایش در تنظیمات MonoGram</string>
+    <string name="InuPasscodeShowInSettings">نمایش در تنظیمات Anagram</string>
     <string name="InuPasscodeShowInSettingsInfo">وقتی خاموش است، این صفحه فقط از طریق پیوند زیر باز می‌شود — همین حالا آن را ذخیره کنید.</string>
     <string name="InuPasscodeStateHidden">پنهان</string>
     <string name="InuPasscodeStateNone">تنظیم نشده</string>
@@ -2018,7 +2018,7 @@
     <string name="InuPluginsEnableEngine">فعال‌سازی افزونه‌ها</string>
     <string name="InuPluginsEnableEngineInfo">اجرای افزونه‌های نصب‌شده هنگام راه‌اندازی</string>
     <string name="InuPluginsEngineDisabled">افزونه‌ها در حال حاضر غیرفعال‌اند\n\nبرای نصب این افزونه آن‌ها را در تنظیمات فعال کنید</string>
-    <string name="InuPluginsErrorApiVersion">به MonoGram جدیدتری نیاز دارد (API افزونه %1$d، این برنامه %2$d)</string>
+    <string name="InuPluginsErrorApiVersion">به Anagram جدیدتری نیاز دارد (API افزونه %1$d، این برنامه %2$d)</string>
     <string name="InuPluginsErrorBadAssets">فایل‌های همراه نامعتبر (%1$s)</string>
     <string name="InuPluginsErrorBadGrant">مجوزهای نامعتبر درخواست شده (%1$s)</string>
     <string name="InuPluginsErrorNoManifest">افزونهٔ معتبر نیست (سرصفحهٔ فراداده وجود ندارد)</string>
@@ -2386,8 +2386,8 @@
     <string name="InuSendWithoutViaConfirm">این نتیجه به‌صورت پیام معمولی (بدون «از طریق») ارسال شود؟</string>
     <string name="InuSendWithoutViaRestrictedConfirm">ربات‌های درون‌خطی در این گفتگو محدود شده‌اند. این نتیجه به‌صورت پیام معمولی ارسال شود؟</string>
     <string name="InuSetReminder">تنظیم یادآور</string>
-    <string name="InuSettingNotFound">این تنظیم در این نسخه از MonoGram موجود نیست</string>
-    <string name="InuSettings">تنظیمات MonoGram</string>
+    <string name="InuSettingNotFound">این تنظیم در این نسخه از Anagram موجود نیست</string>
+    <string name="InuSettings">تنظیمات Anagram</string>
     <string name="InuSettingsInfo">از میان خاک و باد، دنبال تو می‌آیم</string>
     <string name="InuSettingsShowAccounts">نمایش حساب‌ها در تنظیمات</string>
     <string name="InuShorterSwipeGestures">حرکت‌های کشیدن کوتاه‌تر</string>
@@ -2658,7 +2658,7 @@
     <string name="InuUserProfile">نمایه کاربر</string>
     <string name="InuUseSystemEmoji">استفاده از ایموجی سیستم</string>
     <string name="InuUseSystemEmojiInfo">ایموجی‌ها را به‌جای مجموعه تلگرام با فونت سیستم می‌کشد. برای اعمال در همه جا برنامه را دوباره راه‌اندازی کنید.</string>
-    <string name="InuVersion">MonoGram %1$s (%2$s)</string>
+    <string name="InuVersion">Anagram %1$s (%2$s)</string>
     <string name="InuVersionBetaSuffix">(آزمایشی)</string>
     <string name="InuViewOnceShowNormal">به‌جای پشت سر گذاشتن آشکارسازی یک‌باره، به‌صورت عکس معمولی نشان بده</string>
     <string name="InuVoiceMessages">پیام‌های صوتی</string>
@@ -2722,8 +2722,8 @@
     <string name="InuLocalReactions">واکنش‌های محلی</string>
     <string name="InuLocalReactionsInfo">تا ۳ واکنش بدون پریمیوم. واکنش‌های اضافه به‌صورت محلی ذخیره شده و برای دیگران دیده نمی‌شوند.</string>
     <string name="InuSlopOnlineDots">نقطه‌های رنگی آنلاین</string>
-    <string name="InuSlopMovedToPlugin">این قابلیت به‌صورت افزونهٔ رسمی MonoGram در دسترس است.</string>
-    <string name="InuSlopPluginless">برای نصب افزونهٔ رسمی MonoGram، به نسخهٔ دارای پشتیبانی از افزونه بروید.</string>
+    <string name="InuSlopMovedToPlugin">این قابلیت به‌صورت افزونهٔ رسمی Anagram در دسترس است.</string>
+    <string name="InuSlopPluginless">برای نصب افزونهٔ رسمی Anagram، به نسخهٔ دارای پشتیبانی از افزونه بروید.</string>
     <string name="InuSlopOpenPlugin">باز کردن افزونه</string>
     <string name="InuUpdateCheckNow">اکنون بررسی کن</string>
     <string name="InuUpdateLastChecked">آخرین بررسی: %1$s</string>
@@ -2854,11 +2854,11 @@
     <string name="InuExternalEngineMissing">هنوز موتوری نصب نشده است. برای اجرای افزونه‌ها یک یا هر دو موتور را انتخاب کنید.</string>
     <string name="InuExternalEngineDownload">دانلود و فعال‌سازی</string>
     <string name="InuExternalEngineDownloading">در حال دانلود… %1$d%%</string>
-    <string name="InuExternalEngineConfirm">نسخهٔ %1$s ‏(%2$s) دانلود و این موتور فعال شود؟ MonoGram پیش از اجرا امضای ناشر را بررسی می‌کند.</string>
+    <string name="InuExternalEngineConfirm">نسخهٔ %1$s ‏(%2$s) دانلود و این موتور فعال شود؟ Anagram پیش از اجرا امضای ناشر را بررسی می‌کند.</string>
     <string name="InuExternalEngineCurrent">نسخهٔ %1$s به‌روز است.</string>
-    <string name="InuExternalEngineUpdateConfirm">از %1$s به %2$s (%3$s) به‌روزرسانی شود؟ MonoGram پیش از نصب امضا را بررسی می‌کند.</string>
+    <string name="InuExternalEngineUpdateConfirm">از %1$s به %2$s (%3$s) به‌روزرسانی شود؟ Anagram پیش از نصب امضا را بررسی می‌کند.</string>
     <string name="InuExternalEngineUpdateFailed">موتور به‌روزرسانی نشد. نسخهٔ نصب‌شده تغییر نکرد.</string>
-    <string name="InuExternalEngineRestart">برای اعمال تغییرات MonoGram را دوباره اجرا کنید</string>
+    <string name="InuExternalEngineRestart">برای اعمال تغییرات Anagram را دوباره اجرا کنید</string>
     <string name="InuExternalEngineUnavailable">موتور سازگاری موجود نیست</string>
     <string name="InuExternalEngineUnsupported">موتورهای افزونه به دستگاه ARM ‏۶۴ بیتی با اندروید ۸ یا جدیدتر نیاز دارند.</string>
     <string name="InuPythonSettingsNotReady">موتور exteraGram آماده نیست. آن را فعال کنید یا برنامه را دوباره اجرا کنید.</string>
@@ -2908,7 +2908,7 @@
     <string name="InuFeedMode">حالت فید</string>
     <string name="InuFeedModeTelegramNews">اخبار تلگرام</string>
     <string name="InuFeedModeCustom">فید سفارشی کانال‌ها</string>
-    <string name="InuFeedModeInfo">بین اخبار رسمی تلگرام و فید کانال MonoGram با پوشه‌ها و فیلترها انتخاب کنید.</string>
+    <string name="InuFeedModeInfo">بین اخبار رسمی تلگرام و فید کانال Anagram با پوشه‌ها و فیلترها انتخاب کنید.</string>
     <string name="InuWarnLinkMismatch">هشدار لینک‌های فریبنده</string>
     <string name="InuLinkMismatch">مقصد واقعی لینک را بررسی کنید</string>
     <string name="InuConfirmBotCommands">تأیید پیش از ارسال دستورهای ربات</string>

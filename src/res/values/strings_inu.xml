@@ -155,7 +155,7 @@
     <string name="InuAppIconDescBlush">Soft pink fading to yellow</string>
     <string name="InuAppIconDescConstellation">Stars linked by signal</string>
     <string name="InuAppIconDescCrimson">A blood moon over a sakura dusk</string>
-    <string name="InuAppIconDescDefault">The classic MonoGram dish</string>
+    <string name="InuAppIconDescDefault">The classic Anagram dish</string>
     <string name="InuAppIconDescDish">Just the dish, nothing else</string>
     <string name="InuAppIconDescGold">Solid gold plating</string>
     <string name="InuAppIconDescGoogle26">Glossy blue on soft white</string>
@@ -178,7 +178,7 @@
     <string name="InuAppIconInuTribute">Inu tribute</string>
     <string name="InuAppIconInverse">Inverse</string>
     <string name="InuAppIconJungle">Jungle</string>
-    <string name="InuAppIconLicenseConcept">Concept icon by **MonoGram**</string>
+    <string name="InuAppIconLicenseConcept">Concept icon by **Anagram**</string>
     <string name="InuAppIconLicenseInugram">Placeholder icon, feel free to contribute a better one</string>
     <string name="InuAppIconLicenseTelegram">Icon by **Telegram**. All rights reserved.</string>
     <string name="InuAppIconLunar">Lunar</string>
@@ -186,7 +186,7 @@
     <string name="InuAppIconMono">Mono</string>
     <string name="InuAppIconNothing">Nothing</string>
     <string name="InuAppIconNoxSky">Nox Sky</string>
-    <string name="InuAppIconOldEntinygram">Old MonoGram</string>
+    <string name="InuAppIconOldEntinygram">Old Anagram</string>
     <string name="InuAppIconOrbit">Orbit</string>
     <string name="InuAppIconOsu">osu!</string>
     <string name="InuAppIconRadar">Radar</string>
@@ -310,7 +310,7 @@
     <string name="InuBackupImportSheetTitle">Are you sure you want to apply these settings?</string>
     <string name="InuBackupImportSuccess">Imported %1$d settings</string>
     <string name="InuBackupReset">Reset settings</string>
-    <string name="InuBackupResetConfirm">Resets all MonoGram settings (including translator) to defaults. Chats, accounts, API keys, AI providers, UnifiedPush, passcodes, proxies and cloud sync stay.\n\nThis cannot be undone.</string>
+    <string name="InuBackupResetConfirm">Resets all Anagram settings (including translator) to defaults. Chats, accounts, API keys, AI providers, UnifiedPush, passcodes, proxies and cloud sync stay.\n\nThis cannot be undone.</string>
     <string name="InuBackupResetFailed">Failed to reset settings</string>
     <string name="InuBackupResetNoChanges">Settings are already at their defaults</string>
     <string name="InuBackupResetSuccess">Reset %1$d settings</string>
@@ -447,7 +447,7 @@
     <string name="InuChatKeepPositionOnReply">Stay in place after replying</string>
     <string name="InuChatKeepPositionOnReplyInfo">While unread messages remain below, sending a reply does not jump to the bottom of the chat</string>
     <string name="InuAppNameTelegram">Call the app Telegram</string>
-    <string name="InuAppNameTelegramInfo">The launcher and the app show the name Telegram and your icon stays. The system notification header still says MonoGram</string>
+    <string name="InuAppNameTelegramInfo">The launcher and the app show the name Telegram and your icon stays. The system notification header still says Anagram</string>
     <string name="InuMarkdownLinks">Links like [text](address)</string>
     <string name="InuMarkdownLinksInfo">A message typed as [text](https://…) is sent as a link</string>
     <string name="InuChatBackgroundSection">Chat background</string>
@@ -494,7 +494,7 @@
     <string name="InuMessageTimeSize">Time and counters size</string>
     <string name="InuMessageTimeSizeInfo">Size of the time, views and forwards in message bubbles. Applies when a chat is opened again.</string>
     <string name="InuChatList">Chat list</string>
-    <string name="InuChatMenuEntinyGram" translatable="false">MonoGram</string>
+    <string name="InuChatMenuEntinyGram" translatable="false">Anagram</string>
     <string name="InuChatMenuItems">Items</string>
     <string name="InuChatMenuOrder">Chat menu</string>
     <string name="InuChatMenuOrderInfo">Reorder or hide chat three-dots menu items. Drag to move, toggle to hide.</string>
@@ -542,7 +542,7 @@
     <string name="InuCloudSync">Sync settings</string>
     <string name="InuCloudSyncAccountInactive">Account no longer signed in. Pick another to resume sync.</string>
     <string name="InuCloudSyncAuto">Auto-upload</string>
-    <string name="InuCloudSyncDesc">Backs up your MonoGram settings to Telegram cloud via [CloudStorage API](https://core.telegram.org/bots/webapps#cloudstorage) — your data never touches our servers.</string>
+    <string name="InuCloudSyncDesc">Backs up your Anagram settings to Telegram cloud via [CloudStorage API](https://core.telegram.org/bots/webapps#cloudstorage) — your data never touches our servers.</string>
     <string name="InuCloudSyncedAt">last backup %1$s</string>
     <string name="InuCloudSyncFailed">Sync failed</string>
     <string name="InuCloudSyncing">Syncing…</string>
@@ -600,13 +600,13 @@
     <string name="InuCrashDescOom">Sorry about that. Crash logs aren\'t very useful for out-of-memory issues — a heap dump is what helps.</string>
     <string name="InuCrashDiscard">Discard</string>
     <string name="InuCrashNotifText">Tap to restart</string>
-    <string name="InuCrashNotifTitle">MonoGram crashed</string>
-    <string name="InuCrashOomEnableLogs">Enable debug mode in MonoGram Settings > About to create a heap dump on every future OOM.</string>
+    <string name="InuCrashNotifTitle">Anagram crashed</string>
+    <string name="InuCrashOomEnableLogs">Enable debug mode in Anagram Settings > About to create a heap dump on every future OOM.</string>
     <string name="InuCrashPluginHooks">Plugin hooks ran around the crash, one of these plugins may be the cause:</string>
     <string name="InuCrashShare">Share crash log</string>
     <string name="InuCrashShareHeapDump">Save heap dump</string>
-    <string name="InuCrashTitle">MonoGram crashed last time</string>
-    <string name="InuCrashTitleOom">MonoGram ran out of memory</string>
+    <string name="InuCrashTitle">Anagram crashed last time</string>
+    <string name="InuCrashTitleOom">Anagram ran out of memory</string>
     <string name="InuCreateAsSupergroup">Create as supergroup</string>
     <string name="InuCreatedDate">Created: %s</string>
     <string name="InuCustomizeMessages">Hide in messages</string>
@@ -655,8 +655,8 @@
     <string name="InuDeleteSelectedProfilePhotosConfirm">Are you sure you want to delete %1$d selected profile photos?</string>
     <string name="InuDeselectAll">Deselect all</string>
     <string name="InuDesignStyle">Design style</string>
-    <string name="InuDevBadge">MonoGram team</string>
-    <string name="InuDevBadgeInfo">This account is recognized by the MonoGram team.</string>
+    <string name="InuDevBadge">Anagram team</string>
+    <string name="InuDevBadgeInfo">This account is recognized by the Anagram team.</string>
     <string name="InuDeviceSection">Device</string>
     <string name="InuDeviceSpoof">Device spoof</string>
     <string name="InuDeviceSpoofApp">App version</string>
@@ -796,8 +796,8 @@
     <string name="InuDonateRowInfo">Ways to donate and your badge</string>
     <string name="InuSupporterNumber">number</string>
     <string name="InuSupporterSince">with us since</string>
-    <string name="InuSupporterCardNote">Thanks for the support! MonoGram is free for everyone, and the badge is a thank-you, not paid features.</string>
-    <string name="InuSupporterInfo">MonoGram is free for everyone. Support is voluntary and unlocks no extra features.</string>
+    <string name="InuSupporterCardNote">Thanks for the support! Anagram is free for everyone, and the badge is a thank-you, not paid features.</string>
+    <string name="InuSupporterInfo">Anagram is free for everyone. Support is voluntary and unlocks no extra features.</string>
     <string name="InuSupporterThanks">Any donation unlocks a name badge. Reaching 1 USD total lets you customize it for 50 years.</string>
     <string name="InuSupporterMine">My badge</string>
     <string name="InuDonateSectionCards">Cards</string>
@@ -805,7 +805,7 @@
     <string name="InuDonateSectionCrypto">Crypto</string>
     <string name="InuDonateSectionOther">Other</string>
     <string name="InuDonateSheetInfo">Tap to copy or open. Completely optional.</string>
-    <string name="InuDonateSheetTitle">Support MonoGram</string>
+    <string name="InuDonateSheetTitle">Support Anagram</string>
     <string name="InuDonateThanks">Thank you for being here ❤️</string>
     <string name="InuDonateWebsite">All methods on the website</string>
     <string name="InuDontAutoplayWidgets">Don\'t autoplay widgets</string>
@@ -1080,10 +1080,10 @@
     <string name="InuHideCollectibleStatus">Collectible status</string>
     <string name="InuHideCustomTheme">Hide custom theme</string>
     <string name="InuHideCustomWallpaper">Hide custom wallpaper</string>
-    <string name="InuHideDevBadges">Disable MonoGram badges</string>
+    <string name="InuHideDevBadges">Disable Anagram badges</string>
     <string name="InuHideDevBadgesInfo">They don\'t mean anything, don\'t give any advantage — just a thank-you from the developer</string>
     <string name="InuSettingsWebLinks">Convenient link copying</string>
-    <string name="InuSettingsWebLinksInfo">Copy links to settings as https://t.me/monogramSettings/…</string>
+    <string name="InuSettingsWebLinksInfo">Copy links to settings as https://t.me/anagramSettings/…</string>
     <string name="InuHideDialogPreview">Hide last message preview</string>
     <string name="InuHideDialogPreviewInfo">Show the last message in the chat list under a spoiler</string>
     <string name="InuHideDividers">Disable dividers</string>
@@ -1099,7 +1099,7 @@
     <string name="InuHideGiveaways">Giveaways</string>
     <string name="InuHideGroupStickerPack">Hide group emoji pack hint</string>
     <string name="InuHideHashtagSuggestions">Hide hashtag suggestions</string>
-    <string name="InuHideInugramSettings">Hide MonoGram settings</string>
+    <string name="InuHideInugramSettings">Hide Anagram settings</string>
     <string name="InuHideIvSummary">Instant View summary</string>
     <string name="InuHideJoinBar">Join bar in channels</string>
     <string name="InuHideJoinBarInfo">You can still join from the channel profile</string>
@@ -1108,7 +1108,7 @@
     <string name="InuHideMessageSummary">Message summary button</string>
     <string name="InuHideMyPhoneNumber">My number</string>
     <string name="InuHideSystemAccount">Hide account in system</string>
-    <string name="InuHideSystemAccountInfo">Removes MonoGram from the system Accounts list. Contacts are not synced to the phone book while this is on.</string>
+    <string name="InuHideSystemAccountInfo">Removes Anagram from the system Accounts list. Contacts are not synced to the phone book while this is on.</string>
     <string name="InuHidePaidReactionUpsell">Paid reaction upsell</string>
     <string name="InuHidePinnedForever">Always in this chat</string>
     <string name="InuHidePinnedTitle">Hide pinned messages</string>
@@ -1333,10 +1333,10 @@
     <string name="InuMarketEmpty">Nothing here yet</string>
     <string name="InuMarketEmptySearch">No plugin matches</string>
     <string name="InuMarketFailed">Could not load the catalog</string>
-    <string name="InuMarketFeaturedTitle">From MonoGram</string>
+    <string name="InuMarketFeaturedTitle">From Anagram</string>
     <string name="InuMarketFilters">Filters</string>
     <string name="InuMarketGroupCommunity">Community</string>
-    <string name="InuMarketGroupOfficial">MonoGram</string>
+    <string name="InuMarketGroupOfficial">Anagram</string>
     <string name="InuMarketExteraNeeded">Download and turn on the exteraGram engine in Plugins to install this plugin.</string>
     <string name="InuMarketInstalled">Installed</string>
     <string name="InuMarketLoading">Loading the catalog…</string>
@@ -1350,7 +1350,7 @@
     <string name="InuMarketShow">Show</string>
     <string name="InuMarketSortDefault">Default</string>
     <string name="InuMarketSortInstalled">Installed first</string>
-    <string name="InuMarketSourceOfficial">MonoGram</string>
+    <string name="InuMarketSourceOfficial">Anagram</string>
     <string name="InuMarketTagAi">Language &amp; AI</string>
     <string name="InuMarketTagAiAbout">translation and LLM assistants</string>
     <string name="InuMarketTagCalls">Calls</string>
@@ -1614,7 +1614,7 @@
     <string name="InuNoProfilePhotos">No profile photos found</string>
     <string name="InuNothingToTranslate">No translatable messages selected.</string>
     <string name="InuNotificationIcon">Notification icon</string>
-    <string name="InuNotificationIconEntinygram">MonoGram</string>
+    <string name="InuNotificationIconEntinygram">Anagram</string>
     <string name="InuNotificationIconOldEntinygram">Old</string>
     <string name="InuNotificationIconTelegram">Telegram</string>
     <string name="InuNotifyBellInMenu">Move the bell to the chat menu</string>
@@ -1634,7 +1634,7 @@
     <string name="InuParanoiaCount">%1$d chats</string>
     <string name="InuParanoiaDisableNotifications">Disable notifications</string>
     <string name="InuParanoiaDisguise">Disguise as Telegram</string>
-    <string name="InuParanoiaDisguiseInfo">Only the launcher icon and name change; notifications still say \"MonoGram\".</string>
+    <string name="InuParanoiaDisguiseInfo">Only the launcher icon and name change; notifications still say \"Anagram\".</string>
     <string name="InuParanoiaEnable">Enter paranoia mode</string>
     <string name="InuParanoiaEnableConfirm">Enable paranoia mode and restart? This item will vanish — return by typing the exit code in chat search or reinstalling.</string>
     <string name="InuParanoiaExit">Exit paranoia mode</string>
@@ -1682,7 +1682,7 @@
     <string name="InuPasscodeRemove">Remove passcode</string>
     <string name="InuPasscodeRemoveConfirm">Remove the passcode for this account?</string>
     <string name="InuPasscodeSet">Set passcode</string>
-    <string name="InuPasscodeShowInSettings">Show in MonoGram settings</string>
+    <string name="InuPasscodeShowInSettings">Show in Anagram settings</string>
     <string name="InuPasscodeShowInSettingsInfo">When off, this page opens only via the link below — save it now.</string>
     <string name="InuPasscodeStateHidden">Hidden</string>
     <string name="InuPasscodeStateNone">Not configured</string>
@@ -2020,7 +2020,7 @@
     <string name="InuPluginsEnableEngine">Enable plugins</string>
     <string name="InuPluginsEnableEngineInfo">Run installed plugins on startup</string>
     <string name="InuPluginsEngineDisabled">Plugins are currently disabled\n\nEnable them in settings to install this plugin</string>
-    <string name="InuPluginsErrorApiVersion">Needs a newer MonoGram (plugin API %1$d, this app has %2$d)</string>
+    <string name="InuPluginsErrorApiVersion">Needs a newer Anagram (plugin API %1$d, this app has %2$d)</string>
     <string name="InuPluginsErrorBadAssets">Invalid bundled assets (%1$s)</string>
     <string name="InuPluginsErrorBadGrant">Invalid permissions requested (%1$s)</string>
     <string name="InuPluginsErrorNoManifest">Not a valid plugin (missing metadata header)</string>
@@ -2382,8 +2382,8 @@
     <string name="InuSendWithoutViaConfirm">Send this result as a regular message (without \"via\")?</string>
     <string name="InuSendWithoutViaRestrictedConfirm">Inline bots are restricted in this chat. Send this result as a regular message instead?</string>
     <string name="InuSetReminder">Set reminder</string>
-    <string name="InuSettingNotFound">This setting is not available in this version of MonoGram</string>
-    <string name="InuSettings">MonoGram Settings</string>
+    <string name="InuSettingNotFound">This setting is not available in this version of Anagram</string>
+    <string name="InuSettings">Anagram Settings</string>
     <string name="InuSettingsInfo">through the land and wind I follow you</string>
     <string name="InuSettingsShowAccounts">Show accounts in settings</string>
     <string name="InuShorterSwipeGestures">Shorter swipe gestures</string>
@@ -2654,7 +2654,7 @@
     <string name="InuUserProfile">User profile</string>
     <string name="InuUseSystemEmoji">Use system emoji</string>
     <string name="InuUseSystemEmojiInfo">Draws emoji with the system font instead of the Telegram set. Restart the app to apply it everywhere.</string>
-    <string name="InuVersion">MonoGram %1$s (%2$s)</string>
+    <string name="InuVersion">Anagram %1$s (%2$s)</string>
     <string name="InuVersionBetaSuffix">(Beta)</string>
     <string name="InuViewOnceShowNormal">Show as a regular photo</string>
     <string name="InuVoiceMessages">Voice messages</string>
@@ -2718,8 +2718,8 @@
     <string name="InuLocalReactions">Local reactions</string>
     <string name="InuLocalReactionsInfo">Allows up to 3 reactions without Premium. Extra reactions are stored locally and visible only to you.</string>
     <string name="InuSlopOnlineDots">Colored online dots</string>
-    <string name="InuSlopMovedToPlugin">This feature is available as an official MonoGram plugin.</string>
-    <string name="InuSlopPluginless">Switch to the build with plugins to install the official MonoGram plugin.</string>
+    <string name="InuSlopMovedToPlugin">This feature is available as an official Anagram plugin.</string>
+    <string name="InuSlopPluginless">Switch to the build with plugins to install the official Anagram plugin.</string>
     <string name="InuSlopOpenPlugin">Open plugin</string>
     <string name="InuUpdateCheckNow">Check now</string>
     <string name="InuUpdateLastChecked">Last checked: %1$s</string>
@@ -2851,11 +2851,11 @@
     <string name="InuExternalEngineMissing">No plugin engine installed. Choose one or both to run your plugins.</string>
     <string name="InuExternalEngineDownload">Download and enable</string>
     <string name="InuExternalEngineDownloading">Downloading… %1$d%%</string>
-    <string name="InuExternalEngineConfirm">Download version %1$s (%2$s) and enable this engine? MonoGram will check the publisher’s signature before running it.</string>
+    <string name="InuExternalEngineConfirm">Download version %1$s (%2$s) and enable this engine? Anagram will check the publisher’s signature before running it.</string>
     <string name="InuExternalEngineCurrent">Version %1$s is up to date.</string>
-    <string name="InuExternalEngineUpdateConfirm">Update from %1$s to %2$s (%3$s)? MonoGram will verify the signature before installing the update.</string>
+    <string name="InuExternalEngineUpdateConfirm">Update from %1$s to %2$s (%3$s)? Anagram will verify the signature before installing the update.</string>
     <string name="InuExternalEngineUpdateFailed">Couldn’t update the engine. Your installed version is unchanged.</string>
-    <string name="InuExternalEngineRestart">Restart MonoGram to finish the change</string>
+    <string name="InuExternalEngineRestart">Restart Anagram to finish the change</string>
     <string name="InuExternalEngineUnavailable">No compatible engine is available</string>
     <string name="InuExternalEngineUnsupported">Plugin engines need a 64-bit ARM device running Android 8 or newer.</string>
     <string name="InuPythonSettingsNotReady">The exteraGram engine is not ready. Enable it or restart the app.</string>
@@ -2905,7 +2905,7 @@
     <string name="InuFeedMode">Feed style</string>
     <string name="InuFeedModeTelegramNews">Telegram News</string>
     <string name="InuFeedModeCustom">Custom channel feed</string>
-    <string name="InuFeedModeInfo">Switch between official Telegram News and MonoGram\'s channel feed with folders and filters.</string>
+    <string name="InuFeedModeInfo">Switch between official Telegram News and Anagram\'s channel feed with folders and filters.</string>
     <string name="InuWarnLinkMismatch">Warn about misleading links</string>
     <string name="InuLinkMismatch">Check the link destination</string>
     <string name="InuConfirmBotCommands">Confirm before sending bot commands</string>

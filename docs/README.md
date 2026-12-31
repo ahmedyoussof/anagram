@@ -1,4 +1,4 @@
-# MonoGram contributor guide
+# Anagram contributor guide
 
 ## start here
 
@@ -7,8 +7,8 @@
 3. Clone the Android repository and the separate Engine repository:
 
 ```sh
-git clone https://github.com/ahmedyoussof/monogram.git monogram
-cd monogram
+git clone https://github.com/ahmedyoussof/anagram.git anagram
+cd anagram
 git clone https://github.com/entinyGram/engine.git engine
 ```
 

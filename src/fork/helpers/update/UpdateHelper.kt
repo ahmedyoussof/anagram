@@ -180,7 +180,7 @@ object UpdateHelper {
         download = current
         lastProgress = 0f
         notifyLoading()
-        thread(name = "monogram-update") {
+        thread(name = "anagram-update") {
             val result = runCatching {
                 apkDir.mkdirs()
                 val target = apkFile(versionCode)
@@ -219,7 +219,7 @@ object UpdateHelper {
         val activity = fragment.parentActivity ?: return
         fragment.showDialog(
             AlertDialog.Builder(activity)
-                .setTitle(listOfNotNull("MonoGram", pendingBetaUpdate?.version).joinToString(" "))
+                .setTitle(listOfNotNull("Anagram", pendingBetaUpdate?.version).joinToString(" "))
                 .setMessage(ApkInstaller.installHint(activity))
                 .setPositiveButton(LocaleController.getString(R.string.AppUpdateNow)) { _, _ ->
                     getCompletedApkFile()?.let { ApkInstaller.installUpdate(activity, it) }
@@ -270,7 +270,7 @@ object UpdateHelper {
         if (inflight && now - inflightSince in 0L until INFLIGHT_TIMEOUT_MS) return@runOnUIThread
         inflight = true
         inflightSince = now
-        thread(name = "monogram-update-check") {
+        thread(name = "anagram-update-check") {
             val releases = runCatching { GithubReleases.fetch() }
             AndroidUtilities.runOnUIThread {
                 releases.fold(::resolveBestUpdate) { error ->

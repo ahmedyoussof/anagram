@@ -7,7 +7,7 @@ import org.telegram.messenger.ContactsController
 import org.telegram.messenger.UserConfig
 
 object SystemAccountHelper {
-    private const val ACCOUNT_TYPE = "com.monogram"
+    private const val ACCOUNT_TYPE = "com.anagram"
 
     @JvmStatic
     fun isHidden(): Boolean = InuConfig.HIDE_SYSTEM_ACCOUNT.value

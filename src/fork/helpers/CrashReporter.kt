@@ -388,7 +388,7 @@ object CrashReporter {
         val intent = Intent(Intent.ACTION_CREATE_DOCUMENT).apply {
             addCategory(Intent.CATEGORY_OPENABLE)
             type = "application/octet-stream"
-            putExtra(Intent.EXTRA_TITLE, "entinygram-heap-dump.hprof")
+            putExtra(Intent.EXTRA_TITLE, "anagram-heap-dump.hprof")
         }
         try {
             @Suppress("DEPRECATION")
