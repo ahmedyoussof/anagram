@@ -45,17 +45,13 @@ object AppIcons {
         LauncherIcon.ORBIT to "@xiurann",
         LauncherIcon.AVATAR to "@xiurann",
         LauncherIcon.NOTHING to "@xiurann",
-        LauncherIcon.MONO to "@xiurann",
-        LauncherIcon.SUNSET to "@xiurann",
         LauncherIcon.AMETHYST to "@xiurann",
-        LauncherIcon.AURORA to "@xiurann",
         LauncherIcon.GOOGLE26 to "@xiurann",
         LauncherIcon.LUNAR to "@xiurann",
         LauncherIcon.MATHBOOK to "@xiurann",
         LauncherIcon.JUNGLE to "@xiurann",
         LauncherIcon.BLUSH to "@xiurann",
         LauncherIcon.NOX_SKY to "@xiurann",
-        LauncherIcon.INVERSE to "@xiurann",
         LauncherIcon.OSU to "@xiurann",
         LauncherIcon.AMONG_US to "@xiurann",
         LauncherIcon.CRIMSON to "@mkr_infinity",
@@ -90,9 +86,9 @@ object AppIcons {
         icons.removeAll {
             it.name in setOf(
                 "OLD", "INU_TRIBUTE", "RADAR", "CONSTELLATION", "ORBIT", "AVATAR",
-                "NOTHING", "MONO", "SUNSET", "AMETHYST", "AURORA", "GOOGLE26",
+                "NOTHING", "AMETHYST", "GOOGLE26",
                 "LUNAR", "MATHBOOK", "JUNGLE", "GOLD", "DISH", "BLUSH",
-                "NOX_SKY", "INVERSE", "OSU", "AMONG_US", "CRIMSON",
+                "NOX_SKY", "OSU", "AMONG_US", "CRIMSON",
             )
         }
         ParanoiaHelper.filterLauncherIcons(icons)
