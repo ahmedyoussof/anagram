@@ -150,9 +150,9 @@ pub fn version(root: &Path) -> Result<bool> {
         raw.parse()
             .map_err(|_| format!("invalid INU_DAY_STATE: {day_state}"))?
     };
-    if counter > 9 {
+    if counter > 99 {
         return Err(format!(
-            "10+ builds already shipped today ({counter}), versionCode slot exhausted, wait for UTC midnight"
+            "100+ builds already shipped today ({counter}), versionCode slot exhausted, wait for UTC midnight"
         )
         .into());
     }

@@ -173,7 +173,22 @@ jobs:
           INU_TRACK_STATE: ${{ vars.INU_TRACK_STATE || '' }}
           PRERELEASE: ${{ (inputs.prerelease == true || inputs.prerelease == 'true' || contains(github.ref_name, 'beta')) && 'true' || 'false' }}
           MONOGRAM_VERSION: ${{ inputs.version || github.ref_name }}
-        run: cargo entiny release-version
+        run: |
+          # versionCode must always increase: derive the day counter from the
+          # highest versionCode already published in GitHub releases, since
+          # the repo variable bump at the end is best-effort and can fail.
+          max_code=$(curl -s "https://api.github.com/repos/$GITHUB_REPOSITORY/releases?per_page=20" \
+            | jq -r '[.[].body | capture("versionCode: (?<c>[0-9]+)")?.c // empty | tonumber] | max // 0')
+          today=$(date -u +%Y%m%d)
+          base=$((today * 100))
+          if [ "$max_code" -ge "$base" ]; then
+            counter=$(( (max_code - base) / 10 + 1 ))
+          else
+            counter=0
+          fi
+          export INU_DAY_STATE="$today:$counter"
+          echo "max published versionCode=$max_code, using INU_DAY_STATE=$INU_DAY_STATE"
+          cargo entiny release-version
 
       - uses: gradle/actions/setup-gradle@0723195856401067f7a2779048b490ace7a47d7c # v5
         with:
