@@ -173,12 +173,13 @@ jobs:
           INU_TRACK_STATE: ${{ vars.INU_TRACK_STATE || '' }}
           PRERELEASE: ${{ (inputs.prerelease == true || inputs.prerelease == 'true' || contains(github.ref_name, 'beta')) && 'true' || 'false' }}
           ANAGRAM_VERSION: ${{ inputs.version || github.ref_name }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           # versionCode must always increase: derive the day counter from the
           # highest versionCode already published in GitHub releases, since
           # the repo variable bump at the end is best-effort and can fail.
-          max_code=$(curl -s "https://api.github.com/repos/$GITHUB_REPOSITORY/releases?per_page=20" \
-            | jq -r '[.[].body | (capture("versionCode: (?<c>[0-9]+)")? | .c) // empty | tonumber] | max // 0')
+          max_code=$(curl -s -H "Authorization: Bearer $GH_TOKEN" "https://api.github.com/repos/$GITHUB_REPOSITORY/releases?per_page=20" \
+            | jq -r 'if type == "array" then ([.[].body // "" | (capture("versionCode: (?<c>[0-9]+)")? | .c) // empty | tonumber] | max // 0) else 0 end')
           today=$(date -u +%Y%m%d)
           base=$((today * 100))
           if [ "$max_code" -ge "$base" ]; then
@@ -234,6 +235,7 @@ jobs:
           INU_BUILD_TYPE: ${{ (inputs.prerelease == true || inputs.prerelease == 'true' || contains(github.ref_name, 'beta')) && 'beta' || 'release' }}
           ABI_FILTERS: ${{ matrix.abi }}
           ANAGRAM_VERSION: ${{ inputs.version || github.ref_name }}
+          GH_TOKEN: ${{ github.token }}
           CCACHE_COMPILERCHECK: content
           CCACHE_SLOPPINESS: time_macros,file_macro,include_file_mtime,include_file_ctime,locale,system_headers
           CCACHE_BASEDIR: ${{ github.workspace }}/worktree
