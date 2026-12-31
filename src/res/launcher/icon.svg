@@ -1,6 +1,7 @@
 <svg width="512" height="512" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <path fill="#0678CF" d="M1.4 12L22.6 2.8L17.7 21.4L9.8 16L7.8 20.6L5.4 14.4Z"/>
-  <path fill="#0DB0EC" d="M1.4 12L22.6 2.8L9.8 16L5.4 14.4Z"/>
-  <path fill="#065FC0" d="M5.4 14.4L16.4 8L9.8 16Z"/>
-  <path fill="#043A8F" d="M9.8 16L12.4 17.6L7.8 20.6Z"/>
+  <defs><linearGradient id="g0" x1="12" y1="2" x2="12" y2="22" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0DB0EC"/><stop offset="1" stop-color="#065FC0"/></linearGradient><linearGradient id="g1" x1="12" y1="2" x2="12" y2="22" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2EC5F5"/><stop offset="1" stop-color="#0398DC"/></linearGradient><linearGradient id="g2" x1="12" y1="2" x2="12" y2="22" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0A6ED0"/><stop offset="1" stop-color="#043A8F"/></linearGradient><linearGradient id="g3" x1="12" y1="2" x2="12" y2="22" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#065FC0"/><stop offset="1" stop-color="#021F5C"/></linearGradient></defs>
+  <path fill="url(#g0)" d="M1.4 12L22.6 2.8L17.7 21.4L9.8 16L7.8 20.6L5.4 14.4Z"/>
+  <path fill="url(#g1)" d="M1.4 12L22.6 2.8L9.8 16L5.4 14.4Z"/>
+  <path fill="url(#g2)" d="M5.4 14.4L16.4 8L9.8 16Z"/>
+  <path fill="url(#g3)" d="M9.8 16L12.4 17.6L7.8 20.6Z"/>
 </svg>
