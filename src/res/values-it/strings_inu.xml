@@ -957,6 +957,7 @@ Tocca per personalizzare…</string>
     <string name="InuFormattingPopupItems">Pulsanti del popup</string>
     <string name="InuFormattingPopupItemsInfo">Tieni premuto per riordinare. Tocca per attivare/disattivare la visibilità.</string>
     <string name="InuFormattingPopupReset">Ripristina predefiniti</string>
+    <string name="InuFormattingPopupText">Testo al posto delle icone</string>
     <string name="InuForumSectionsCards">Sezioni a schede negli argomenti del forum</string>
     <string name="InuForwardAll">Inoltra tutti i messaggi</string>
     <string name="InuForwardAllConfirm">Ogni messaggio di questa chat che si può inoltrare va alle chat scelte in blocchi da 100, dal più vecchio. Può richiedere un po\' di tempo.</string>
@@ -1150,6 +1151,12 @@ Tocca per personalizzare…</string>
     <string name="InuHideRichEditorButton">Nascondi il pulsante dell\'editor di testo ricco</string>
     <string name="InuHideSendAsPicker">Nascondi il selettore «Invia come»</string>
     <string name="InuHideSendAsPickerInfo">Tieni premuto il pulsante emoji per mostrarlo temporaneamente</string>
+    <string name="InuAccountSendAs">Invia con un altro account</string>
+    <string name="InuAccountSendAsInfo">Scegli un altro account del gruppo dal menu del mittente. Ogni account conserva la propria bozza.</string>
+    <string name="InuRestoreSender">Torna dopo aver inviato</string>
+    <string name="InuRestoreSenderInfo">Torna al profilo precedente quando Telegram conferma l’invio.</string>
+    <string name="InuOtherSender">Cambia account</string>
+    <string name="InuSenderUnavailable">Impossibile cambiare con questa risposta. Apri il gruppo con l’altro account e rispondi lì.</string>
     <string name="InuHideSimilarChannelsTab">Nascondi la scheda Canali simili</string>
     <string name="InuHideSponsoredMessages">Nascondi i messaggi sponsorizzati (AdBlock)</string>
     <string name="InuHideSponsoredMessagesInfo">Disattiva gli annunci sponsorizzati nei canali e impedisce il caricamento di messaggi promozionali</string>
@@ -1226,6 +1233,7 @@ Tocca per personalizzare…</string>
     <string name="InuJumpToBeginning">Vai all\'inizio</string>
     <string name="InuKeepChatsInStack">Mantieni aperte le chat precedenti</string>
     <string name="InuKeepChatsInStackInfo">Aprire un\'altra chat non chiuderà le chat dietro di essa</string>
+    <string name="InuKeepForMe">Conserva una copia su questo dispositivo</string>
     <string name="InuKeepKeyboardWhileTyping">Mantieni la tastiera durante la digitazione</string>
     <string name="InuKeepKeyboardWhileTypingInfo">Non nasconderla allo scorrimento quando c\'è una bozza</string>
     <string name="InuKeepOriginalAfterTranslation">Mostra il testo originale</string>
@@ -1427,6 +1435,7 @@ Tocca per personalizzare…</string>
     <string name="InuMd3PlayerTracks_one">%1$d traccia</string>
     <string name="InuMd3PlayerTracks_other">%1$d tracce</string>
     <string name="InuMd3PlayerUpNext">Prossimo</string>
+    <string name="InuMathFormulas">Mostra formule LaTeX nei messaggi</string>
     <string name="InuMediaAndCalls">Media e chiamate</string>
     <string name="InuMediaSaving">Salvataggio e condivisione</string>
     <string name="InuMediaSpoilerLabel">Contenuto nascosto</string>
@@ -2150,6 +2159,10 @@ Anche concedendoli, un plugin può comunque:</string>
     <string name="InuProfileInfoRowsOrderInfo">Riordinare o nascondere telefono, bio e username nel profilo. Trascinare per spostare, interruttore per nascondere.</string>
     <string name="InuProfileInfoRowsReset">Ripristina predefiniti</string>
     <string name="InuProfileJoinDate">Data di iscrizione</string>
+    <string name="InuLocalProfilePhotos">Nascondi le foto del profilo di singole persone</string>
+    <string name="InuLocalProfilePhotosInfo">Usa il menu del profilo per nascondere o mostrare la foto su questo dispositivo. Disattivando questa opzione vedrai tutte le foto e le tue scelte verranno conservate.</string>
+    <string name="InuLocalProfilePhotoHide">Nascondi la foto del profilo su questo dispositivo</string>
+    <string name="InuLocalProfilePhotoShow">Mostra di nuovo la foto del profilo</string>
     <string name="InuProfilePhotoGradientFade">Disattiva la sfocatura della foto del profilo</string>
     <string name="InuProfilePhotosDeleted">Tutte le foto del profilo eliminate</string>
     <string name="InuProfilePhotosDeletedCount">Eliminate %1$d foto del profilo</string>
@@ -2296,6 +2309,8 @@ Anche concedendoli, un plugin può comunque:</string>
     <string name="InuRestrictedContentMode">Chat protette</string>
     <string name="InuRestrictedFeatures">Supera restrizioni</string>
     <string name="InuRootSystem">Sistema</string>
+    <string name="InuRoundPortraitBlur">Sfoca lo sfondo del videomessaggio</string>
+    <string name="InuRoundStudioLight">Luce da studio per i videomessaggi</string>
     <string name="InuRoundAudioBitrate">Bitrate audio dei messaggi rotondi</string>
     <string name="InuRoundAudioSource">Sorgente audio dei messaggi rotondi</string>
     <string name="InuRoundAudioSourceCamcorder">Videocamera</string>
@@ -2369,6 +2384,8 @@ Anche concedendoli, un plugin può comunque:</string>
     <string name="InuSearchFilterRound">Rotondi</string>
     <string name="InuSearchFilterVideos">Video</string>
     <string name="InuSearchFilterVoice">Vocali</string>
+    <string name="InuAdvancedGlobalSearch">Ricerca avanzata dei messaggi nella ricerca principale</string>
+    <string name="InuAdvancedGlobalSearchInfo">Usa from:, type:, ext:, after:, before:, virgolette o -parola. Inizia con case: per distinguere maiuscole e minuscole. Aggiungi regex: dopo il termine, ad esempio report regex:202[56]. I filtri si applicano ai risultati di Telegram.</string>
     <string name="InuSearchFromGlobal">Scegli il mittente globalmente</string>
     <string name="InuSearchServerFilters">Combina i filtri per mittente, media e data sul server durante la ricerca nella chat</string>
     <string name="InuSearchJoinedChannels">Includi i canali a cui sei iscritto nella ricerca dei canali</string>
@@ -2473,6 +2490,7 @@ Anche concedendoli, un plugin può comunque:</string>
     <string name="InuSnowflakes">Fiocchi di neve</string>
     <string name="InuSortAlbumsBySize">Ordina gli album per dimensione</string>
     <string name="InuSortAlbumsBySizeInfo">Gli album nel menu degli allegati sono ordinati per numero di foto invece che per data</string>
+    <string name="InuSplitConversation">Apri chat a schermo diviso</string>
     <string name="InuSpoilerExtendToLineEnd">Estendi gli spoiler fino a fine riga</string>
     <string name="InuSpoilerExtendToLineEndInfo">Allunga i blocchi spoiler fino al bordo della riga quando il testo finisce poco prima</string>
     <string name="InuSpoilers">Spoiler</string>
@@ -2642,6 +2660,10 @@ Anche concedendoli, un plugin può comunque:</string>
     <string name="InuTypingSpoofUploadRound">Sta inviando un videomessaggio…</string>
     <string name="InuTypingSpoofUploadVideo">Sta inviando un video…</string>
     <string name="InuTypographyAndIcons">Tipografia e icone</string>
+    <string name="InuUltraButton">Mostra il pulsante a foglia nella lista chat</string>
+    <string name="InuUltraEssential">Chat essenziali</string>
+    <string name="InuUltraLite">Modalità ultraleggera</string>
+    <string name="InuUltraLiteInfo">Tocca per caricare immagini e file. Solo le chat essenziali ricevono notifiche e aggiornamenti dei canali in background. Chiamate e avvisi di accesso restano attivi. Gli altri canali si aggiornano quando li apri o disattivi la modalità. La sincronizzazione e il download degli allegati seguono le impostazioni di archiviazione.</string>
     <string name="InuUnifiedCornerRadius">Raggio degli angoli unificato</string>
     <string name="InuUnifiedCornerRadiusInfo">Applica lo stesso raggio degli angoli a tutti gli avatar, inclusi gli argomenti dei forum</string>
     <string name="InuUnifiedPush">UnifiedPush</string>
@@ -2732,6 +2754,7 @@ Anche concedendoli, un plugin può comunque:</string>
     <string name="InuWoof">Bau!</string>
     <string name="InuYes">Sì</string>
     <string name="InuQrNotFoundInImage">Nessun codice QR trovato in questa immagine</string>
+    <string name="InuGhostRelayBlocked">Per inoltrare tramite un altro account serve un invio immediato. La programmazione in modalità fantasma è attiva.</string>
     <string name="InuCrossAccountForwardDone">Inoltrato tramite %1$s</string>
     <string name="InuCrossAccountForwardFailed">Impossibile inoltrare tramite %1$s: %2$s</string>
     <string name="InuCrossAccountForwardNotDelivered">i messaggi non sono arrivati all\'altro account</string>
@@ -2928,6 +2951,19 @@ Anche concedendoli, un plugin può comunque:</string>
     <string name="InuFeedCategoryDeleteConfirm">Eliminare questa categoria? Le iscrizioni ai suoi canali rimarranno.</string>
     <string name="InuFeedMode">Stile del feed</string>
     <string name="InuFeedModeTelegramNews">Notizie di Telegram</string>
+    <string name="InuNewsReader">Preferenze di lettura delle notizie</string>
+    <string name="InuNewsLatest">Apri prima Aggiunti e mostra prima i post caricati più recenti</string>
+    <string name="InuNewsUnique">Nascondi testi ripetuti tra canali</string>
+    <string name="InuNewsManual">Disattiva il caricamento automatico di immagini e video dei post</string>
+    <string name="InuNewsWords">Nascondi parole o frasi separate da virgole</string>
+    <string name="InuNewsRegex">Escludi con regex (ancore, classi e alternative)</string>
+    <string name="InuNewsLangs">Solo lingue rilevate (it, en). Vuoto per tutte.</string>
+    <string name="InuNewsChannels">Solo ID positivi dei canali separati da virgole. Vuoto per tutti.</string>
+    <string name="InuNewsSelect">Aggiungi o rimuovi il canale dal filtro</string>
+    <string name="InuNewsSave">Salva testo offline</string>
+    <string name="InuNewsSaved">Notizie offline</string>
+    <string name="InuNewsEmpty">Tieni premuto un post per salvarne il testo qui.</string>
+    <string name="InuNewsFull">Hai salvato 100 post. Eliminane uno prima di salvarne un altro.</string>
     <string name="InuFeedModeCustom">Feed personalizzato dei canali</string>
     <string name="InuFeedModeInfo">Scegli tra le Notizie ufficiali di Telegram e il feed canali di Anagram con cartelle e filtri.</string>
     <string name="InuWarnLinkMismatch">Avvisa dei link ingannevoli</string>
@@ -2977,4 +3013,8 @@ Anche concedendoli, un plugin può comunque:</string>
     <string name="InuQuoteDeletedRepliesInfo">Rispondendo a un messaggio eliminato e conservato viene inviato come citazione; inoltrandolo si invia una copia.</string>
     <string name="InuTranslateSheetSwitcher">Scelta del traduttore</string>
     <string name="InuTranslateSheetSwitcherInfo">Tocca il titolo della finestra di traduzione per scegliere il traduttore. Aggiunge il pulsante Copia.</string>
+    <string name="InuBestStoryPlayback">Massima qualità delle storie</string>
+    <string name="InuBestStoryPlaybackInfo">Usa il miglior video disponibile per il tuo account anche in roaming. Consuma più dati.</string>
+    <string name="InuBestStoryPosts">Pubblica storie di qualità superiore</string>
+    <string name="InuBestStoryPostsInfo">Video a 3 Mbps e foto a 1080 × 1920.</string>
 </resources>

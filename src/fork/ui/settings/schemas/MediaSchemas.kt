@@ -9,6 +9,12 @@ import org.telegram.messenger.R
 internal object MediaSchemas {
     val MEDIA = schema("media-calls", R.string.InuMediaAndCalls, R.drawable.entiny_media_hub) {
         section {
+            toggle(InuConfig.ULTRA_LITE, R.string.InuUltraLite, R.string.InuUltraLiteInfo,
+                onChange = { _, _ -> desu.inugram.helpers.media.UltraLite.changed() })
+            link(R.string.InuUltraEssential, R.drawable.inu_ultra_leaf, slug = "ultra-lite-essential") { UltraEssentialActivity() }
+            toggle(InuConfig.ULTRA_LITE_BUTTON, R.string.InuUltraButton)
+        }
+        section {
             link(R.string.InuMediaPhotosVideo, R.drawable.entiny_photo_video, slug = "media-photos-video-open") { SchemaPageActivity(MEDIA_PHOTOS_VIDEO) }
             link(R.string.InuCameraSound, R.drawable.entiny_camera, slug = "camera-sound-open") { CameraSoundSettingsActivity() }
             link(R.string.InuMediaVoiceMusic, R.drawable.entiny_voice_to_text, slug = "media-voice-music-open") { SchemaPageActivity(MEDIA_VOICE_MUSIC) }
@@ -19,6 +25,7 @@ internal object MediaSchemas {
     val MEDIA_PHOTOS_VIDEO = schema("media-photos-video", R.string.InuMediaPhotosVideo, R.drawable.entiny_photo_video, R.string.InuMediaAndCalls) {
         section(R.string.InuSettingsSectionSending) {
             toggle(InuConfig.RENAME_DOCUMENTS, R.string.InuRenameDocuments)
+            toggle(InuConfig.BEST_STORY_POSTS, R.string.InuBestStoryPosts, R.string.InuBestStoryPostsInfo)
             toggle(InuConfig.ALWAYS_SEND_VIDEOS_HD, R.string.InuAlwaysSendVideosHd, R.string.InuAlwaysSendVideosHdInfo)
             toggle(InuConfig.SEND_VIDEO_2K, R.string.InuSendVideo2k, R.string.InuSendVideo2kInfo)
             toggle(InuConfig.SEND_MP4_DOCUMENT_AS_VIDEO, R.string.InuSendMp4DocumentAsVideo, R.string.InuSendMp4DocumentAsVideoInfo)
@@ -29,6 +36,7 @@ internal object MediaSchemas {
             toggle(InuConfig.PLAY_VIDEO_FILES, R.string.InuPlayVideoFiles, R.string.InuPlayVideoFilesInfo)
             toggle(InuConfig.GIF_SEEKBAR, R.string.InuGifSeekbar, R.string.InuGifSeekbarInfo)
             toggle(InuConfig.ALTERNATIVE_GIF_BEHAVIOR, R.string.InuAlternativeGifBehavior, R.string.InuAlternativeGifBehaviorInfo)
+            toggle(InuConfig.BEST_STORY_PLAYBACK, R.string.InuBestStoryPlayback, R.string.InuBestStoryPlaybackInfo)
             toggle(InuConfig.PLAY_ORIGINAL_VIDEO, R.string.InuPlayOriginalVideo, R.string.InuPlayOriginalVideoInfo)
             toggle(
                 InuConfig.PLAY_ORIGINAL_VIDEO_INLINE,

@@ -942,6 +942,7 @@
     <string name="InuFormattingPopupItems">Açılır pencere düğmeleri</string>
     <string name="InuFormattingPopupItemsInfo">Yeniden sıralamak için uzun basın. Görünürlüğü değiştirmek için dokunun.</string>
     <string name="InuFormattingPopupReset">Varsayılanlara sıfırla</string>
+    <string name="InuFormattingPopupText">Simge yerine metin</string>
     <string name="InuForumSectionsCards">Forum konularında kart bölümleri</string>
     <string name="InuForwardAll">Tüm mesajları ilet</string>
     <string name="InuForwardAllConfirm">Bu sohbetteki iletilebilen her mesaj, en eskiden başlayarak 100\'lük gruplar halinde seçilen sohbetlere gider. Biraz sürebilir.</string>
@@ -1135,6 +1136,12 @@
     <string name="InuHideRichEditorButton">Zengin metin düzenleyici düğmesini gizle</string>
     <string name="InuHideSendAsPicker">\"Farklı gönder\" seçicisini gizle</string>
     <string name="InuHideSendAsPickerInfo">Geçici olarak göstermek için emoji düğmesine uzun basın</string>
+    <string name="InuAccountSendAs">Başka hesapla gönder</string>
+    <string name="InuAccountSendAsInfo">Gönderen menüsünden grubun üyesi olan başka bir hesap seçin. Her hesabın taslağı ayrı tutulur.</string>
+    <string name="InuRestoreSender">Gönderdikten sonra geri dön</string>
+    <string name="InuRestoreSenderInfo">Telegram gönderimi onayladığında önceki hesaba geri dön.</string>
+    <string name="InuOtherSender">Hesabı değiştir</string>
+    <string name="InuSenderUnavailable">Bu yanıtla hesap değiştirilemez. Grubu diğer hesapla açıp oradan yanıtlayın.</string>
     <string name="InuHideSimilarChannelsTab">\"Benzer Kanallar\" sekmesini gizle</string>
     <string name="InuHideSponsoredMessages">Sponsorlu mesajları gizle (AdBlock)</string>
     <string name="InuHideSponsoredMessagesInfo">Kanal reklamlarını devre dışı bırakır ve tanıtım mesajlarının yüklenmesini engeller</string>
@@ -1211,6 +1218,7 @@
     <string name="InuJumpToBeginning">En başa git</string>
     <string name="InuKeepChatsInStack">Önceki sohbetleri açık tut</string>
     <string name="InuKeepChatsInStackInfo">Başka bir sohbet açmak arkadaki sohbetleri kapatmaz</string>
+    <string name="InuKeepForMe">Bu cihazda bir kopyasını sakla</string>
     <string name="InuKeepKeyboardWhileTyping">Yazarken klavyeyi koru</string>
     <string name="InuKeepKeyboardWhileTypingInfo">Alanda metin varsa kaydırırken gizleme</string>
     <string name="InuKeepOriginalAfterTranslation">Orijinal metni göster</string>
@@ -1412,6 +1420,7 @@
     <string name="InuMd3PlayerTracks_one">%1$d parça</string>
     <string name="InuMd3PlayerTracks_other">%1$d parça</string>
     <string name="InuMd3PlayerUpNext">Sıradaki</string>
+    <string name="InuMathFormulas">Mesajlarda LaTeX formüllerini göster</string>
     <string name="InuMediaAndCalls">Medya ve aramalar</string>
     <string name="InuMediaSaving">Kaydetme ve paylaşma</string>
     <string name="InuMediaSpoilerLabel">Sürpriz</string>
@@ -2124,6 +2133,10 @@
     <string name="InuProfileInfoRowsOrderInfo">Profilinizdeki telefon, biyografi ve kullanıcı adı satırlarını yeniden sıralayın veya gizleyin. Taşımak için sürükleyin, gizlemek için anahtarı kapatın.</string>
     <string name="InuProfileInfoRowsReset">Varsayılana sıfırla</string>
     <string name="InuProfileJoinDate">Katılma Tarihi</string>
+    <string name="InuLocalProfilePhotos">Belirli kişilerin profil fotoğraflarını gizle</string>
+    <string name="InuLocalProfilePhotosInfo">Bu cihazda fotoğrafı gizlemek veya yeniden göstermek için profil menüsünü kullanın. Seçenek kapatıldığında tüm fotoğraflar görünür ve tercihleriniz korunur.</string>
+    <string name="InuLocalProfilePhotoHide">Bu cihazda profil fotoğrafını gizle</string>
+    <string name="InuLocalProfilePhotoShow">Profil fotoğrafını tekrar göster</string>
     <string name="InuProfilePhotoGradientFade">Profil fotoğrafı bulanıklığını devre dışı bırak</string>
     <string name="InuProfilePhotosDeleted">Tüm profil fotoğrafları silindi</string>
     <string name="InuProfilePhotosDeletedCount">%1$d profil fotoğrafı silindi</string>
@@ -2268,6 +2281,8 @@
     <string name="InuRestrictedContentMode">Korumalı sohbetler</string>
     <string name="InuRestrictedFeatures">Kısıtlamaları aş</string>
     <string name="InuRootSystem">Sistem</string>
+    <string name="InuRoundPortraitBlur">Video mesajın arka planını bulanıklaştır</string>
+    <string name="InuRoundStudioLight">Video mesajlar için stüdyo ışığı</string>
     <string name="InuRoundAudioBitrate">Yuvarlak ses bit hızı</string>
     <string name="InuRoundAudioSource">Yuvarlak ses kaynağı</string>
     <string name="InuRoundAudioSourceCamcorder">Kamkorder</string>
@@ -2341,6 +2356,8 @@
     <string name="InuSearchFilterRound">Görüntülü Mesajlar</string>
     <string name="InuSearchFilterVideos">Videolar</string>
     <string name="InuSearchFilterVoice">Sesli Mesajlar</string>
+    <string name="InuAdvancedGlobalSearch">Ana aramada gelişmiş mesaj araması</string>
+    <string name="InuAdvancedGlobalSearchInfo">Telegram sonuçlarını süzmek için from:, type:, ext:, after:, before:, tırnak işareti veya -kelime kullanın. Büyük ve küçük harf ayrımı için case: ile başlayın. Arama teriminden sonra regex: ekleyebilirsiniz. Örnek: report regex:202[56].</string>
     <string name="InuSearchFromGlobal">Göndereni küresel olarak seç</string>
     <string name="InuSearchServerFilters">Sohbet aramasında gönderen, medya ve tarih filtrelerini sunucuda birleştir</string>
     <string name="InuSearchJoinedChannels">Kanal aramasında katıldığım kanalları göster</string>
@@ -2445,6 +2462,7 @@
     <string name="InuSnowflakes">Kar taneleri</string>
     <string name="InuSortAlbumsBySize">Albümleri boyuta göre sırala</string>
     <string name="InuSortAlbumsBySizeInfo">Ek menüsündeki albümler güncellik yerine fotoğraf sayısına göre sıralanır</string>
+    <string name="InuSplitConversation">Sohbetleri bölünmüş ekranda aç</string>
     <string name="InuSpoilerExtendToLineEnd">Sürprizleri satır sonuna kadar uzat</string>
     <string name="InuSpoilerExtendToLineEndInfo">Metin satır sonuna tam ulaşmadığında sürpriz bloklarını satırın kenarına kadar genişletir</string>
     <string name="InuSpoilers">Sürprizler (Spoilers)</string>
@@ -2614,6 +2632,10 @@
     <string name="InuTypingSpoofUploadRound">Video mesajı gönderiyor…</string>
     <string name="InuTypingSpoofUploadVideo">Video gönderiyor…</string>
     <string name="InuTypographyAndIcons">Tipografi &amp; simgeler</string>
+    <string name="InuUltraButton">Sohbet listesinde yaprak düğmesini göster</string>
+    <string name="InuUltraEssential">Önemli sohbetler</string>
+    <string name="InuUltraLite">Ultra hafif mod</string>
+    <string name="InuUltraLiteInfo">Resimleri ve medyayı yüklemek için dokunun. Arka planda kanal eşitleme ve bildirimler yalnızca önemli sohbetlerle sınırlıdır. Aramalar ve giriş uyarıları gelir. Diğer kanallar açıldığında veya bu mod kapatıldığında güncellenir. Arşiv eşitleme ve ek indirme işlemleri arşiv ayarlarına göre devam eder.</string>
     <string name="InuUnifiedCornerRadius">Birleşik köşe yarıçapı</string>
     <string name="InuUnifiedCornerRadiusInfo">Forum konuları da dahil olmak üzere tüm profil fotoğraflarına aynı köşe yarıçapını uygula</string>
     <string name="InuUnifiedPush">UnifiedPush</string>
@@ -2704,6 +2726,7 @@
     <string name="InuWoof">Hav!</string>
     <string name="InuYes">Evet</string>
     <string name="InuQrNotFoundInImage">Bu görselde QR kodu bulunamadı</string>
+    <string name="InuGhostRelayBlocked">Başka bir hesap üzerinden iletmek için hemen göndermek gerekir. Hayalet modunda zamanlanmış gönderim açık.</string>
     <string name="InuCrossAccountForwardDone">%1$s üzerinden iletildi</string>
     <string name="InuCrossAccountForwardFailed">%1$s üzerinden iletilemedi: %2$s</string>
     <string name="InuCrossAccountForwardNotDelivered">mesajlar diğer hesaba ulaşmadı</string>
@@ -2901,6 +2924,19 @@
     <string name="InuFeedCategoryDeleteConfirm">Bu kategori silinsin mi? Kanallarına olan abonelikleriniz korunacak.</string>
     <string name="InuFeedMode">Akış türü</string>
     <string name="InuFeedModeTelegramNews">Telegram Haberleri</string>
+    <string name="InuNewsReader">Haber okuma tercihleri</string>
+    <string name="InuNewsLatest">Önce Eklenenler bölümünü aç ve yüklenen gönderileri yeniden eskiye sırala</string>
+    <string name="InuNewsUnique">Kanallar arasında tekrarlanan metinleri gizle</string>
+    <string name="InuNewsManual">Gönderi resimlerini ve videolarını otomatik yükleme</string>
+    <string name="InuNewsWords">Gizlenecek kelimeler veya ifadeler (virgülle ayırın)</string>
+    <string name="InuNewsRegex">Düzenli ifadeyle hariç tut (çapalar, sınıflar ve alternatifler)</string>
+    <string name="InuNewsLangs">Yalnızca algılanan diller (tr, en). Tümü için boş bırakın.</string>
+    <string name="InuNewsChannels">Pozitif kanal kimliklerini virgülle ayırın. Tümü için boş bırakın.</string>
+    <string name="InuNewsSelect">Kanalı okuma filtresine ekle veya çıkar</string>
+    <string name="InuNewsSave">Metni çevrimdışı kaydet</string>
+    <string name="InuNewsSaved">Çevrimdışı haberler</string>
+    <string name="InuNewsEmpty">Metni buraya kaydetmek için gönderiye uzun basın.</string>
+    <string name="InuNewsFull">100 gönderi kaydedildi. Yenisini eklemeden önce birini silin.</string>
     <string name="InuFeedModeCustom">Özel kanal akışı</string>
     <string name="InuFeedModeInfo">Resmi Telegram Haberleri ile klasör ve filtreli Anagram kanal akışı arasında seçim yapın.</string>
     <string name="InuWarnLinkMismatch">Yanıltıcı bağlantılar için uyar</string>
@@ -2950,4 +2986,8 @@
     <string name="InuQuoteDeletedRepliesInfo">Saklanan silinmiş bir mesaja yanıt vermek onu alıntı olarak, iletmek ise kopya olarak gönderir.</string>
     <string name="InuTranslateSheetSwitcher">Çevirmen seçici</string>
     <string name="InuTranslateSheetSwitcherInfo">Çevirmeni seçmek için çeviri penceresinin başlığına dokunun. Kopyala düğmesi ekler.</string>
+    <string name="InuBestStoryPlayback">Hikâyeleri en yüksek kalitede oynat</string>
+    <string name="InuBestStoryPlaybackInfo">Dolaşımda bile hesabın için sunulan en iyi videoyu kullanır. Daha fazla veri tüketir.</string>
+    <string name="InuBestStoryPosts">Hikâyeleri yüksek kalitede paylaş</string>
+    <string name="InuBestStoryPostsInfo">Videolar 3 Mbps, fotoğraflar 1080 × 1920 olarak hazırlanır.</string>
 </resources>

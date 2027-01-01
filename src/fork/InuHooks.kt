@@ -191,6 +191,7 @@ object InuHooks {
                 invalidateSlot(account)
                 BurnHelper.clearAccount(account)
                 desu.inugram.helpers.chat.LocalEditHelper.clearAccount(account)
+                desu.inugram.helpers.profile.LocalProfilePhotos.clearAccount(account)
                 desu.inugram.helpers.chat.LocalReactionsHelper.clearAccount(account)
             }
             NotificationCenter.onDatabaseReset -> {
@@ -316,6 +317,7 @@ object InuHooks {
         ) return@NotificationCenterDelegate
         GhostHelper.syncPresence(acc)
         JoinedChannelRepair.onConnected(acc)
+        desu.inugram.helpers.media.UltraLite.onConnected(acc)
     }
 
     @JvmStatic
